@@ -11,6 +11,7 @@ are added and releases are cut.
 - A frame logged from the light meter while it previews in black and white is shown in black and white, at the meter's contrast, in the shot log, contact sheet, map and PDF contact sheet. Opening a frame's photo now has a switch between black and white and colour, for frames logged either way.
 
 ### Fixed
+- A camera's adapter mounts can now be any other mount, so you can record a Pentacon Six lens on a Mamiya 645 or a medium-format lens on a 35mm body. Medium-format cameras used to offer only T2. The adapter list shows the common pairings for the camera's mount first. Pentacon Six is now one of them for Mamiya 645, Nikon F, Canon EF, M42 and Pentax K.
 - The light meter's preview keeps the focal length you picked when you come back to the app, instead of dropping to 1x while the preset still showed the old zoom.
 
 ## [0.9.1] - 2026-11-10

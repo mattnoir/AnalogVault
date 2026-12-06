@@ -507,19 +507,19 @@ object Constants {
     // Mount groups
     data class MountGroup(val native: List<String>, val adapters: List<String>)
     val MOUNT_GROUPS: Map<String, MountGroup> = mapOf(
-        "Nikon F"         to MountGroup(listOf("Nikon F","Nikon AI","Nikon AIS","Nikon Non-AI"), listOf("M42","Canon FD","Contax/Yashica","Olympus OM","Minolta MD","Leica R","Pentax K","T2")),
+        "Nikon F"         to MountGroup(listOf("Nikon F","Nikon AI","Nikon AIS","Nikon Non-AI"), listOf("M42","Canon FD","Contax/Yashica","Olympus OM","Minolta MD","Leica R","Pentax K","Pentacon Six","T2")),
         "Canon FD"        to MountGroup(listOf("Canon FD","Canon FL"),                            listOf("M42","T2")),
-        "Canon EF"        to MountGroup(listOf("Canon EF","Canon EF-S"),                          listOf("M42","Nikon F","Leica R","Olympus OM","Contax/Yashica","Minolta MD","Pentax K","T2")),
-        "M42"             to MountGroup(listOf("M42"),                                             listOf("T2")),
+        "Canon EF"        to MountGroup(listOf("Canon EF","Canon EF-S"),                          listOf("M42","Nikon F","Leica R","Olympus OM","Contax/Yashica","Minolta MD","Pentax K","Pentacon Six","T2")),
+        "M42"             to MountGroup(listOf("M42"),                                             listOf("Pentacon Six","T2")),
         "Olympus OM"      to MountGroup(listOf("Olympus OM"),                                     listOf("M42","T2")),
         "Minolta MD"      to MountGroup(listOf("Minolta MD","Minolta MC","Minolta SR"),            listOf("M42","T2")),
-        "Pentax K"        to MountGroup(listOf("Pentax K","Pentax KA","Pentax KAF","Pentax M42"), listOf("M42","T2")),
+        "Pentax K"        to MountGroup(listOf("Pentax K","Pentax KA","Pentax KAF","Pentax M42"), listOf("M42","Pentacon Six","T2")),
         "Contax/Yashica"  to MountGroup(listOf("Contax/Yashica","C/Y"),                           listOf("M42","T2")),
         "Leica M"         to MountGroup(listOf("Leica M","Voigtländer VM","Zeiss ZM"),            listOf("Leica L39/LTM","T2")),
         "Leica R"         to MountGroup(listOf("Leica R"),                                         listOf("M42","T2")),
         "Leica L39/LTM"   to MountGroup(listOf("Leica L39/LTM","LTM","L39"),                     listOf("T2")),
         "Hasselblad V"    to MountGroup(listOf("Hasselblad V"),                                    listOf("T2")),
-        "Mamiya 645"      to MountGroup(listOf("Mamiya 645"),                                      listOf("T2")),
+        "Mamiya 645"      to MountGroup(listOf("Mamiya 645"),                                      listOf("Pentacon Six","T2")),
         "Mamiya RB/RZ"    to MountGroup(listOf("Mamiya RB67","Mamiya RZ67"),                      listOf("T2")),
         "Bronica ETR"     to MountGroup(listOf("Bronica ETR"),                                     listOf("T2")),
         "Bronica SQ"      to MountGroup(listOf("Bronica SQ"),                                      listOf("T2")),
@@ -531,6 +531,21 @@ object Constants {
         "T2"              to MountGroup(listOf("T2"),                                               emptyList()),
     )
     val COMMON_MOUNTS = MOUNT_GROUPS.keys.toList()
+
+    /**
+     * Adapter mounts a body with [cameraMount] can be given: the pairings known to
+     * work first, then every other mount. The adapters on a body are ones the
+     * owner says they have, so the app offers all mounts rather than ruling any out
+     * (a Pentacon Six lens on a Mamiya 645 used to be impossible to record). Mounts
+     * already picked that are no longer in the list, e.g. from an old backup, are
+     * kept with the others so they can still be turned off.
+     */
+    fun adapterOptions(cameraMount: String, picked: List<String> = emptyList()): Pair<List<String>, List<String>> {
+        val known = MOUNT_GROUPS[cameraMount]?.adapters.orEmpty()
+        val others = (COMMON_MOUNTS + picked).distinct()
+            .filter { it.isNotBlank() && it != cameraMount && it !in known }
+        return known to others
+    }
 
     fun mountCompat(cameraMount: String, lensMount: String, manualOverrides: List<String> = emptyList()): String {
         if (cameraMount.isBlank() || lensMount.isBlank()) return "unknown"
