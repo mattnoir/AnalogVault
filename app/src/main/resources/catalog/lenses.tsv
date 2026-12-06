@@ -1,0 +1,1374 @@
+# Lenses the Add Lens form suggests. Columns: name<TAB>brand<TAB>mount<TAB>focal length (mm, or 28-85)<TAB>widest aperture.
+# mount is a Constants.COMMON_MOUNTS key, blank for lenses sold in many mounts or for large-format shutters.
+# Sources: the app's earlier built-in lists; en.wikipedia.org (List of photographic films, Nikon F-mount, Canon FD/EF, Minolta SR/A-mount, Pentax K-mount, Olympus OM system, Leica R bayonet, Contax G); camera-wiki.org brand and system pages; kosmofoto.com new-film news 2025-2026. Gathered December 2026.
+7Artisans 28mm f/5.6	7Artisans	Leica M	28	5.6
+7Artisans 35mm f/1.4	7Artisans	Leica M	35	1.4
+7Artisans 35mm f/2	7Artisans	Leica M	35	2
+7Artisans 50mm f/1.1	7Artisans	Leica M	50	1.1
+7Artisans 75mm f/1.25	7Artisans	Leica M	75	1.25
+Arsat 30mm f/3.5 Fisheye	Arsenal	Pentacon Six	30	3.5
+Arsat 45mm f/3.5	Arsenal	Pentacon Six	45	3.5
+Arsat 80mm f/2.8	Arsenal	Pentacon Six	80	2.8
+Auto Chinon 55mm f/1.7	Chinon	M42	55	1.7
+Auto Revuenon 55mm f/1.4	Revue	M42	55	1.4
+Auto-Takumar 35mm f/2.3	Asahi Pentax	M42	35	2.3
+Auto-Takumar 55mm f/1.8	Asahi Pentax	M42	55	1.8
+Auto-Takumar 85mm f/1.8	Asahi Pentax	M42	85	1.8
+Bronica Zenzanon RF 100mm f/4.5	Bronica		100	4.5
+Bronica Zenzanon RF 45mm f/4	Bronica		45	4
+Bronica Zenzanon RF 65mm f/4	Bronica		65	4
+Caltar II-N 150mm f/5.6	Calumet		150	5.6
+Canon 100mm f/3.5 LTM	Canon	Leica L39/LTM	100	3.5
+Canon 28mm f/3.5 LTM	Canon	Leica L39/LTM	28	3.5
+Canon 35mm f/2 LTM	Canon	Leica L39/LTM	35	2
+Canon 50mm f/0.95 Dream Lens	Canon	Leica L39/LTM	50	0.95
+Canon 50mm f/1.4 LTM	Canon	Leica L39/LTM	50	1.4
+Canon 50mm f/1.8 LTM	Canon	Leica L39/LTM	50	1.8
+Canon EF 100-300mm f/4.5-5.6 USM	Canon	Canon EF	100-300	4.5
+Canon EF 100-400mm f/4.5-5.6L IS USM	Canon	Canon EF	100-400	4.5
+Canon EF 100mm f/2 USM	Canon	Canon EF	100	2
+Canon EF 100mm f/2.8 Macro USM	Canon	Canon EF	100	2.8
+Canon EF 100mm f/2.8L Macro IS USM	Canon	Canon EF	100	2.8
+Canon EF 135mm f/2.8 Soft Focus	Canon	Canon EF	135	2.8
+Canon EF 135mm f/2L USM	Canon	Canon EF	135	2
+Canon EF 14mm f/2.8L USM	Canon	Canon EF	14	2.8
+Canon EF 15mm f/2.8 Fisheye	Canon	Canon EF	15	2.8
+Canon EF 16-35mm f/2.8L USM	Canon	Canon EF	16-35	2.8
+Canon EF 17-35mm f/2.8L USM	Canon	Canon EF	17-35	2.8
+Canon EF 17-40mm f/4L USM	Canon	Canon EF	17-40	4
+Canon EF 20-35mm f/2.8L	Canon	Canon EF	20-35	2.8
+Canon EF 200mm f/2.8L USM	Canon	Canon EF	200	2.8
+Canon EF 20mm f/2.8 USM	Canon	Canon EF	20	2.8
+Canon EF 24-105mm f/4L IS USM	Canon	Canon EF	24-105	4
+Canon EF 24-70mm f/2.8L USM	Canon	Canon EF	24-70	2.8
+Canon EF 24mm f/1.4L USM	Canon	Canon EF	24	1.4
+Canon EF 24mm f/2.8	Canon	Canon EF	24	2.8
+Canon EF 28-105mm f/3.5-4.5 USM	Canon	Canon EF	28-105	3.5
+Canon EF 28-135mm f/3.5-5.6 IS USM	Canon	Canon EF	28-135	3.5
+Canon EF 28-70mm f/2.8L USM	Canon	Canon EF	28-70	2.8
+Canon EF 28-80mm f/3.5-5.6 USM	Canon	Canon EF	28-80	3.5
+Canon EF 28-90mm f/4-5.6	Canon	Canon EF	28-90	4
+Canon EF 28mm f/1.8 USM	Canon	Canon EF	28	1.8
+Canon EF 28mm f/2.8	Canon	Canon EF	28	2.8
+Canon EF 300mm f/4L USM	Canon	Canon EF	300	4
+Canon EF 35-105mm f/3.5-4.5	Canon	Canon EF	35-105	3.5
+Canon EF 35-80mm f/4-5.6	Canon	Canon EF	35-80	4
+Canon EF 35mm f/1.4L USM	Canon	Canon EF	35	1.4
+Canon EF 35mm f/2	Canon	Canon EF	35	2
+Canon EF 400mm f/5.6L USM	Canon	Canon EF	400	5.6
+Canon EF 40mm f/2.8 STM	Canon	Canon EF	40	2.8
+Canon EF 50mm f/1.0L USM	Canon	Canon EF	50	1
+Canon EF 50mm f/1.2L USM	Canon	Canon EF	50	1.2
+Canon EF 50mm f/1.4 USM	Canon	Canon EF	50	1.4
+Canon EF 50mm f/1.8	Canon	Canon EF	50	1.8
+Canon EF 50mm f/1.8 II	Canon	Canon EF	50	1.8
+Canon EF 50mm f/1.8 STM	Canon	Canon EF	50	1.8
+Canon EF 50mm f/2.5 Compact Macro	Canon	Canon EF	50	2.5
+Canon EF 70-200mm f/2.8L USM	Canon	Canon EF	70-200	2.8
+Canon EF 70-200mm f/4L USM	Canon	Canon EF	70-200	4
+Canon EF 70-210mm f/4	Canon	Canon EF	70-210	4
+Canon EF 75-300mm f/4-5.6	Canon	Canon EF	75-300	4
+Canon EF 80-200mm f/2.8L	Canon	Canon EF	80-200	2.8
+Canon EF 85mm f/1.2L II USM	Canon	Canon EF	85	1.2
+Canon EF 85mm f/1.2L USM	Canon	Canon EF	85	1.2
+Canon EF 85mm f/1.8 USM	Canon	Canon EF	85	1.8
+Canon FD 100-200mm f/5.6	Canon	Canon FD	100-200	5.6
+Canon FD 100-200mm f/5.6 S.C.	Canon	Canon FD	100-200	5.6
+Canon FD 100mm f/2	Canon	Canon FD	100	2
+Canon FD 100mm f/2.8	Canon	Canon FD	100	2.8
+Canon FD 100mm f/2.8 S.S.C.	Canon	Canon FD	100	2.8
+Canon FD 135mm f/2	Canon	Canon FD	135	2
+Canon FD 135mm f/2.5	Canon	Canon FD	135	2.5
+Canon FD 135mm f/2.5 S.C.	Canon	Canon FD	135	2.5
+Canon FD 135mm f/3.5	Canon	Canon FD	135	3.5
+Canon FD 135mm f/3.5 S.C.	Canon	Canon FD	135	3.5
+Canon FD 17mm f/4	Canon	Canon FD	17	4
+Canon FD 17mm f/4 S.S.C.	Canon	Canon FD	17	4
+Canon FD 200mm f/2.8	Canon	Canon FD	200	2.8
+Canon FD 200mm f/2.8 S.S.C.	Canon	Canon FD	200	2.8
+Canon FD 200mm f/4	Canon	Canon FD	200	4
+Canon FD 200mm f/4 S.S.C.	Canon	Canon FD	200	4
+Canon FD 20mm f/2.8 S.S.C.	Canon	Canon FD	20	2.8
+Canon FD 24-35mm f/3.5 Aspherical	Canon	Canon FD	24-35	3.5
+Canon FD 24mm f/1.4 L	Canon	Canon FD	24	1.4
+Canon FD 24mm f/1.4 S.S.C. Aspherical	Canon	Canon FD	24	1.4
+Canon FD 24mm f/2.8	Canon	Canon FD	24	2.8
+Canon FD 24mm f/2.8 S.S.C.	Canon	Canon FD	24	2.8
+Canon FD 28-50mm f/3.5 S.S.C.	Canon	Canon FD	28-50	3.5
+Canon FD 28mm f/2	Canon	Canon FD	28	2
+Canon FD 28mm f/2 S.S.C.	Canon	Canon FD	28	2
+Canon FD 28mm f/2.8	Canon	Canon FD	28	2.8
+Canon FD 28mm f/2.8 S.C.	Canon	Canon FD	28	2.8
+Canon FD 28mm f/3.5	Canon	Canon FD	28	3.5
+Canon FD 28mm f/3.5 S.C.	Canon	Canon FD	28	3.5
+Canon FD 300mm f/2.8 S.S.C. Fluorite	Canon	Canon FD	300	2.8
+Canon FD 300mm f/4 L	Canon	Canon FD	300	4
+Canon FD 300mm f/4 S.S.C.	Canon	Canon FD	300	4
+Canon FD 300mm f/5.6	Canon	Canon FD	300	5.6
+Canon FD 300mm f/5.6 S.C.	Canon	Canon FD	300	5.6
+Canon FD 300mm f/5.6 S.S.C.	Canon	Canon FD	300	5.6
+Canon FD 35-70mm f/3.5 S.S.C.	Canon	Canon FD	35-70	3.5
+Canon FD 35mm f/2	Canon	Canon FD	35	2
+Canon FD 35mm f/2 (III)	Canon	Canon FD	35	2
+Canon FD 35mm f/2 S.S.C.	Canon	Canon FD	35	2
+Canon FD 35mm f/3.5	Canon	Canon FD	35	3.5
+Canon FD 35mm f/3.5 S.C.	Canon	Canon FD	35	3.5
+Canon FD 35mm f/3.5 S.C. (III)	Canon	Canon FD	35	3.5
+Canon FD 400mm f/4.5 S.S.C.	Canon	Canon FD	400	4.5
+Canon FD 500mm f/4.5L	Canon	Canon FD	500	4.5
+Canon FD 50mm f/1.2 L	Canon	Canon FD	50	1.2
+Canon FD 50mm f/1.4	Canon	Canon FD	50	1.4
+Canon FD 50mm f/1.4 S.S.C.	Canon	Canon FD	50	1.4
+Canon FD 50mm f/1.8	Canon	Canon FD	50	1.8
+Canon FD 50mm f/1.8 S.C.	Canon	Canon FD	50	1.8
+Canon FD 50mm f/3.5 Macro	Canon	Canon FD	50	3.5
+Canon FD 55mm f/1.2	Canon	Canon FD	55	1.2
+Canon FD 55mm f/1.2 AL	Canon	Canon FD	55	1.2
+Canon FD 55mm f/1.2 S.S.C.	Canon	Canon FD	55	1.2
+Canon FD 55mm f/1.2 S.S.C. AL	Canon	Canon FD	55	1.2
+Canon FD 55mm f/1.2 S.S.C. Aspherical	Canon	Canon FD	55	1.2
+Canon FD 600mm f/4.5 S.S.C.	Canon	Canon FD	600	4.5
+Canon FD 80-200mm f/4 S.S.C.	Canon	Canon FD	80-200	4
+Canon FD 85-300mm f/4.5 S.S.C.	Canon	Canon FD	85-300	4.5
+Canon FD 85mm f/1.2 Aspherical	Canon	Canon FD	85	1.2
+Canon FD 85mm f/1.2 L	Canon	Canon FD	85	1.2
+Canon FD 85mm f/1.8	Canon	Canon FD	85	1.8
+Canon FD M 100mm f/4 S.C.	Canon	Canon FD	100	4
+Canon FD M 50mm f/3.5 S.S.C.	Canon	Canon FD	50	3.5
+Canon Fish-Eye FD 15mm f/2.8 S.S.C.	Canon	Canon FD	15	2.8
+Canon FL 135mm f/3.5	Canon	Canon FD	135	3.5
+Canon FL 35mm f/2.5	Canon	Canon FD	35	2.5
+Canon FL 50mm f/1.4	Canon	Canon FD	50	1.4
+Canon FL 50mm f/1.8	Canon	Canon FD	50	1.8
+Canon FL 58mm f/1.2	Canon	Canon FD	58	1.2
+Canon Macrophoto Lens 20mm f/2.8	Canon	Canon FD	20	2.8
+Canon Macrophoto Lens 35mm f/2.8	Canon	Canon FD	35	2.8
+Canon New FD 100-200mm f/5.6	Canon	Canon FD	100-200	5.6
+Canon New FD 100-300mm f/5.6	Canon	Canon FD	100-300	5.6
+Canon New FD 100-300mm f/5.6L	Canon	Canon FD	100-300	5.6
+Canon New FD 100mm f/2	Canon	Canon FD	100	2
+Canon New FD 100mm f/2.8	Canon	Canon FD	100	2.8
+Canon New FD 135mm f/2	Canon	Canon FD	135	2
+Canon New FD 135mm f/2.8	Canon	Canon FD	135	2.8
+Canon New FD 135mm f/3.5	Canon	Canon FD	135	3.5
+Canon New FD 150-600mm f/5.6L	Canon	Canon FD	150-600	5.6
+Canon New FD 17mm f/4	Canon	Canon FD	17	4
+Canon New FD 20-35mm f/3.5L	Canon	Canon FD	20-35	3.5
+Canon New FD 200mm f/1.8L	Canon	Canon FD	200	1.8
+Canon New FD 200mm f/2.8	Canon	Canon FD	200	2.8
+Canon New FD 200mm f/4	Canon	Canon FD	200	4
+Canon New FD 20mm f/2.8	Canon	Canon FD	20	2.8
+Canon New FD 24-35mm f/3.5L	Canon	Canon FD	24-35	3.5
+Canon New FD 24mm f/1.4L	Canon	Canon FD	24	1.4
+Canon New FD 24mm f/2	Canon	Canon FD	24	2
+Canon New FD 24mm f/2.8	Canon	Canon FD	24	2.8
+Canon New FD 28-50mm f/3.5	Canon	Canon FD	28-50	3.5
+Canon New FD 28-55mm f/3.5-4.5	Canon	Canon FD	28-55	3.5
+Canon New FD 28-85mm f/4	Canon	Canon FD	28-85	4
+Canon New FD 28mm f/2	Canon	Canon FD	28	2
+Canon New FD 28mm f/2.8	Canon	Canon FD	28	2.8
+Canon New FD 300mm f/2.8L	Canon	Canon FD	300	2.8
+Canon New FD 300mm f/4	Canon	Canon FD	300	4
+Canon New FD 300mm f/4L	Canon	Canon FD	300	4
+Canon New FD 300mm f/5.6	Canon	Canon FD	300	5.6
+Canon New FD 35-105mm f/3.5	Canon	Canon FD	35-105	3.5
+Canon New FD 35-105mm f/3.5-4.5	Canon	Canon FD	35-105	3.5
+Canon New FD 35-70mm f/3.5	Canon	Canon FD	35-70	3.5
+Canon New FD 35-70mm f/3.5-4.5	Canon	Canon FD	35-70	3.5
+Canon New FD 35-70mm f/4	Canon	Canon FD	35-70	4
+Canon New FD 35-70mm f/4 AF	Canon	Canon FD	35-70	4
+Canon New FD 35mm f/2	Canon	Canon FD	35	2
+Canon New FD 400mm f/2.8L	Canon	Canon FD	400	2.8
+Canon New FD 400mm f/4.5	Canon	Canon FD	400	4.5
+Canon New FD 50-135mm f/3.5	Canon	Canon FD	50-135	3.5
+Canon New FD 50-300mm f/4.5L	Canon	Canon FD	50-300	4.5
+Canon New FD 500mm f/4.5L	Canon	Canon FD	500	4.5
+Canon New FD 50mm f/1.2	Canon	Canon FD	50	1.2
+Canon New FD 50mm f/1.2L	Canon	Canon FD	50	1.2
+Canon New FD 50mm f/1.4	Canon	Canon FD	50	1.4
+Canon New FD 50mm f/1.8	Canon	Canon FD	50	1.8
+Canon New FD 50mm f/2	Canon	Canon FD	50	2
+Canon New FD 600mm f/4.5	Canon	Canon FD	600	4.5
+Canon New FD 70-150mm f/4.5	Canon	Canon FD	70-150	4.5
+Canon New FD 70-210mm f/4	Canon	Canon FD	70-210	4
+Canon New FD 75-200mm f/4.5	Canon	Canon FD	75-200	4.5
+Canon New FD 80-200mm f/4	Canon	Canon FD	80-200	4
+Canon New FD 80-200mm f/4L	Canon	Canon FD	80-200	4
+Canon New FD 85-300mm f/4.5	Canon	Canon FD	85-300	4.5
+Canon New FD 85mm f/1.2L	Canon	Canon FD	85	1.2
+Canon New FD 85mm f/1.8	Canon	Canon FD	85	1.8
+Canon New FD 85mm f/2.8 Soft Focus	Canon	Canon FD	85	2.8
+Canon New Fish-Eye FD 15mm f/2.8	Canon	Canon FD	15	2.8
+Canon New Macro FD 100mm f/4	Canon	Canon FD	100	4
+Canon New Macro FD 200mm f/4	Canon	Canon FD	200	4
+Canon New Macro FD 50mm f/3.5	Canon	Canon FD	50	3.5
+Canon New Reflex 500mm f/8	Canon	Canon FD	500	8
+Canon Reflex 500mm f/8 S.S.C.	Canon	Canon FD	500	8
+Canon TS 35mm f/2.8 S.S.C.	Canon	Canon FD	35	2.8
+Canon TS-E 24mm f/3.5L	Canon	Canon EF	24	3.5
+Canon TS-E 45mm f/2.8	Canon	Canon EF	45	2.8
+Canon TS-E 90mm f/2.8	Canon	Canon EF	90	2.8
+Carl Zeiss Jena Biometar 120mm f/2.8	Carl Zeiss Jena	Pentacon Six	120	2.8
+Carl Zeiss Jena Biometar 80mm f/2.8	Carl Zeiss Jena	Pentacon Six	80	2.8
+Carl Zeiss Jena Biometar 80mm f/2.8 M42	Carl Zeiss Jena	M42	80	2.8
+Carl Zeiss Jena Biotar 58mm f/2	Carl Zeiss Jena	M42	58	2
+Carl Zeiss Jena Biotar 58mm f/2 Exakta	Carl Zeiss Jena	Exakta	58	2
+Carl Zeiss Jena Flektogon 20mm f/2.8	Carl Zeiss Jena	M42	20	2.8
+Carl Zeiss Jena Flektogon 25mm f/4	Carl Zeiss Jena	M42	25	4
+Carl Zeiss Jena Flektogon 35mm f/2.4	Carl Zeiss Jena	M42	35	2.4
+Carl Zeiss Jena Flektogon 35mm f/2.8	Carl Zeiss Jena	M42	35	2.8
+Carl Zeiss Jena Flektogon 50mm f/4	Carl Zeiss Jena	Pentacon Six	50	4
+Carl Zeiss Jena Flektogon 65mm f/2.8	Carl Zeiss Jena	Pentacon Six	65	2.8
+Carl Zeiss Jena Jenazoom 35-70mm f/3.5	Carl Zeiss Jena	M42	35-70	3.5
+Carl Zeiss Jena Jenazoom 80-200mm f/4.5	Carl Zeiss Jena	M42	80-200	4.5
+Carl Zeiss Jena Pancolar 50mm f/1.8	Carl Zeiss Jena	M42	50	1.8
+Carl Zeiss Jena Pancolar 50mm f/2	Carl Zeiss Jena	M42	50	2
+Carl Zeiss Jena Pancolar 55mm f/1.4	Carl Zeiss Jena	M42	55	1.4
+Carl Zeiss Jena Pancolar 80mm f/1.8	Carl Zeiss Jena	M42	80	1.8
+Carl Zeiss Jena Prakticar 20mm f/2.8	Carl Zeiss Jena	Praktica B	20	2.8
+Carl Zeiss Jena Prakticar 50mm f/1.4	Carl Zeiss Jena	Praktica B	50	1.4
+Carl Zeiss Jena Sonnar 135mm f/3.5	Carl Zeiss Jena	M42	135	3.5
+Carl Zeiss Jena Sonnar 180mm f/2.8	Carl Zeiss Jena	M42	180	2.8
+Carl Zeiss Jena Sonnar 200mm f/2.8	Carl Zeiss Jena	M42	200	2.8
+Carl Zeiss Jena Sonnar 300mm f/4	Carl Zeiss Jena	Pentacon Six	300	4
+Carl Zeiss Jena Sonnar 300mm f/4 M42	Carl Zeiss Jena	M42	300	4
+Carl Zeiss Jena Tessar 50mm f/2.8	Carl Zeiss Jena	M42	50	2.8
+Carl Zeiss Jena Tessar 50mm f/2.8 Exakta	Carl Zeiss Jena	Exakta	50	2.8
+Carl Zeiss Jena Tessar 50mm f/3.5	Carl Zeiss Jena	M42	50	3.5
+Carl Zeiss Jena Tessar 80mm f/2.8	Carl Zeiss Jena	Pentacon Six	80	2.8
+Contax G Biogon 21mm f/2.8	Zeiss	Contax G	21	2.8
+Contax G Biogon 28mm f/2.8	Zeiss	Contax G	28	2.8
+Contax G Hologon 16mm f/8	Zeiss	Contax G	16	8
+Contax G Planar 35mm f/2	Zeiss	Contax G	35	2
+Contax G Planar 45mm f/2	Zeiss	Contax G	45	2
+Contax G Sonnar 90mm f/2.8	Zeiss	Contax G	90	2.8
+Contax G Vario-Sonnar 35-70mm f/3.5-5.6	Zeiss	Contax G	35-70	3.5
+Fujinon 50mm f/1.4 EBC	Fujica	M42	50	1.4
+Fujinon 55mm f/1.8	Fujica	M42	55	1.8
+Fujinon 55mm f/2.2	Fujica	M42	55	2.2
+Fujinon GX 100mm f/4	Fujifilm	Fujifilm GX680	100	4
+Fujinon GX 125mm f/3.2	Fujifilm	Fujifilm GX680	125	3.2
+Fujinon GX 180mm f/3.2	Fujifilm	Fujifilm GX680	180	3.2
+Fujinon GX 80mm f/5.6	Fujifilm	Fujifilm GX680	80	5.6
+Fujinon SW 90mm f/8	Fujifilm		90	8
+Fujinon W 125mm f/5.6	Fujifilm		125	5.6
+Fujinon W 150mm f/5.6	Fujifilm		150	5.6
+Fujinon W 210mm f/5.6	Fujifilm		210	5.6
+Graflex Optar 135mm f/4.7	Graflex		135	4.7
+Hanimex 135mm f/2.8	Hanimex		135	2.8
+Hasselblad HC 100mm f/2.2	Hasselblad	Hasselblad H	100	2.2
+Hasselblad HC 150mm f/3.2	Hasselblad	Hasselblad H	150	3.2
+Hasselblad HC 210mm f/4	Hasselblad	Hasselblad H	210	4
+Hasselblad HC 35mm f/3.5	Hasselblad	Hasselblad H	35	3.5
+Hasselblad HC 50-110mm f/3.5-4.5	Hasselblad	Hasselblad H	50-110	3.5
+Hasselblad HC 50mm f/3.5	Hasselblad	Hasselblad H	50	3.5
+Hasselblad HC 80mm f/2.8	Hasselblad	Hasselblad H	80	2.8
+Helios 103 53mm f/1.8	KMZ	Contax RF	53	1.8
+Helios 44-2 58mm f/2	KMZ	M42	58	2
+Helios 44M 58mm f/2	KMZ	M42	58	2
+Helios-103 53mm f/1.8 Contax	Arsenal	Contax RF	53	1.8
+Helios-44 58mm f/2	KMZ	M42	58	2
+Helios-44K-4 58mm f/2	KMZ	Pentax K	58	2
+Helios-44M-4 58mm f/2	KMZ	M42	58	2
+Helios-44M-6 58mm f/2	KMZ	M42	58	2
+Helios-44M-7 58mm f/2	KMZ	M42	58	2
+Helios-81N 50mm f/2	Arsenal	Nikon F	50	2
+Industar-22 50mm f/3.5	KMZ	Leica L39/LTM	50	3.5
+Industar-26M 50mm f/2.8	KMZ	Leica L39/LTM	50	2.8
+Industar-26M 50mm f/2.8 LTM	KMZ	Leica L39/LTM	50	2.8
+Industar-29 80mm f/2.8	Arsenal	Kiev 88	80	2.8
+Industar-50-2 50mm f/3.5	KMZ	M42	50	3.5
+Industar-50-2 50mm f/3.5 M42	KMZ	M42	50	3.5
+Industar-61 52mm f/2.8	KMZ	Leica L39/LTM	52	2.8
+Industar-61 L/D 55mm f/2.8	LZOS	Leica L39/LTM	55	2.8
+Industar-61 L/Z 50mm f/2.8	LZOS	M42	50	2.8
+Jupiter-11 135mm f/4	KMZ	Leica L39/LTM	135	4
+Jupiter-11 135mm f/4 LTM	KMZ	Leica L39/LTM	135	4
+Jupiter-11A 135mm f/4	KMZ	M42	135	4
+Jupiter-12 35mm f/2.8 Contax	KMZ	Contax RF	35	2.8
+Jupiter-12 35mm f/2.8 LTM	KMZ	Leica L39/LTM	35	2.8
+Jupiter-21M 200mm f/4	KMZ	M42	200	4
+Jupiter-3 50mm f/1.5	KMZ	Leica L39/LTM	50	1.5
+Jupiter-3 50mm f/1.5 LTM	KMZ	Leica L39/LTM	50	1.5
+Jupiter-36B 250mm f/3.5	Arsenal	Pentacon Six	250	3.5
+Jupiter-36B 250mm f/3.5 (Kiev 88)	Arsenal	Kiev 88	250	3.5
+Jupiter-37A 135mm f/3.5	LZOS	M42	135	3.5
+Jupiter-8 50mm f/2	KMZ	Leica L39/LTM	50	2
+Jupiter-8 50mm f/2 Contax	KMZ	Contax RF	50	2
+Jupiter-8 50mm f/2 LTM	KMZ	Leica L39/LTM	50	2
+Jupiter-9 85mm f/2	KMZ		85	2
+Jupiter-9 85mm f/2 Contax	KMZ	Contax RF	85	2
+Jupiter-9 85mm f/2 LTM	KMZ	Leica L39/LTM	85	2
+Jupiter-9 85mm f/2 M42	LZOS	M42	85	2
+Kaleinar-3B 150mm f/2.8	Arsenal	Pentacon Six	150	2.8
+Kiron 105mm f/2.8 Macro	Kiron		105	2.8
+Kiron 28mm f/2	Kiron		28	2
+Kodak Aero Ektar 178mm f/2.5	Kodak		178	2.5
+Kodak Ektar 127mm f/4.7	Kodak		127	4.7
+Konica Hexanon AR 100mm f/2.8	Konica	Konica AR	100	2.8
+Konica Hexanon AR 135mm f/3.2	Konica	Konica AR	135	3.2
+Konica Hexanon AR 200mm f/3.5	Konica	Konica AR	200	3.5
+Konica Hexanon AR 21mm f/4	Konica	Konica AR	21	4
+Konica Hexanon AR 24mm f/2.8	Konica	Konica AR	24	2.8
+Konica Hexanon AR 28mm f/1.8	Konica	Konica AR	28	1.8
+Konica Hexanon AR 28mm f/3.5	Konica	Konica AR	28	3.5
+Konica Hexanon AR 35-70mm f/3.5-4.5	Konica	Konica AR	35-70	3.5
+Konica Hexanon AR 35mm f/2	Konica	Konica AR	35	2
+Konica Hexanon AR 40mm f/1.8	Konica	Konica AR	40	1.8
+Konica Hexanon AR 50mm f/1.4	Konica	Konica AR	50	1.4
+Konica Hexanon AR 50mm f/1.7	Konica	Konica AR	50	1.7
+Konica Hexanon AR 57mm f/1.2	Konica	Konica AR	57	1.2
+Konica Hexanon AR 85mm f/1.8	Konica	Konica AR	85	1.8
+Konica Minolta AF 35mm f/1.4 G	Minolta	Minolta A	35	1.4
+Konica Minolta AF Zoom 17-35mm f/2.8-4	Minolta	Minolta A	17-35	2.8
+Konica Minolta AF Zoom 28-75mm f/2.8	Minolta	Minolta A	28-75	2.8
+Kowa 150mm f/3.5	Kowa	Kowa Six	150	3.5
+Kowa 250mm f/4.5	Kowa	Kowa Six	250	4.5
+Kowa 40mm f/4	Kowa	Kowa Six	40	4
+Kowa 55mm f/3.5	Kowa	Kowa Six	55	3.5
+Kowa 85mm f/2.8	Kowa	Kowa Six	85	2.8
+Leica APO-Macro-Elmarit-R 100mm f/2.8	Leica	Leica R	100	2.8
+Leica APO-Summicron-M 50mm f/2 ASPH	Leica	Leica M	50	2
+Leica APO-Summicron-M 75mm f/2	Leica	Leica M	75	2
+Leica APO-Summicron-M 75mm f/2 ASPH	Leica	Leica M	75	2
+Leica APO-Summicron-M 90mm f/2	Leica	Leica M	90	2
+Leica APO-Summicron-R 180mm f/2	Leica	Leica R	180	2
+Leica APO-Telyt-M 135mm f/3.4	Leica	Leica M	135	3.4
+Leica Elmar 50mm f/2.8	Leica	Leica M	50	2.8
+Leica Elmar 50mm f/3.5	Leica	Leica L39/LTM	50	3.5
+Leica Elmar 90mm f/4	Leica	Leica L39/LTM	90	4
+Leica Elmar-C 90mm f/4	Leica	Leica M	90	4
+Leica Elmar-M 24mm f/3.8 ASPH	Leica	Leica M	24	3.8
+Leica Elmar-M 50mm f/2.8	Leica	Leica M	50	2.8
+Leica Elmarit-M 135mm f/2.8	Leica	Leica M	135	2.8
+Leica Elmarit-M 21mm f/2.8 ASPH	Leica	Leica M	21	2.8
+Leica Elmarit-M 24mm f/2.8 ASPH	Leica	Leica M	24	2.8
+Leica Elmarit-M 28mm f/2.8	Leica	Leica M	28	2.8
+Leica Elmarit-M 28mm f/2.8 ASPH	Leica	Leica M	28	2.8
+Leica Elmarit-M 35mm f/2.8	Leica	Leica M	35	2.8
+Leica Elmarit-M 90mm f/2.8	Leica	Leica M	90	2.8
+Leica Elmarit-R 135mm f/2.8	Leica	Leica R	135	2.8
+Leica Elmarit-R 180mm f/2.8	Leica	Leica R	180	2.8
+Leica Elmarit-R 19mm f/2.8	Leica	Leica R	19	2.8
+Leica Elmarit-R 24mm f/2.8	Leica	Leica R	24	2.8
+Leica Elmarit-R 28mm f/2.8	Leica	Leica R	28	2.8
+Leica Elmarit-R 35mm f/2.8	Leica	Leica R	35	2.8
+Leica Elmarit-R 90mm f/2.8	Leica	Leica R	90	2.8
+Leica Fisheye-Elmarit-R 16mm f/2.8	Leica	Leica R	16	2.8
+Leica Hektor 135mm f/4.5	Leica	Leica L39/LTM	135	4.5
+Leica Macro-Elmar-M 90mm f/4	Leica	Leica M	90	4
+Leica Macro-Elmarit-R 60mm f/2.8	Leica	Leica R	60	2.8
+Leica Noctilux-M 50mm f/0.95	Leica	Leica M	50	0.95
+Leica Noctilux-M 50mm f/1	Leica	Leica M	50	1
+Leica Noctilux-M 75mm f/1.25 ASPH	Leica	Leica M	75	1.25
+Leica Summar 50mm f/2	Leica	Leica L39/LTM	50	2
+Leica Summarit 50mm f/1.5	Leica	Leica M	50	1.5
+Leica Summarit-M 35mm f/2.5	Leica	Leica M	35	2.5
+Leica Summarit-M 50mm f/2.5	Leica	Leica M	50	2.5
+Leica Summarit-M 75mm f/2.5	Leica	Leica M	75	2.5
+Leica Summarit-M 90mm f/2.5	Leica	Leica M	90	2.5
+Leica Summaron 28mm f/5.6 LTM	Leica	Leica L39/LTM	28	5.6
+Leica Summaron 35mm f/2.8	Leica	Leica M	35	2.8
+Leica Summaron 35mm f/3.5	Leica	Leica M	35	3.5
+Leica Summaron 35mm f/3.5 LTM	Leica	Leica L39/LTM	35	3.5
+Leica Summaron-M 28mm f/5.6	Leica	Leica M	28	5.6
+Leica Summicron 50mm f/2 LTM	Leica	Leica L39/LTM	50	2
+Leica Summicron-C 40mm f/2	Leica	Leica M	40	2
+Leica Summicron-M 28mm f/2 ASPH	Leica	Leica M	28	2
+Leica Summicron-M 35mm f/2	Leica	Leica M	35	2
+Leica Summicron-M 35mm f/2 ASPH	Leica	Leica M	35	2
+Leica Summicron-M 50mm f/2	Leica	Leica M	50	2
+Leica Summicron-M 90mm f/2	Leica	Leica M	90	2
+Leica Summicron-R 35mm f/2	Leica	Leica R	35	2
+Leica Summicron-R 50mm f/2	Leica	Leica R	50	2
+Leica Summicron-R 90mm f/2	Leica	Leica R	90	2
+Leica Summilux-M 21mm f/1.4 ASPH	Leica	Leica M	21	1.4
+Leica Summilux-M 24mm f/1.4 ASPH	Leica	Leica M	24	1.4
+Leica Summilux-M 28mm f/1.4 ASPH	Leica	Leica M	28	1.4
+Leica Summilux-M 35mm f/1.4	Leica	Leica M	35	1.4
+Leica Summilux-M 35mm f/1.4 ASPH	Leica	Leica M	35	1.4
+Leica Summilux-M 50mm f/1.4	Leica	Leica M	50	1.4
+Leica Summilux-M 50mm f/1.4 (pre-ASPH)	Leica	Leica M	50	1.4
+Leica Summilux-M 50mm f/1.4 ASPH	Leica	Leica M	50	1.4
+Leica Summilux-M 75mm f/1.4	Leica	Leica M	75	1.4
+Leica Summilux-M 90mm f/1.5 ASPH	Leica	Leica M	90	1.5
+Leica Summilux-R 35mm f/1.4	Leica	Leica R	35	1.4
+Leica Summilux-R 50mm f/1.4	Leica	Leica R	50	1.4
+Leica Summilux-R 80mm f/1.4	Leica	Leica R	80	1.4
+Leica Summitar 50mm f/2	Leica	Leica L39/LTM	50	2
+Leica Super-Angulon 21mm f/3.4	Leica	Leica M	21	3.4
+Leica Super-Angulon-R 21mm f/4	Leica	Leica R	21	4
+Leica Super-Elmar-M 18mm f/3.8 ASPH	Leica	Leica M	18	3.8
+Leica Super-Elmar-M 21mm f/3.4 ASPH	Leica	Leica M	21	3.4
+Leica Super-Elmar-R 15mm f/3.5	Leica	Leica R	15	3.5
+Leica Tele-Elmar-M 135mm f/4	Leica	Leica M	135	4
+Leica Telyt-R 250mm f/4	Leica	Leica R	250	4
+Leica Tri-Elmar-M 16-18-21mm f/4 ASPH	Leica	Leica M	16-21	4
+Leica Tri-Elmar-M 28-35-50mm f/4 ASPH	Leica	Leica M	28-50	4
+Leica Vario-APO-Elmarit-R 70-180mm f/2.8	Leica	Leica R	70-180	2.8
+Leica Vario-Elmar-R 28-70mm f/3.5-4.5	Leica	Leica R	28-70	3.5
+Leica Vario-Elmar-R 35-70mm f/4	Leica	Leica R	35-70	4
+Leica Vario-Elmar-R 70-210mm f/4	Leica	Leica R	70-210	4
+Leica Vario-Elmar-R 80-200mm f/4	Leica	Leica R	80-200	4
+Leica Xenon 50mm f/1.5	Leica	Leica L39/LTM	50	1.5
+Lensbaby Composer Pro	Lensbaby			
+Lensbaby Sol 45mm f/3.5	Lensbaby		45	3.5
+Lensbaby Velvet 56mm f/1.6	Lensbaby		56	1.6
+Light Lens Lab 35mm f/2 8-element	Light Lens Lab	Leica M	35	2
+Light Lens Lab 50mm f/2 Rigid	Light Lens Lab	Leica M	50	2
+LOMO Minitar-1 32mm f/2.8	Lomo		32	2.8
+Lomography Daguerreotype Achromat 2.9/64	Lomography			2.9
+Lomography Petzval 85mm f/2.2	Lomography		85	2.2
+Mamiya AF 105-210mm f/4.5 ULD	Mamiya	Mamiya 645	105-210	4.5
+Mamiya AF 150mm f/3.5	Mamiya	Mamiya 645	150	3.5
+Mamiya AF 210mm f/4 ULD	Mamiya	Mamiya 645	210	4
+Mamiya AF 300mm f/4.5 APO	Mamiya	Mamiya 645	300	4.5
+Mamiya AF 35mm f/3.5	Mamiya	Mamiya 645	35	3.5
+Mamiya AF 45mm f/2.8	Mamiya	Mamiya 645	45	2.8
+Mamiya AF 55-110mm f/4.5	Mamiya	Mamiya 645	55-110	4.5
+Mamiya AF 55mm f/2.8	Mamiya	Mamiya 645	55	2.8
+Mamiya AF 80mm f/2.8	Mamiya	Mamiya 645	80	2.8
+Mamiya G 150mm f/4.5 L	Mamiya	Mamiya 6	150	4.5
+Mamiya G 50mm f/4 L	Mamiya	Mamiya 6	50	4
+Mamiya G 75mm f/3.5 L	Mamiya	Mamiya 6	75	3.5
+Mamiya N 150mm f/4.5 L	Mamiya	Mamiya 7	150	4.5
+Mamiya N 210mm f/8 L	Mamiya	Mamiya 7	210	8
+Mamiya N 43mm f/4.5 L	Mamiya	Mamiya 7	43	4.5
+Mamiya N 50mm f/4.5 L	Mamiya	Mamiya 7	50	4.5
+Mamiya N 65mm f/4 L	Mamiya	Mamiya 7	65	4
+Mamiya N 80mm f/4 L	Mamiya	Mamiya 7	80	4
+Mamiya Sekor 100mm f/2.8 Press	Mamiya	Mamiya Press	100	2.8
+Mamiya Sekor 100mm f/3.5 Press	Mamiya	Mamiya Press	100	3.5
+Mamiya Sekor 105mm f/3.5 TLR	Mamiya	Mamiya C	105	3.5
+Mamiya Sekor 120mm f/4 Macro D	Mamiya	Mamiya 645	120	4
+Mamiya Sekor 127mm f/4.7 Press	Mamiya	Mamiya Press	127	4.7
+Mamiya Sekor 135mm f/4.5 TLR	Mamiya	Mamiya C	135	4.5
+Mamiya Sekor 150mm f/5.6 Press	Mamiya	Mamiya Press	150	5.6
+Mamiya Sekor 180mm f/4.5 Super TLR	Mamiya	Mamiya C	180	4.5
+Mamiya Sekor 250mm f/5 Press	Mamiya	Mamiya Press	250	5
+Mamiya Sekor 250mm f/6.3 TLR	Mamiya	Mamiya C	250	6.3
+Mamiya Sekor 50mm f/6.3 Press	Mamiya	Mamiya Press	50	6.3
+Mamiya Sekor 55mm f/4.5 TLR	Mamiya	Mamiya C	55	4.5
+Mamiya Sekor 65mm f/3.5 TLR	Mamiya	Mamiya C	65	3.5
+Mamiya Sekor 65mm f/6.3 Press	Mamiya	Mamiya Press	65	6.3
+Mamiya Sekor 75mm f/5.6 Press	Mamiya	Mamiya Press	75	5.6
+Mamiya Sekor 80mm f/2.8 TLR	Mamiya	Mamiya C	80	2.8
+Mamiya Sekor 80mm f/3.7 TLR	Mamiya	Mamiya C	80	3.7
+Mamiya Sekor 90mm f/3.5 Press	Mamiya	Mamiya Press	90	3.5
+Mamiya Sekor A 120mm f/4 Macro	Mamiya	Mamiya 645	120	4
+Mamiya Sekor A 150mm f/2.8 APO	Mamiya	Mamiya 645	150	2.8
+Mamiya Sekor A 150mm f/3.8 N/L	Mamiya	Mamiya 645	150	3.8
+Mamiya Sekor A 200mm f/2.8 APO	Mamiya	Mamiya 645	200	2.8
+Mamiya Sekor A 300mm f/2.8 APO	Mamiya	Mamiya 645	300	2.8
+Mamiya Sekor A 55mm f/2.8 N/L	Mamiya	Mamiya 645	55	2.8
+Mamiya Sekor A 80mm f/2.8 N/L	Mamiya	Mamiya 645	80	2.8
+Mamiya Sekor AF 150mm f/2.8 IF D	Mamiya	Mamiya 645	150	2.8
+Mamiya Sekor AF 28mm f/4.5 D	Mamiya	Mamiya 645	28	4.5
+Mamiya Sekor AF 75-150mm f/4.5 D	Mamiya	Mamiya 645	75-150	4.5
+Mamiya Sekor APO 210mm f/4.5	Mamiya	Mamiya RB/RZ	210	4.5
+Mamiya Sekor C 105-210mm f/4.5 ULD	Mamiya	Mamiya 645	105-210	4.5
+Mamiya Sekor C 110mm f/2.8	Mamiya	Mamiya 645	110	2.8
+Mamiya Sekor C 127mm f/3.8	Mamiya	Mamiya RB/RZ	127	3.8
+Mamiya Sekor C 140mm f/4.5 Macro	Mamiya	Mamiya RB/RZ	140	4.5
+Mamiya Sekor C 145mm f/4 Soft Focus	Mamiya	Mamiya 645	145	4
+Mamiya Sekor C 150mm f/3.5 N	Mamiya	Mamiya 645	150	3.5
+Mamiya Sekor C 150mm f/4 Soft Focus	Mamiya	Mamiya RB/RZ	150	4
+Mamiya Sekor C 180mm f/4.5	Mamiya	Mamiya RB/RZ	180	4.5
+Mamiya Sekor C 210mm f/4 N	Mamiya	Mamiya 645	210	4
+Mamiya Sekor C 24mm f/4 Fisheye ULD	Mamiya	Mamiya 645	24	4
+Mamiya Sekor C 250mm f/4.5	Mamiya	Mamiya RB/RZ	250	4.5
+Mamiya Sekor C 300mm f/5.6 N ULD	Mamiya	Mamiya 645	300	5.6
+Mamiya Sekor C 35mm f/3.5 N	Mamiya	Mamiya 645	35	3.5
+Mamiya Sekor C 360mm f/6.3	Mamiya	Mamiya RB/RZ	360	6.3
+Mamiya Sekor C 37mm f/4.5 Fisheye	Mamiya	Mamiya RB/RZ	37	4.5
+Mamiya Sekor C 45mm f/2.8 N	Mamiya	Mamiya 645	45	2.8
+Mamiya Sekor C 500mm f/5.6	Mamiya	Mamiya 645	500	5.6
+Mamiya Sekor C 500mm f/8	Mamiya	Mamiya RB/RZ	500	8
+Mamiya Sekor C 50mm f/4.5	Mamiya	Mamiya RB/RZ	50	4.5
+Mamiya Sekor C 55-110mm f/4.5 N	Mamiya	Mamiya 645	55-110	4.5
+Mamiya Sekor C 55mm f/2.8 N	Mamiya	Mamiya 645	55	2.8
+Mamiya Sekor C 65mm f/4.5	Mamiya	Mamiya RB/RZ	65	4.5
+Mamiya Sekor C 80mm f/1.9 N	Mamiya	Mamiya 645	80	1.9
+Mamiya Sekor C 80mm f/2.8 N	Mamiya	Mamiya 645	80	2.8
+Mamiya Sekor C 80mm f/4 Macro N	Mamiya	Mamiya 645	80	4
+Mamiya Sekor C 90mm f/3.5	Mamiya	Mamiya RB/RZ	90	3.5
+Mamiya Sekor C 90mm f/3.8	Mamiya	Mamiya RB/RZ	90	3.8
+Mamiya Sekor K/L 127mm f/3.5	Mamiya	Mamiya RB/RZ	127	3.5
+Mamiya Sekor K/L 140mm f/4.5 Macro	Mamiya	Mamiya RB/RZ	140	4.5
+Mamiya Sekor K/L 150mm f/3.5	Mamiya	Mamiya RB/RZ	150	3.5
+Mamiya Sekor K/L 180mm f/4.5	Mamiya	Mamiya RB/RZ	180	4.5
+Mamiya Sekor K/L 250mm f/4.5	Mamiya	Mamiya RB/RZ	250	4.5
+Mamiya Sekor K/L 360mm f/6	Mamiya	Mamiya RB/RZ	360	6
+Mamiya Sekor K/L 50mm f/4.5	Mamiya	Mamiya RB/RZ	50	4.5
+Mamiya Sekor K/L 65mm f/4 L	Mamiya	Mamiya RB/RZ	65	4
+Mamiya Sekor K/L 75mm f/3.5 L	Mamiya	Mamiya RB/RZ	75	3.5
+Mamiya Sekor K/L 90mm f/3.5	Mamiya	Mamiya RB/RZ	90	3.5
+Mamiya Sekor L 75mm f/4.5 Shift	Mamiya	Mamiya RB/RZ	75	4.5
+Mamiya Sekor Shift C 50mm f/4	Mamiya	Mamiya 645	50	4
+Mamiya Sekor Z 100-200mm f/5.2 W	Mamiya	Mamiya RB/RZ	100-200	5.2
+Mamiya Sekor Z 110mm f/2.8 W	Mamiya	Mamiya RB/RZ	110	2.8
+Mamiya Sekor Z 127mm f/3.5 W	Mamiya	Mamiya RB/RZ	127	3.5
+Mamiya Sekor Z 140mm f/4.5 Macro W	Mamiya	Mamiya RB/RZ	140	4.5
+Mamiya Sekor Z 150mm f/3.5 W	Mamiya	Mamiya RB/RZ	150	3.5
+Mamiya Sekor Z 180mm f/4 Variable Soft Focus	Mamiya	Mamiya RB/RZ	180	4
+Mamiya Sekor Z 180mm f/4.5 W	Mamiya	Mamiya RB/RZ	180	4.5
+Mamiya Sekor Z 250mm f/4.5 W	Mamiya	Mamiya RB/RZ	250	4.5
+Mamiya Sekor Z 360mm f/6 W	Mamiya	Mamiya RB/RZ	360	6
+Mamiya Sekor Z 37mm f/4.5 Fisheye	Mamiya	Mamiya RB/RZ	37	4.5
+Mamiya Sekor Z 500mm f/8	Mamiya	Mamiya RB/RZ	500	8
+Mamiya Sekor Z 50mm f/4.5 ULD	Mamiya	Mamiya RB/RZ	50	4.5
+Mamiya Sekor Z 50mm f/4.5 W	Mamiya	Mamiya RB/RZ	50	4.5
+Mamiya Sekor Z 65mm f/4 W	Mamiya	Mamiya RB/RZ	65	4
+Mamiya Sekor Z 75mm f/4.5 Shift	Mamiya	Mamiya RB/RZ	75	4.5
+Mamiya Sekor Z 90mm f/3.5 W	Mamiya	Mamiya RB/RZ	90	3.5
+Mamiya/Sekor 50mm f/2	Mamiya	M42	50	2
+Mamiya/Sekor 55mm f/1.4	Mamiya	M42	55	1.4
+MC Zenitar-ME1 50mm f/1.7	KMZ	M42	50	1.7
+Meyer-Optik Domiplan 50mm f/2.8 Exakta	Meyer-Optik Görlitz	Exakta	50	2.8
+Meyer-Optik Görlitz Domiplan 50mm f/2.8	Meyer-Optik Görlitz	M42	50	2.8
+Meyer-Optik Görlitz Lydith 30mm f/3.5	Meyer-Optik Görlitz	M42	30	3.5
+Meyer-Optik Görlitz Orestegon 29mm f/2.8	Meyer-Optik Görlitz	M42	29	2.8
+Meyer-Optik Görlitz Orestegor 300mm f/4	Meyer-Optik Görlitz	Pentacon Six	300	4
+Meyer-Optik Görlitz Oreston 50mm f/1.8	Meyer-Optik Görlitz	M42	50	1.8
+Meyer-Optik Görlitz Orestor 135mm f/2.8	Meyer-Optik Görlitz	M42	135	2.8
+Meyer-Optik Görlitz Primoplan 58mm f/1.9	Meyer-Optik Görlitz	M42	58	1.9
+Meyer-Optik Görlitz Trioplan 100mm f/2.8	Meyer-Optik Görlitz	M42	100	2.8
+Minolta AF 100mm f/2	Minolta	Minolta A	100	2
+Minolta AF 135mm f/2.8	Minolta	Minolta A	135	2.8
+Minolta AF 20mm f/2.8	Minolta	Minolta A	20	2.8
+Minolta AF 20mm f/2.8 New	Minolta	Minolta A	20	2.8
+Minolta AF 24mm f/2.8	Minolta	Minolta A	24	2.8
+Minolta AF 24mm f/2.8 New	Minolta	Minolta A	24	2.8
+Minolta AF 28mm f/2	Minolta	Minolta A	28	2
+Minolta AF 28mm f/2 New	Minolta	Minolta A	28	2
+Minolta AF 28mm f/2.8	Minolta	Minolta A	28	2.8
+Minolta AF 35mm f/1.4	Minolta	Minolta A	35	1.4
+Minolta AF 35mm f/1.4 G New	Minolta	Minolta A	35	1.4
+Minolta AF 35mm f/2	Minolta	Minolta A	35	2
+Minolta AF 35mm f/2 New	Minolta	Minolta A	35	2
+Minolta AF 50mm f/1.4	Minolta	Minolta A	50	1.4
+Minolta AF 50mm f/1.4 New	Minolta	Minolta A	50	1.4
+Minolta AF 50mm f/1.7	Minolta	Minolta A	50	1.7
+Minolta AF 50mm f/1.7 New	Minolta	Minolta A	50	1.7
+Minolta AF 85mm f/1.4	Minolta	Minolta A	85	1.4
+Minolta AF 85mm f/1.4 G	Minolta	Minolta A	85	1.4
+Minolta AF 85mm f/1.4 G Limited	Minolta	Minolta A	85	1.4
+Minolta AF Apo Tele 200mm f/2.8 G	Minolta	Minolta A	200	2.8
+Minolta AF Apo Tele 300mm f/2.8 G	Minolta	Minolta A	300	2.8
+Minolta AF Apo Tele 300mm f/2.8 G SSM	Minolta	Minolta A	300	2.8
+Minolta AF Apo Tele 600mm f/4 G	Minolta	Minolta A	600	4
+Minolta AF Apo Tele Macro 200mm f/4 G	Minolta	Minolta A	200	4
+Minolta AF Apo Tele Zoom 100-300mm f/4.5-5.6	Minolta	Minolta A	100-300	4.5
+Minolta AF Apo Tele Zoom 100-300mm f/4.5-5.6 New	Minolta	Minolta A	100-300	4.5
+Minolta AF Apo Tele Zoom 100-400mm f/4.5-6.7	Minolta	Minolta A	100-400	4.5
+Minolta AF Apo Tele Zoom 70-200mm f/2.8 G SSM	Minolta	Minolta A	70-200	2.8
+Minolta AF Apo Tele Zoom 80-200mm f/2.8 G	Minolta	Minolta A	80-200	2.8
+Minolta AF Fish-Eye 16mm f/2.8	Minolta	Minolta A	16	2.8
+Minolta AF Macro 100mm f/2.8	Minolta	Minolta A	100	2.8
+Minolta AF Macro 100mm f/2.8 New	Minolta	Minolta A	100	2.8
+Minolta AF Macro 50mm f/2.8	Minolta	Minolta A	50	2.8
+Minolta AF Macro 50mm f/2.8 New	Minolta	Minolta A	50	2.8
+Minolta AF Macro 50mm f/3.5	Minolta	Minolta A	50	3.5
+Minolta AF Macro Zoom 28-135mm f/4-4.5	Minolta	Minolta A	28-135	4
+Minolta AF Macro Zoom 28-80mm f/4-5.6 New	Minolta	Minolta A	28-80	4
+Minolta AF Macro Zoom 28-85mm f/3.5-4.5	Minolta	Minolta A	28-85	3.5
+Minolta AF Macro Zoom 28-85mm f/3.5-4.5 New	Minolta	Minolta A	28-85	3.5
+Minolta AF Macro Zoom 35-105mm f/3.5-4.5	Minolta	Minolta A	35-105	3.5
+Minolta AF Macro Zoom 35-70mm f/4	Minolta	Minolta A	35-70	4
+Minolta AF Master Lens 50mm f/1.7	Minolta	Minolta A	50	1.7
+Minolta AF Power Zoom 35-80mm f/4-5.6	Minolta	Minolta A	35-80	4
+Minolta AF Reflex 500mm f/8	Minolta	Minolta A	500	8
+Minolta AF Soft Focus 100mm f/2.8	Minolta	Minolta A	100	2.8
+Minolta AF Zoom 100-200mm f/4.5	Minolta	Minolta A	100-200	4.5
+Minolta AF Zoom 100-300mm f/4.5-5.6	Minolta	Minolta A	100-300	4.5
+Minolta AF Zoom 17-35mm f/3.5 G	Minolta	Minolta A	17-35	3.5
+Minolta AF Zoom 20-35mm f/3.5-4.5	Minolta	Minolta A	20-35	3.5
+Minolta AF Zoom 24-105mm f/3.5-4.5	Minolta	Minolta A	24-105	3.5
+Minolta AF Zoom 24-50mm f/4	Minolta	Minolta A	24-50	4
+Minolta AF Zoom 24-50mm f/4 New	Minolta	Minolta A	24-50	4
+Minolta AF Zoom 24-85mm f/3.5-4.5	Minolta	Minolta A	24-85	3.5
+Minolta AF Zoom 24-85mm f/3.5-4.5 New	Minolta	Minolta A	24-85	3.5
+Minolta AF Zoom 28-100mm f/3.5-5.6	Minolta	Minolta A	28-100	3.5
+Minolta AF Zoom 28-105mm f/3.5-4.5	Minolta	Minolta A	28-105	3.5
+Minolta AF Zoom 28-105mm f/3.5-4.5 New	Minolta	Minolta A	28-105	3.5
+Minolta AF Zoom 28-70mm f/2.8 G	Minolta	Minolta A	28-70	2.8
+Minolta AF Zoom 28-70mm f/2.8 G SSM	Minolta	Minolta A	28-70	2.8
+Minolta AF Zoom 28-80mm f/3.5-5.6	Minolta	Minolta A	28-80	3.5
+Minolta AF Zoom 28-80mm f/3.5-5.6 II	Minolta	Minolta A	28-80	3.5
+Minolta AF Zoom 35-105mm f/3.5-4.5 New	Minolta	Minolta A	35-105	3.5
+Minolta AF Zoom 35-70mm f/3.5-4.5	Minolta	Minolta A	35-70	3.5
+Minolta AF Zoom 35-80mm f/4-5.6	Minolta	Minolta A	35-80	4
+Minolta AF Zoom 35-80mm f/4-5.6 II	Minolta	Minolta A	35-80	4
+Minolta AF Zoom 70-210mm f/3.5-4.5	Minolta	Minolta A	70-210	3.5
+Minolta AF Zoom 70-210mm f/4	Minolta	Minolta A	70-210	4
+Minolta AF Zoom 70-210mm f/4.5-5.6	Minolta	Minolta A	70-210	4.5
+Minolta AF Zoom 70-210mm f/4.5-5.6 II	Minolta	Minolta A	70-210	4.5
+Minolta AF Zoom 75-300mm f/4.5-5.6	Minolta	Minolta A	75-300	4.5
+Minolta AF Zoom 75-300mm f/4.5-5.6 II	Minolta	Minolta A	75-300	4.5
+Minolta AF Zoom 75-300mm f/4.5-5.6 New	Minolta	Minolta A	75-300	4.5
+Minolta AF Zoom 80-200mm f/4.5-5.6	Minolta	Minolta A	80-200	4.5
+Minolta AF Zoom xi 100-300mm f/4.5-5.6	Minolta	Minolta A	100-300	4.5
+Minolta AF Zoom xi 28-105mm f/3.5-4.5	Minolta	Minolta A	28-105	3.5
+Minolta AF Zoom xi 28-80mm f/4-5.6	Minolta	Minolta A	28-80	4
+Minolta AF Zoom xi 35-200mm f/4.5-5.6	Minolta	Minolta A	35-200	4.5
+Minolta AF Zoom xi 80-200mm f/4.5-5.6	Minolta	Minolta A	80-200	4.5
+Minolta Celtic 28mm f/2.8	Minolta	Minolta MD	28	2.8
+Minolta Celtic 28mm f/3.5	Minolta	Minolta MD	28	3.5
+Minolta Celtic 35mm f/2.8	Minolta	Minolta MD	35	2.8
+Minolta Fish-eye Rokkor 16mm f/2.8	Minolta	Minolta MD	16	2.8
+Minolta High Speed AF Apo Tele 200mm f/2.8 G New	Minolta	Minolta A	200	2.8
+Minolta High Speed AF Apo Tele 300mm f/2.8 G New	Minolta	Minolta A	300	2.8
+Minolta High Speed AF Apo Tele 300mm f/4 G	Minolta	Minolta A	300	4
+Minolta High Speed AF Apo Tele 400mm f/4.5 G	Minolta	Minolta A	400	4.5
+Minolta High Speed AF Apo Tele 600mm f/4 G New	Minolta	Minolta A	600	4
+Minolta High Speed AF Apo Tele Zoom 80-200mm f/2.8 G New	Minolta	Minolta A	80-200	2.8
+Minolta MC 135mm f/2.8	Minolta	Minolta MD	135	2.8
+Minolta MC 58mm f/1.4	Minolta	Minolta MD	58	1.4
+Minolta MC Rokkor 55mm f/1.7	Minolta	Minolta MD	55	1.7
+Minolta MD 100mm f/2.5	Minolta	Minolta MD	100	2.5
+Minolta MD 28mm f/2.8	Minolta	Minolta MD	28	2.8
+Minolta MD 35mm f/1.8	Minolta	Minolta MD	35	1.8
+Minolta MD 50mm f/1.4	Minolta	Minolta MD	50	1.4
+Minolta MD 50mm f/1.7	Minolta	Minolta MD	50	1.7
+Minolta MD 85mm f/2	Minolta	Minolta MD	85	2
+Minolta Rokkor 45mm f/2	Minolta	Minolta MD	45	2
+Minolta Shift CA Rokkor 35mm f/2.8	Minolta	Minolta MD	35	2.8
+Minolta STF 135mm f/2.8 [T4.5]	Minolta	Minolta A	135	2.8
+Minolta UW Rokkor-PG 18mm f/9.5	Minolta	Minolta MD	18	9.5
+Minolta W Rokkor 17mm f/4	Minolta	Minolta MD	17	4
+Minolta W Rokkor 20mm f/2.8	Minolta	Minolta MD	20	2.8
+Minolta W Rokkor 24mm f/2.8	Minolta	Minolta MD	24	2.8
+Minolta W Rokkor 28mm f/2	Minolta	Minolta MD	28	2
+Minolta W Rokkor 28mm f/2.8	Minolta	Minolta MD	28	2.8
+Minolta W Rokkor 35mm f/2.8	Minolta	Minolta MD	35	2.8
+Minolta W Rokkor VFC 24mm f/2.8	Minolta	Minolta MD	24	2.8
+Minolta W Rokkor-HG 35mm f/2.8	Minolta	Minolta MD	35	2.8
+Minolta W Rokkor-HH 35mm f/1.8	Minolta	Minolta MD	35	1.8
+Minolta W Rokkor-NL 21mm f/2.8	Minolta	Minolta MD	21	2.8
+Minolta W Rokkor-PE 28mm f/3.5	Minolta	Minolta MD	28	3.5
+Minolta W Rokkor-PI 21mm f/4.5	Minolta	Minolta MD	21	4.5
+Minolta W Rokkor-QE 35mm f/4	Minolta	Minolta MD	35	4
+Minolta W Rokkor-QH 21mm f/4	Minolta	Minolta MD	21	4
+Minolta W Rokkor-SG 28mm f/3.5	Minolta	Minolta MD	28	3.5
+Minolta W Rokkor-SI 28mm f/2.5	Minolta	Minolta MD	28	2.5
+MIR-1B 37mm f/2.8	Arsenal	M42	37	2.8
+MIR-20M 20mm f/3.5	Arsenal	M42	20	3.5
+Mir-24N 35mm f/2	Arsenal	Nikon F	35	2
+Mir-26B 45mm f/3.5	Arsenal	Pentacon Six	45	3.5
+Mir-26B 45mm f/3.5 (Kiev 88)	Arsenal	Kiev 88	45	3.5
+Mir-38B 65mm f/3.5	Arsenal	Pentacon Six	65	3.5
+Mir-38B 65mm f/3.5 (Kiev 88)	Arsenal	Kiev 88	65	3.5
+Nikkor 105mm f/1.8	Nikon	Nikon F	105	1.8
+Nikkor 105mm f/2.5	Nikon	Nikon F	105	2.5
+Nikkor 135mm f/2	Nikon	Nikon F	135	2
+Nikkor 135mm f/2.8	Nikon	Nikon F	135	2.8
+Nikkor 180mm f/2.8	Nikon	Nikon F	180	2.8
+Nikkor 200mm f/4	Nikon	Nikon F	200	4
+Nikkor 20mm f/3.5	Nikon	Nikon F	20	3.5
+Nikkor 24mm f/2.8	Nikon	Nikon F	24	2.8
+Nikkor 28mm f/2	Nikon	Nikon F	28	2
+Nikkor 28mm f/2.8	Nikon	Nikon F	28	2.8
+Nikkor 300mm f/4.5	Nikon	Nikon F	300	4.5
+Nikkor 35mm f/1.4	Nikon	Nikon F	35	1.4
+Nikkor 35mm f/2	Nikon	Nikon F	35	2
+Nikkor 35mm f/2.8	Nikon	Nikon F	35	2.8
+Nikkor 50mm f/1.2	Nikon	Nikon F	50	1.2
+Nikkor 50mm f/1.4	Nikon	Nikon F	50	1.4
+Nikkor 50mm f/1.8	Nikon	Nikon F	50	1.8
+Nikkor 50mm f/2	Nikon	Nikon F	50	2
+Nikkor 55mm f/2.8 Micro	Nikon	Nikon F	55	2.8
+Nikkor 85mm f/1.4	Nikon	Nikon F	85	1.4
+Nikkor 85mm f/1.8	Nikon	Nikon F	85	1.8
+Nikkor 85mm f/2	Nikon	Nikon F	85	2
+Nikkor-H 5cm f/2 LTM	Nikon	Leica L39/LTM	50	2
+Nikon AF DC-Nikkor 105mm f/2D	Nikon	Nikon F	105	2
+Nikon AF DC-Nikkor 135mm f/2D	Nikon	Nikon F	135	2
+Nikon AF Fisheye-Nikkor 16mm f/2.8D	Nikon	Nikon F	16	2.8
+Nikon AF Micro-Nikkor 105mm f/2.8D	Nikon	Nikon F	105	2.8
+Nikon AF Micro-Nikkor 200mm f/4D ED-IF	Nikon	Nikon F	200	4
+Nikon AF Micro-Nikkor 55mm f/2.8	Nikon	Nikon F	55	2.8
+Nikon AF Micro-Nikkor 60mm f/2.8D	Nikon	Nikon F	60	2.8
+Nikon AF Nikkor 180mm f/2.8D ED-IF	Nikon	Nikon F	180	2.8
+Nikon AF Nikkor 18mm f/2.8D	Nikon	Nikon F	18	2.8
+Nikon AF Nikkor 20mm f/2.8D	Nikon	Nikon F	20	2.8
+Nikon AF Nikkor 24mm f/2.8D	Nikon	Nikon F	24	2.8
+Nikon AF Nikkor 28mm f/1.4D	Nikon	Nikon F	28	1.4
+Nikon AF Nikkor 28mm f/2.8D	Nikon	Nikon F	28	2.8
+Nikon AF Nikkor 35mm f/2D	Nikon	Nikon F	35	2
+Nikon AF Nikkor 50mm f/1.4D	Nikon	Nikon F	50	1.4
+Nikon AF Nikkor 50mm f/1.8	Nikon	Nikon F	50	1.8
+Nikon AF Nikkor 50mm f/1.8D	Nikon	Nikon F	50	1.8
+Nikon AF Nikkor 85mm f/1.4D	Nikon	Nikon F	85	1.4
+Nikon AF Nikkor 85mm f/1.8D	Nikon	Nikon F	85	1.8
+Nikon AF Zoom-Nikkor 18-35mm f/3.5-4.5D ED	Nikon	Nikon F	18-35	3.5
+Nikon AF Zoom-Nikkor 20-35mm f/2.8D	Nikon	Nikon F	20-35	2.8
+Nikon AF Zoom-Nikkor 24-120mm f/3.5-5.6D	Nikon	Nikon F	24-120	3.5
+Nikon AF Zoom-Nikkor 24-50mm f/3.3-4.5D	Nikon	Nikon F	24-50	3.3
+Nikon AF Zoom-Nikkor 24-85mm f/2.8-4D	Nikon	Nikon F	24-85	2.8
+Nikon AF Zoom-Nikkor 28-105mm f/3.5-4.5D	Nikon	Nikon F	28-105	3.5
+Nikon AF Zoom-Nikkor 28-200mm f/3.5-5.6G	Nikon	Nikon F	28-200	3.5
+Nikon AF Zoom-Nikkor 28-70mm f/3.5-4.5D	Nikon	Nikon F	28-70	3.5
+Nikon AF Zoom-Nikkor 28-80mm f/3.5-5.6D	Nikon	Nikon F	28-80	3.5
+Nikon AF Zoom-Nikkor 28-85mm f/3.5-4.5	Nikon	Nikon F	28-85	3.5
+Nikon AF Zoom-Nikkor 35-105mm f/3.5-4.5D	Nikon	Nikon F	35-105	3.5
+Nikon AF Zoom-Nikkor 35-70mm f/2.8D	Nikon	Nikon F	35-70	2.8
+Nikon AF Zoom-Nikkor 35-70mm f/3.3-4.5	Nikon	Nikon F	35-70	3.3
+Nikon AF Zoom-Nikkor 35-80mm f/4-5.6D	Nikon	Nikon F	35-80	4
+Nikon AF Zoom-Nikkor 70-210mm f/4-5.6D	Nikon	Nikon F	70-210	4
+Nikon AF Zoom-Nikkor 70-300mm f/4-5.6D ED	Nikon	Nikon F	70-300	4
+Nikon AF Zoom-Nikkor 75-300mm f/4.5-5.6	Nikon	Nikon F	75-300	4.5
+Nikon AF Zoom-Nikkor 80-200mm f/2.8D ED	Nikon	Nikon F	80-200	2.8
+Nikon AF-I Nikkor 300mm f/2.8D IF-ED	Nikon	Nikon F	300	2.8
+Nikon AF-I Nikkor 400mm f/2.8D IF-ED	Nikon	Nikon F	400	2.8
+Nikon AF-I Nikkor 500mm f/4D IF-ED	Nikon	Nikon F	500	4
+Nikon AF-I Nikkor 600mm f/4D IF-ED	Nikon	Nikon F	600	4
+Nikon AF-P Nikkor 70-300mm f/4.5-5.6E ED VR	Nikon	Nikon F	70-300	4.5
+Nikon AF-S Fisheye Nikkor 8-15mm f/3.5-4.5E ED	Nikon	Nikon F	8-15	3.5
+Nikon AF-S Micro-Nikkor 105mm f/2.8G VR IF-ED	Nikon	Nikon F	105	2.8
+Nikon AF-S Micro-Nikkor 60mm f/2.8G IF-ED	Nikon	Nikon F	60	2.8
+Nikon AF-S Nikkor 105mm f/1.4E ED	Nikon	Nikon F	105	1.4
+Nikon AF-S Nikkor 120-300mm f/2.8E FL ED SR VR	Nikon	Nikon F	120-300	2.8
+Nikon AF-S Nikkor 200mm f/2G ED VR II	Nikon	Nikon F	200	2
+Nikon AF-S Nikkor 200mm f/2G VR IF-ED	Nikon	Nikon F	200	2
+Nikon AF-S Nikkor 20mm f/1.8G ED	Nikon	Nikon F	20	1.8
+Nikon AF-S Nikkor 24mm f/1.4G ED	Nikon	Nikon F	24	1.4
+Nikon AF-S Nikkor 24mm f/1.8G ED	Nikon	Nikon F	24	1.8
+Nikon AF-S Nikkor 28mm f/1.4E ED	Nikon	Nikon F	28	1.4
+Nikon AF-S Nikkor 28mm f/1.8G	Nikon	Nikon F	28	1.8
+Nikon AF-S Nikkor 300mm f/2.8D IF-ED	Nikon	Nikon F	300	2.8
+Nikon AF-S Nikkor 300mm f/2.8D IF-ED II	Nikon	Nikon F	300	2.8
+Nikon AF-S Nikkor 300mm f/2.8G ED VR II	Nikon	Nikon F	300	2.8
+Nikon AF-S Nikkor 300mm f/2.8G VR IF-ED	Nikon	Nikon F	300	2.8
+Nikon AF-S Nikkor 300mm f/4D IF-ED	Nikon	Nikon F	300	4
+Nikon AF-S Nikkor 300mm f/4E PF ED VR	Nikon	Nikon F	300	4
+Nikon AF-S Nikkor 35mm f/1.4G	Nikon	Nikon F	35	1.4
+Nikon AF-S Nikkor 35mm f/1.8G ED	Nikon	Nikon F	35	1.8
+Nikon AF-S Nikkor 400mm f/2.8D IF-ED	Nikon	Nikon F	400	2.8
+Nikon AF-S Nikkor 400mm f/2.8D IF-ED II	Nikon	Nikon F	400	2.8
+Nikon AF-S Nikkor 400mm f/2.8E FL ED VR	Nikon	Nikon F	400	2.8
+Nikon AF-S Nikkor 400mm f/2.8G VR IF-ED	Nikon	Nikon F	400	2.8
+Nikon AF-S Nikkor 500mm f/4D IF-ED	Nikon	Nikon F	500	4
+Nikon AF-S Nikkor 500mm f/4D IF-ED II	Nikon	Nikon F	500	4
+Nikon AF-S Nikkor 500mm f/4G VR IF-ED	Nikon	Nikon F	500	4
+Nikon AF-S Nikkor 500mm f/5.6E PF ED VR	Nikon	Nikon F	500	5.6
+Nikon AF-S Nikkor 50mm f/1.4G	Nikon	Nikon F	50	1.4
+Nikon AF-S Nikkor 50mm f/1.8G	Nikon	Nikon F	50	1.8
+Nikon AF-S Nikkor 50mm f/1.8G Special Edition	Nikon	Nikon F	50	1.8
+Nikon AF-S Nikkor 58mm f/1.4G	Nikon	Nikon F	58	1.4
+Nikon AF-S Nikkor 600mm f/4D IF-ED	Nikon	Nikon F	600	4
+Nikon AF-S Nikkor 600mm f/4D IF-ED II	Nikon	Nikon F	600	4
+Nikon AF-S Nikkor 600mm f/4E FL ED VR	Nikon	Nikon F	600	4
+Nikon AF-S Nikkor 600mm f/4G VR IF-ED	Nikon	Nikon F	600	4
+Nikon AF-S Nikkor 70-200mm f/2.8E FL ED VR	Nikon	Nikon F	70-200	2.8
+Nikon AF-S Nikkor 85mm f/1.4G	Nikon	Nikon F	85	1.4
+Nikon AF-S Nikkor 85mm f/1.8G	Nikon	Nikon F	85	1.8
+Nikon AF-S Zoom-Nikkor 14-24mm f/2.8G IF-ED	Nikon	Nikon F	14-24	2.8
+Nikon AF-S Zoom-Nikkor 16-35mm f/4G ED VR	Nikon	Nikon F	16-35	4
+Nikon AF-S Zoom-Nikkor 17-35mm f/2.8D IF-ED	Nikon	Nikon F	17-35	2.8
+Nikon AF-S Zoom-Nikkor 18-35mm f/3.5-4.5G ED	Nikon	Nikon F	18-35	3.5
+Nikon AF-S Zoom-Nikkor 180-400 f/4E TC1.4 FL ED VR	Nikon	Nikon F	180-400	4
+Nikon AF-S Zoom-Nikkor 200-400mm f/4G ED VR II	Nikon	Nikon F	200-400	4
+Nikon AF-S Zoom-Nikkor 200-400mm f/4G VR IF-ED	Nikon	Nikon F	200-400	4
+Nikon AF-S Zoom-Nikkor 200-500mm f/5.6E ED VR	Nikon	Nikon F	200-500	5.6
+Nikon AF-S Zoom-Nikkor 24-120mm f/3.5-5.6G VR IF-ED	Nikon	Nikon F	24-120	3.5
+Nikon AF-S Zoom-Nikkor 24-120mm f/4G ED VR	Nikon	Nikon F	24-120	4
+Nikon AF-S Zoom-Nikkor 24-70mm f/2.8E ED VR	Nikon	Nikon F	24-70	2.8
+Nikon AF-S Zoom-Nikkor 24-70mm f/2.8G IF-ED	Nikon	Nikon F	24-70	2.8
+Nikon AF-S Zoom-Nikkor 24-85mm f/3.5-4.5G ED VR IF	Nikon	Nikon F	24-85	3.5
+Nikon AF-S Zoom-Nikkor 24-85mm f/3.5-4.5G IF-ED	Nikon	Nikon F	24-85	3.5
+Nikon AF-S Zoom-Nikkor 28-300mm f/3.5-5.6G ED VR	Nikon	Nikon F	28-300	3.5
+Nikon AF-S Zoom-Nikkor 28-70mm f/2.8D IF-ED	Nikon	Nikon F	28-70	2.8
+Nikon AF-S Zoom-Nikkor 70-200mm f/2.8G ED VR II	Nikon	Nikon F	70-200	2.8
+Nikon AF-S Zoom-Nikkor 70-200mm f/2.8G VR IF-ED	Nikon	Nikon F	70-200	2.8
+Nikon AF-S Zoom-Nikkor 70-200mm f/4G ED VR	Nikon	Nikon F	70-200	4
+Nikon AF-S Zoom-Nikkor 70-300mm f/4.5-5.6G VR IF-ED	Nikon	Nikon F	70-300	4.5
+Nikon AF-S Zoom-Nikkor 80-200mm f/2.8D ED	Nikon	Nikon F	80-200	2.8
+Nikon AF-S Zoom-Nikkor 80-400mm f/4.5-5.6G ED VR	Nikon	Nikon F	80-400	4.5
+Nikon Nikkor 100-300mm f/5.6	Nikon	Nikon F	100-300	5.6
+Nikon Nikkor 105mm f/2.5 AI-S	Nikon	Nikon F	105	2.5
+Nikon Nikkor 105mm f/2.8	Nikon	Nikon F	105	2.8
+Nikon Nikkor 105mm f/4	Nikon	Nikon F	105	4
+Nikon Nikkor 105mm f/4 (Bellows)	Nikon	Nikon F	105	4
+Nikon Nikkor 120mm f/4 IF Medical	Nikon	Nikon F	120	4
+Nikon Nikkor 135mm f/3.5	Nikon	Nikon F	135	3.5
+Nikon Nikkor 135mm f/4 (Bellows)	Nikon	Nikon F	135	4
+Nikon Nikkor 15mm f/3.5	Nikon	Nikon F	15	3.5
+Nikon Nikkor 15mm f/5.6	Nikon	Nikon F	15	5.6
+Nikon Nikkor 16mm f/2.8	Nikon	Nikon F	16	2.8
+Nikon Nikkor 16mm f/3.5	Nikon	Nikon F	16	3.5
+Nikon Nikkor 180-600mm f/8 ED	Nikon	Nikon F	180-600	8
+Nikon Nikkor 180mm f/2.8 ED	Nikon	Nikon F	180	2.8
+Nikon Nikkor 18mm f/3.5	Nikon	Nikon F	18	3.5
+Nikon Nikkor 18mm f/4	Nikon	Nikon F	18	4
+Nikon Nikkor 200-400mm f/4 ED	Nikon	Nikon F	200-400	4
+Nikon Nikkor 200-600mm f/9.5	Nikon	Nikon F	200-600	9.5
+Nikon Nikkor 200-600mm f/9.5-10.5	Nikon	Nikon F	200-600	9.5
+Nikon Nikkor 200mm f/2 ED-IF	Nikon	Nikon F	200	2
+Nikon Nikkor 200mm f/4 IF	Nikon	Nikon F	200	4
+Nikon Nikkor 20mm f/2.8	Nikon	Nikon F	20	2.8
+Nikon Nikkor 20mm f/4	Nikon	Nikon F	20	4
+Nikon Nikkor 21mm f/4	Nikon	Nikon F	21	4
+Nikon Nikkor 24mm f/2	Nikon	Nikon F	24	2
+Nikon Nikkor 25-50mm f/4	Nikon	Nikon F	25-50	4
+Nikon Nikkor 28-45mm f/4.5	Nikon	Nikon F	28-45	4.5
+Nikon Nikkor 28-50mm f/3.5	Nikon	Nikon F	28-50	3.5
+Nikon Nikkor 28-85mm f/3.5-4.5	Nikon	Nikon F	28-85	3.5
+Nikon Nikkor 28mm f/2.8 AI-S	Nikon	Nikon F	28	2.8
+Nikon Nikkor 28mm f/3.5	Nikon	Nikon F	28	3.5
+Nikon Nikkor 300mm f/2 ED-IF	Nikon	Nikon F	300	2
+Nikon Nikkor 300mm f/2.8 ED	Nikon	Nikon F	300	2.8
+Nikon Nikkor 300mm f/2.8 ED-IF	Nikon	Nikon F	300	2.8
+Nikon Nikkor 300mm f/4.5 ED	Nikon	Nikon F	300	4.5
+Nikon Nikkor 300mm f/4.5 ED-IF	Nikon	Nikon F	300	4.5
+Nikon Nikkor 35-105mm f/3.5-4.5	Nikon	Nikon F	35-105	3.5
+Nikon Nikkor 35-135mm f/3.5-4.5	Nikon	Nikon F	35-135	3.5
+Nikon Nikkor 35-200mm f/3.5-4.5	Nikon	Nikon F	35-200	3.5
+Nikon Nikkor 35-70mm f/3.3-4.5	Nikon	Nikon F	35-70	3.3
+Nikon Nikkor 35-70mm f/3.5	Nikon	Nikon F	35-70	3.5
+Nikon Nikkor 35-70mm f/3.5-4.8	Nikon	Nikon F	35-70	3.5
+Nikon Nikkor 35-85mm f/2.8-4	Nikon	Nikon F	35-85	2.8
+Nikon Nikkor 35mm f/2 AI-S	Nikon	Nikon F	35	2
+Nikon Nikkor 36-72mm f/3.5	Nikon	Nikon F	36-72	3.5
+Nikon Nikkor 400mm f/2.8 ED-IF	Nikon	Nikon F	400	2.8
+Nikon Nikkor 400mm f/3.5 ED-IF	Nikon	Nikon F	400	3.5
+Nikon Nikkor 400mm f/4.5	Nikon	Nikon F	400	4.5
+Nikon Nikkor 400mm f/5.6	Nikon	Nikon F	400	5.6
+Nikon Nikkor 400mm f/5.6 ED-IF	Nikon	Nikon F	400	5.6
+Nikon Nikkor 43-86mm f/3.5	Nikon	Nikon F	43-86	3.5
+Nikon Nikkor 45mm f/2.8 GN	Nikon	Nikon F	45	2.8
+Nikon Nikkor 45mm f/2.8P	Nikon	Nikon F	45	2.8
+Nikon Nikkor 50-135mm f/3.5	Nikon	Nikon F	50-135	3.5
+Nikon Nikkor 50-300mm f/4.5	Nikon	Nikon F	50-300	4.5
+Nikon Nikkor 50-300mm f/4.5 ED	Nikon	Nikon F	50-300	4.5
+Nikon Nikkor 500mm f/5	Nikon	Nikon F	500	5
+Nikon Nikkor 500mm f/8	Nikon	Nikon F	500	8
+Nikon Nikkor 50mm f/1.4 AI-S	Nikon	Nikon F	50	1.4
+Nikon Nikkor 50mm f/1.8 AI-S	Nikon	Nikon F	50	1.8
+Nikon Nikkor 55mm f/1.2	Nikon	Nikon F	55	1.2
+Nikon Nikkor 55mm f/2.8	Nikon	Nikon F	55	2.8
+Nikon Nikkor 55mm f/3.5	Nikon	Nikon F	55	3.5
+Nikon Nikkor 58mm f/1.2 Noct	Nikon	Nikon F	58	1.2
+Nikon Nikkor 58mm f/1.4	Nikon	Nikon F	58	1.4
+Nikon Nikkor 600mm f/4 ED-IF	Nikon	Nikon F	600	4
+Nikon Nikkor 600mm f/5.6	Nikon	Nikon F	600	5.6
+Nikon Nikkor 600mm f/5.6 ED	Nikon	Nikon F	600	5.6
+Nikon Nikkor 600mm f/5.6 ED-IF	Nikon	Nikon F	600	5.6
+Nikon Nikkor 70-210mm f/4	Nikon	Nikon F	70-210	4
+Nikon Nikkor 70-210mm f/4.5-5.6	Nikon	Nikon F	70-210	4.5
+Nikon Nikkor 75-150mm f/3.5	Nikon	Nikon F	75-150	3.5
+Nikon Nikkor 80-200mm f/2.8 ED	Nikon	Nikon F	80-200	2.8
+Nikon Nikkor 80-200mm f/4	Nikon	Nikon F	80-200	4
+Nikon Nikkor 80-200mm f/4.5	Nikon	Nikon F	80-200	4.5
+Nikon Nikkor 85-250mm f/4	Nikon	Nikon F	85-250	4
+Nikon Nikkor 85-250mm f/4-4.5	Nikon	Nikon F	85-250	4
+Nikon Nikkor-H Auto 28mm f/3.5	Nikon	Nikon F	28	3.5
+Nikon Nikkor-M 300mm f/9	Nikon		300	9
+Nikon Nikkor-Q Auto 135mm f/2.8	Nikon	Nikon F	135	2.8
+Nikon Nikkor-S Auto 50mm f/1.4	Nikon	Nikon F	50	1.4
+Nikon Nikkor-SW 90mm f/8	Nikon		90	8
+Nikon Nikkor-W 135mm f/5.6	Nikon		135	5.6
+Nikon Nikkor-W 150mm f/5.6	Nikon		150	5.6
+Nikon Nikkor-W 210mm f/5.6	Nikon		210	5.6
+Nikon PC-Nikkor 28mm f/3.5	Nikon	Nikon F	28	3.5
+Nikon PC-Nikkor 35mm f/2.8	Nikon	Nikon F	35	2.8
+Nikon Series E 100mm f/2.8	Nikon	Nikon F	100	2.8
+Nikon Series E 135mm f/2.8	Nikon	Nikon F	135	2.8
+Nikon Series E 28mm f/2.8	Nikon	Nikon F	28	2.8
+Nikon Series E 35mm f/2.5	Nikon	Nikon F	35	2.5
+Nikon Series E 36-72mm f/3.5	Nikon	Nikon F	36-72	3.5
+Nikon Series E 50mm f/1.8	Nikon	Nikon F	50	1.8
+Nikon Series E 70-210mm f/4	Nikon	Nikon F	70-210	4
+Nikon Series E 75-150mm f/3.5	Nikon	Nikon F	75-150	3.5
+Olympus Zuiko 100mm f/2	Olympus	Olympus OM	100	2
+Olympus Zuiko 100mm f/2.8	Olympus	Olympus OM	100	2.8
+Olympus Zuiko 135mm f/2.8	Olympus	Olympus OM	135	2.8
+Olympus Zuiko 135mm f/3.5	Olympus	Olympus OM	135	3.5
+Olympus Zuiko 16mm f/3.5 Fisheye	Olympus	Olympus OM	16	3.5
+Olympus Zuiko 180mm f/2.8	Olympus	Olympus OM	180	2.8
+Olympus Zuiko 18mm f/3.5	Olympus	Olympus OM	18	3.5
+Olympus Zuiko 200mm f/4	Olympus	Olympus OM	200	4
+Olympus Zuiko 200mm f/5	Olympus	Olympus OM	200	5
+Olympus Zuiko 21mm f/2	Olympus	Olympus OM	21	2
+Olympus Zuiko 21mm f/3.5	Olympus	Olympus OM	21	3.5
+Olympus Zuiko 24mm f/2	Olympus	Olympus OM	24	2
+Olympus Zuiko 24mm f/2.8	Olympus	Olympus OM	24	2.8
+Olympus Zuiko 24mm f/3.5 Shift	Olympus	Olympus OM	24	3.5
+Olympus Zuiko 28-48mm f/4	Olympus	Olympus OM	28-48	4
+Olympus Zuiko 28mm f/2	Olympus	Olympus OM	28	2
+Olympus Zuiko 28mm f/2.8	Olympus	Olympus OM	28	2.8
+Olympus Zuiko 28mm f/3.5	Olympus	Olympus OM	28	3.5
+Olympus Zuiko 300mm f/4.5	Olympus	Olympus OM	300	4.5
+Olympus Zuiko 35-105mm f/3.5-4.5	Olympus	Olympus OM	35-105	3.5
+Olympus Zuiko 35-70mm f/3.5-4.5	Olympus	Olympus OM	35-70	3.5
+Olympus Zuiko 35-70mm f/3.6	Olympus	Olympus OM	35-70	3.6
+Olympus Zuiko 35mm f/2	Olympus	Olympus OM	35	2
+Olympus Zuiko 35mm f/2.8	Olympus	Olympus OM	35	2.8
+Olympus Zuiko 35mm f/2.8 Shift	Olympus	Olympus OM	35	2.8
+Olympus Zuiko 40mm f/2	Olympus	Olympus OM	40	2
+Olympus Zuiko 50mm f/1.2	Olympus	Olympus OM	50	1.2
+Olympus Zuiko 50mm f/1.4	Olympus	Olympus OM	50	1.4
+Olympus Zuiko 50mm f/1.8	Olympus	Olympus OM	50	1.8
+Olympus Zuiko 50mm f/2 Macro	Olympus	Olympus OM	50	2
+Olympus Zuiko 50mm f/3.5 Macro	Olympus	Olympus OM	50	3.5
+Olympus Zuiko 55mm f/1.2	Olympus	Olympus OM	55	1.2
+Olympus Zuiko 65-200mm f/4	Olympus	Olympus OM	65-200	4
+Olympus Zuiko 75-150mm f/4	Olympus	Olympus OM	75-150	4
+Olympus Zuiko 85-250mm f/5	Olympus	Olympus OM	85-250	5
+Olympus Zuiko 85mm f/2	Olympus	Olympus OM	85	2
+Olympus Zuiko 8mm f/2.8 Fisheye	Olympus	Olympus OM	8	2.8
+Olympus Zuiko 90mm f/2 Macro	Olympus	Olympus OM	90	2
+Orion-15 28mm f/6	KMZ	Leica L39/LTM	28	6
+Pentacon 135mm f/2.8	Pentacon	M42	135	2.8
+Pentacon 200mm f/4	Pentacon	M42	200	4
+Pentacon 29mm f/2.8	Pentacon	M42	29	2.8
+Pentacon 300mm f/4	Pentacon	Pentacon Six	300	4
+Pentacon auto 50mm f/1.8	Pentacon	M42	50	1.8
+Prakticar 135mm f/2.8	Pentacon	Praktica B	135	2.8
+Prakticar 28mm f/2.8	Pentacon	Praktica B	28	2.8
+Prakticar 50mm f/1.8	Pentacon	Praktica B	50	1.8
+Prakticar 50mm f/2.4	Pentacon	Praktica B	50	2.4
+Ricoh XR Rikenon 135mm f/2.8	Ricoh	Pentax K	135	2.8
+Ricoh XR Rikenon 28mm f/2.8	Ricoh	Pentax K	28	2.8
+Ricoh XR Rikenon 50mm f/1.4	Ricoh	Pentax K	50	1.4
+Ricoh XR Rikenon 50mm f/1.7	Ricoh	Pentax K	50	1.7
+Ricoh XR Rikenon 50mm f/2	Ricoh	Pentax K	50	2
+Rodenstock APO-Sironar-S 150mm f/5.6	Rodenstock		150	5.6
+Rodenstock Grandagon-N 75mm f/4.5	Rodenstock		75	4.5
+Rodenstock Grandagon-N 90mm f/6.8	Rodenstock		90	6.8
+Rodenstock Sironar-N 135mm f/5.6	Rodenstock		135	5.6
+Rodenstock Sironar-N 150mm f/5.6	Rodenstock		150	5.6
+Rodenstock Sironar-N 210mm f/5.6	Rodenstock		210	5.6
+Samyang 14mm f/2.8 ED AS IF UMC	Samyang		14	2.8
+Samyang 35mm f/1.4 AS UMC	Samyang		35	1.4
+Samyang 85mm f/1.4 AS IF UMC	Samyang		85	1.4
+Schneider Apo-Symmar 150mm f/5.6	Schneider		150	5.6
+Schneider Apo-Symmar 210mm f/5.6	Schneider		210	5.6
+Schneider Curtagon 50mm f/4 (Exakta 66)	Schneider	Pentacon Six	50	4
+Schneider Super-Angulon 65mm f/5.6	Schneider		65	5.6
+Schneider Super-Angulon 90mm f/5.6	Schneider		90	5.6
+Schneider Super-Angulon 90mm f/8	Schneider		90	8
+Schneider Symmar-S 135mm f/5.6	Schneider		135	5.6
+Schneider Symmar-S 150mm f/5.6	Schneider		150	5.6
+Schneider Xenar 135mm f/4.7	Schneider		135	4.7
+Schneider Xenar 150mm f/4.5	Schneider		150	4.5
+Schneider Xenotar 135mm f/3.5	Schneider		135	3.5
+Schneider Xenotar 80mm f/2.8 (Exakta 66)	Schneider	Pentacon Six	80	2.8
+Schneider Xenotar 80mm f/2.8 PQ	Schneider	Rollei 6000	80	2.8
+Sigma 24mm f/2.8 Super-Wide II	Sigma		24	2.8
+Sigma 28-70mm f/2.8 EX DG	Sigma		28-70	2.8
+Sigma 50mm f/1.4 EX DG HSM	Sigma		50	1.4
+Sigma 70-300mm f/4-5.6 DG Macro	Sigma		70-300	4
+SMC Pentax 105mm f/2.8	Pentax	Pentax K	105	2.8
+SMC Pentax 135mm f/2.5	Pentax	Pentax K	135	2.5
+SMC Pentax 135mm f/3.5	Pentax	Pentax K	135	3.5
+SMC Pentax 15mm f/3.5	Pentax	Pentax K	15	3.5
+SMC Pentax 18mm f/3.5	Pentax	Pentax K	18	3.5
+SMC Pentax 200mm f/4	Pentax	Pentax K	200	4
+SMC Pentax 20mm f/4	Pentax	Pentax K	20	4
+SMC Pentax 24mm f/2.8	Pentax	Pentax K	24	2.8
+SMC Pentax 28mm f/2	Pentax	Pentax K	28	2
+SMC Pentax 28mm f/3.5	Pentax	Pentax K	28	3.5
+SMC Pentax 35mm f/2	Pentax	Pentax K	35	2
+SMC Pentax 35mm f/3.5	Pentax	Pentax K	35	3.5
+SMC Pentax 50mm f/1.2	Pentax	Pentax K	50	1.2
+SMC Pentax 50mm f/1.4	Pentax	Pentax K	50	1.4
+SMC Pentax 55mm f/1.8	Pentax	Pentax K	55	1.8
+SMC Pentax 55mm f/2	Pentax	Pentax K	55	2
+SMC Pentax 645 LS 135mm f/4	Pentax	Pentax 645	135	4
+SMC Pentax 645 LS 75mm f/2.8	Pentax	Pentax 645	75	2.8
+SMC Pentax 67 100mm f/4 Macro	Pentax	Pentax 67	100	4
+SMC Pentax 67 105mm f/2.4	Pentax	Pentax 67	105	2.4
+SMC Pentax 67 120mm f/3.5 Soft	Pentax	Pentax 67	120	3.5
+SMC Pentax 67 135mm f/4 Macro	Pentax	Pentax 67	135	4
+SMC Pentax 67 165mm f/2.8	Pentax	Pentax 67	165	2.8
+SMC Pentax 67 165mm f/4 LS	Pentax	Pentax 67	165	4
+SMC Pentax 67 200mm f/4	Pentax	Pentax 67	200	4
+SMC Pentax 67 300mm f/4	Pentax	Pentax 67	300	4
+SMC Pentax 67 35mm f/4.5 Fisheye	Pentax	Pentax 67	35	4.5
+SMC Pentax 67 45mm f/4	Pentax	Pentax 67	45	4
+SMC Pentax 67 500mm f/5.6	Pentax	Pentax 67	500	5.6
+SMC Pentax 67 55-100mm f/4.5	Pentax	Pentax 67	55-100	4.5
+SMC Pentax 67 55mm f/4	Pentax	Pentax 67	55	4
+SMC Pentax 67 75mm f/2.8 AL	Pentax	Pentax 67	75	2.8
+SMC Pentax 67 75mm f/4.5	Pentax	Pentax 67	75	4.5
+SMC Pentax 67 90-180mm f/5.6	Pentax	Pentax 67	90-180	5.6
+SMC Pentax 67 90mm f/2.8	Pentax	Pentax 67	90	2.8
+SMC Pentax 67 Shift 75mm f/4.5	Pentax	Pentax 67	75	4.5
+SMC Pentax 6x7 105mm f/2.4	Pentax	Pentax 67	105	2.4
+SMC Pentax 6x7 135mm f/4 Macro	Pentax	Pentax 67	135	4
+SMC Pentax 6x7 165mm f/2.8	Pentax	Pentax 67	165	2.8
+SMC Pentax 6x7 200mm f/4	Pentax	Pentax 67	200	4
+SMC Pentax 6x7 300mm f/4	Pentax	Pentax 67	300	4
+SMC Pentax 6x7 45mm f/4	Pentax	Pentax 67	45	4
+SMC Pentax 6x7 55mm f/4	Pentax	Pentax 67	55	4
+SMC Pentax 6x7 75mm f/4.5	Pentax	Pentax 67	75	4.5
+SMC Pentax 6x7 90mm f/2.8	Pentax	Pentax 67	90	2.8
+SMC Pentax 85mm f/1.8	Pentax	Pentax K	85	1.8
+SMC Pentax-A 100mm f/2.8 Macro	Pentax	Pentax K	100	2.8
+SMC Pentax-A 135mm f/1.8	Pentax	Pentax K	135	1.8
+SMC Pentax-A 135mm f/2.8	Pentax	Pentax K	135	2.8
+SMC Pentax-A 15mm f/3.5	Pentax	Pentax K	15	3.5
+SMC Pentax-A 200mm f/4	Pentax	Pentax K	200	4
+SMC Pentax-A 20mm f/2.8	Pentax	Pentax K	20	2.8
+SMC Pentax-A 24mm f/2.8	Pentax	Pentax K	24	2.8
+SMC Pentax-A 28-80mm f/3.5-4.5	Pentax	Pentax K	28-80	3.5
+SMC Pentax-A 28mm f/2	Pentax	Pentax K	28	2
+SMC Pentax-A 28mm f/2.8	Pentax	Pentax K	28	2.8
+SMC Pentax-A 35-105mm f/3.5	Pentax	Pentax K	35-105	3.5
+SMC Pentax-A 35-70mm f/4	Pentax	Pentax K	35-70	4
+SMC Pentax-A 35mm f/2	Pentax	Pentax K	35	2
+SMC Pentax-A 35mm f/2.8	Pentax	Pentax K	35	2.8
+SMC Pentax-A 50mm f/1.2	Pentax	Pentax K	50	1.2
+SMC Pentax-A 50mm f/1.4	Pentax	Pentax K	50	1.4
+SMC Pentax-A 50mm f/1.7	Pentax	Pentax K	50	1.7
+SMC Pentax-A 50mm f/2	Pentax	Pentax K	50	2
+SMC Pentax-A 50mm f/2.8 Macro	Pentax	Pentax K	50	2.8
+SMC Pentax-A 645 120mm f/4 Macro	Pentax	Pentax 645	120	4
+SMC Pentax-A 645 150mm f/3.5	Pentax	Pentax 645	150	3.5
+SMC Pentax-A 645 200mm f/4	Pentax	Pentax 645	200	4
+SMC Pentax-A 645 35mm f/3.5	Pentax	Pentax 645	35	3.5
+SMC Pentax-A 645 45-85mm f/4.5	Pentax	Pentax 645	45-85	4.5
+SMC Pentax-A 645 45mm f/2.8	Pentax	Pentax 645	45	2.8
+SMC Pentax-A 645 55mm f/2.8	Pentax	Pentax 645	55	2.8
+SMC Pentax-A 645 75mm f/2.8	Pentax	Pentax 645	75	2.8
+SMC Pentax-A 645 80-160mm f/4.5	Pentax	Pentax 645	80-160	4.5
+SMC Pentax-A 70-210mm f/4	Pentax	Pentax K	70-210	4
+SMC Pentax-A 85mm f/1.4	Pentax	Pentax K	85	1.4
+SMC Pentax-A* 645 300mm f/4 ED IF	Pentax	Pentax 645	300	4
+SMC Pentax-F 135mm f/2.8	Pentax	Pentax K	135	2.8
+SMC Pentax-F 17-28mm f/3.5-4.5 Fisheye	Pentax	Pentax K	17-28	3.5
+SMC Pentax-F 28mm f/2.8	Pentax	Pentax K	28	2.8
+SMC Pentax-F 35-70mm f/3.5-4.5	Pentax	Pentax K	35-70	3.5
+SMC Pentax-F 35-80mm f/4-5.6	Pentax	Pentax K	35-80	4
+SMC Pentax-F 50mm f/1.4	Pentax	Pentax K	50	1.4
+SMC Pentax-F 50mm f/1.7	Pentax	Pentax K	50	1.7
+SMC Pentax-F 70-210mm f/4-5.6	Pentax	Pentax K	70-210	4
+SMC Pentax-F 85mm f/2.8 Soft	Pentax	Pentax K	85	2.8
+SMC Pentax-FA 100mm f/2.8 Macro	Pentax	Pentax K	100	2.8
+SMC Pentax-FA 135mm f/2.8	Pentax	Pentax K	135	2.8
+SMC Pentax-FA 20-35mm f/4 AL	Pentax	Pentax K	20-35	4
+SMC Pentax-FA 20mm f/2.8	Pentax	Pentax K	20	2.8
+SMC Pentax-FA 24-90mm f/3.5-4.5 AL	Pentax	Pentax K	24-90	3.5
+SMC Pentax-FA 28-105mm f/3.2-4.5	Pentax	Pentax K	28-105	3.2
+SMC Pentax-FA 28-70mm f/4 AL	Pentax	Pentax K	28-70	4
+SMC Pentax-FA 28-80mm f/3.5-5.6	Pentax	Pentax K	28-80	3.5
+SMC Pentax-FA 28mm f/2.8 AL	Pentax	Pentax K	28	2.8
+SMC Pentax-FA 31mm f/1.8 AL Limited	Pentax	Pentax K	31	1.8
+SMC Pentax-FA 35mm f/2 AL	Pentax	Pentax K	35	2
+SMC Pentax-FA 43mm f/1.9 Limited	Pentax	Pentax K	43	1.9
+SMC Pentax-FA 50mm f/1.4	Pentax	Pentax K	50	1.4
+SMC Pentax-FA 50mm f/1.7	Pentax	Pentax K	50	1.7
+SMC Pentax-FA 50mm f/2.8 Macro	Pentax	Pentax K	50	2.8
+SMC Pentax-FA 645 120mm f/4 Macro	Pentax	Pentax 645	120	4
+SMC Pentax-FA 645 150mm f/2.8	Pentax	Pentax 645	150	2.8
+SMC Pentax-FA 645 35mm f/3.5 AL	Pentax	Pentax 645	35	3.5
+SMC Pentax-FA 645 45-85mm f/4.5	Pentax	Pentax 645	45-85	4.5
+SMC Pentax-FA 645 45mm f/2.8	Pentax	Pentax 645	45	2.8
+SMC Pentax-FA 645 75mm f/2.8	Pentax	Pentax 645	75	2.8
+SMC Pentax-FA 645 80-160mm f/4.5	Pentax	Pentax 645	80-160	4.5
+SMC Pentax-FA 77mm f/1.8 Limited	Pentax	Pentax K	77	1.8
+SMC Pentax-FA 80-320mm f/4.5-5.6	Pentax	Pentax K	80-320	4.5
+SMC Pentax-FA J 18-35mm f/4-5.6	Pentax	Pentax K	18-35	4
+SMC Pentax-FA J 28-80mm f/3.5-5.6	Pentax	Pentax K	28-80	3.5
+SMC Pentax-FA J 75-300mm f/4.5-5.8	Pentax	Pentax K	75-300	4.5
+SMC Pentax-FA* 200mm f/2.8 ED	Pentax	Pentax K	200	2.8
+SMC Pentax-FA* 24mm f/2 AL	Pentax	Pentax K	24	2
+SMC Pentax-FA* 28-70mm f/2.8 AL	Pentax	Pentax K	28-70	2.8
+SMC Pentax-FA* 80-200mm f/2.8 ED	Pentax	Pentax K	80-200	2.8
+SMC Pentax-FA* 85mm f/1.4	Pentax	Pentax K	85	1.4
+SMC Pentax-M 100mm f/2.8	Pentax	Pentax K	100	2.8
+SMC Pentax-M 100mm f/4 Macro	Pentax	Pentax K	100	4
+SMC Pentax-M 120mm f/2.8	Pentax	Pentax K	120	2.8
+SMC Pentax-M 135mm f/3.5	Pentax	Pentax K	135	3.5
+SMC Pentax-M 150mm f/3.5	Pentax	Pentax K	150	3.5
+SMC Pentax-M 200mm f/4	Pentax	Pentax K	200	4
+SMC Pentax-M 20mm f/4	Pentax	Pentax K	20	4
+SMC Pentax-M 24mm f/2.8	Pentax	Pentax K	24	2.8
+SMC Pentax-M 28mm f/2	Pentax	Pentax K	28	2
+SMC Pentax-M 28mm f/2.8	Pentax	Pentax K	28	2.8
+SMC Pentax-M 28mm f/3.5	Pentax	Pentax K	28	3.5
+SMC Pentax-M 35mm f/2	Pentax	Pentax K	35	2
+SMC Pentax-M 35mm f/2.8	Pentax	Pentax K	35	2.8
+SMC Pentax-M 40-80mm f/2.8-4	Pentax	Pentax K	40-80	2.8
+SMC Pentax-M 40mm f/2.8	Pentax	Pentax K	40	2.8
+SMC Pentax-M 50mm f/1.4	Pentax	Pentax K	50	1.4
+SMC Pentax-M 50mm f/1.7	Pentax	Pentax K	50	1.7
+SMC Pentax-M 50mm f/2	Pentax	Pentax K	50	2
+SMC Pentax-M 50mm f/4 Macro	Pentax	Pentax K	50	4
+SMC Pentax-M 75-150mm f/4	Pentax	Pentax K	75-150	4
+SMC Pentax-M 80-200mm f/4.5	Pentax	Pentax K	80-200	4.5
+SMC Pentax-M 85mm f/2	Pentax	Pentax K	85	2
+SMC Pentax-M* 67 300mm f/4 ED IF	Pentax	Pentax 67	300	4
+SMC Takumar 100mm f/4 Macro	Asahi Pentax	M42	100	4
+SMC Takumar 120mm f/2.8	Asahi Pentax	M42	120	2.8
+SMC Takumar 135mm f/2.5	Asahi Pentax	M42	135	2.5
+SMC Takumar 15mm f/3.5	Asahi Pentax	M42	15	3.5
+SMC Takumar 200mm f/4	Asahi Pentax	M42	200	4
+SMC Takumar 24mm f/3.5	Asahi Pentax	M42	24	3.5
+SMC Takumar 28mm f/3.5	Asahi Pentax	M42	28	3.5
+SMC Takumar 35mm f/2	Asahi Pentax	M42	35	2
+SMC Takumar 35mm f/3.5	Asahi Pentax	M42	35	3.5
+SMC Takumar 45-125mm f/4	Asahi Pentax	M42	45-125	4
+SMC Takumar 50mm f/1.4	Asahi Pentax	M42	50	1.4
+SMC Takumar 55mm f/1.8	Asahi Pentax	M42	55	1.8
+SMC Takumar 55mm f/2	Asahi Pentax	M42	55	2
+SMC Takumar 85mm f/1.8	Asahi Pentax	M42	85	1.8
+Soligor 135mm f/2.8	Soligor		135	2.8
+Super Takumar 50mm f/1.4	Asahi Pentax	M42	50	1.4
+Super Takumar 55mm f/1.8	Asahi Pentax	M42	55	1.8
+Super Takumar 85mm f/1.9	Asahi Pentax	M42	85	1.9
+Super-Multi-Coated Takumar 135mm f/3.5	Asahi Pentax	M42	135	3.5
+Super-Multi-Coated Takumar 28mm f/3.5	Asahi Pentax	M42	28	3.5
+Super-Multi-Coated Takumar 35mm f/2	Asahi Pentax	M42	35	2
+Super-Multi-Coated Takumar 50mm f/1.4	Asahi Pentax	M42	50	1.4
+Super-Multi-Coated Takumar 55mm f/1.8	Asahi Pentax	M42	55	1.8
+Super-Multi-Coated Takumar 6x7 105mm f/2.4	Asahi Pentax	Pentax 67	105	2.4
+Super-Multi-Coated Takumar 6x7 150mm f/2.8	Asahi Pentax	Pentax 67	150	2.8
+Super-Multi-Coated Takumar 6x7 200mm f/4	Asahi Pentax	Pentax 67	200	4
+Super-Multi-Coated Takumar 6x7 300mm f/4	Asahi Pentax	Pentax 67	300	4
+Super-Multi-Coated Takumar 6x7 55mm f/3.5	Asahi Pentax	Pentax 67	55	3.5
+Super-Multi-Coated Takumar 6x7 90mm f/4 LS	Asahi Pentax	Pentax 67	90	4
+Super-Multi-Coated Takumar 85mm f/1.8	Asahi Pentax	M42	85	1.8
+Super-Takumar 105mm f/2.8	Asahi Pentax	M42	105	2.8
+Super-Takumar 135mm f/2.5	Asahi Pentax	M42	135	2.5
+Super-Takumar 135mm f/3.5	Asahi Pentax	M42	135	3.5
+Super-Takumar 150mm f/4	Asahi Pentax	M42	150	4
+Super-Takumar 17mm f/4 Fisheye	Asahi Pentax	M42	17	4
+Super-Takumar 200mm f/4	Asahi Pentax	M42	200	4
+Super-Takumar 20mm f/4.5	Asahi Pentax	M42	20	4.5
+Super-Takumar 24mm f/3.5	Asahi Pentax	M42	24	3.5
+Super-Takumar 28mm f/3.5	Asahi Pentax	M42	28	3.5
+Super-Takumar 300mm f/6.3	Asahi Pentax	M42	300	6.3
+Super-Takumar 35mm f/2	Asahi Pentax	M42	35	2
+Super-Takumar 35mm f/3.5	Asahi Pentax	M42	35	3.5
+Super-Takumar 400mm f/5.6	Asahi Pentax	M42	400	5.6
+Super-Takumar 50mm f/4 Macro	Asahi Pentax	M42	50	4
+Super-Takumar 55mm f/2	Asahi Pentax	M42	55	2
+Super-Takumar 6x7 105mm f/2.4	Asahi Pentax	Pentax 67	105	2.4
+Super-Takumar 6x7 150mm f/2.8	Asahi Pentax	Pentax 67	150	2.8
+Super-Takumar 6x7 200mm f/4	Asahi Pentax	Pentax 67	200	4
+Super-Takumar 6x7 35mm f/4.5 Fisheye	Asahi Pentax	Pentax 67	35	4.5
+Super-Takumar 6x7 55mm f/3.5	Asahi Pentax	Pentax 67	55	3.5
+Super-Takumar 6x7 75mm f/4.5	Asahi Pentax	Pentax 67	75	4.5
+Super-Takumar 70-150mm f/4.5	Asahi Pentax	M42	70-150	4.5
+Super-Takumar 85-210mm f/4.5	Asahi Pentax	M42	85-210	4.5
+Tair-11A 135mm f/2.8	KMZ	M42	135	2.8
+Tair-3 300mm f/4.5	KMZ	M42	300	4.5
+Tair-33B 300mm f/4.5	Arsenal	Pentacon Six	300	4.5
+Takumar 135mm f/3.5	Asahi Pentax	M42	135	3.5
+Takumar 200mm f/3.5	Asahi Pentax	M42	200	3.5
+Tamron Adaptall 28mm f/2.5	Tamron		28	2.5
+Tamron SP 28-75mm f/2.8 XR Di	Tamron		28-75	2.8
+Tamron SP 35-80mm f/2.8-3.8	Tamron		35-80	2.8
+Tamron SP 70-210mm f/3.5	Tamron		70-210	3.5
+Tamron SP 90mm f/2.5 Macro (52B)	Tamron		90	2.5
+Tamron SP 90mm f/2.8 Macro	Tamron		90	2.8
+Tokina AT-X 90mm f/2.5 Macro	Tokina		90	2.5
+Tokina AT-X Pro 28-70mm f/2.6-2.8	Tokina		28-70	2.6
+Tokina RMC 17mm f/3.5	Tokina		17	3.5
+Tokina RMC 35-105mm f/3.5-4.3	Tokina		35-105	3.5
+TTArtisan 21mm f/1.5	TTArtisan	Leica M	21	1.5
+TTArtisan 28mm f/5.6	TTArtisan	Leica M	28	5.6
+TTArtisan 35mm f/1.4 ASPH	TTArtisan	Leica M	35	1.4
+TTArtisan 35mm f/2	TTArtisan	Leica M	35	2
+TTArtisan 50mm f/0.95	TTArtisan	Leica M	50	0.95
+TTArtisan 50mm f/1.4 ASPH	TTArtisan	Leica M	50	1.4
+TTArtisan 50mm f/2	TTArtisan	Leica M	50	2
+Vega-12B 90mm f/2.8	Arsenal	Kiev 88	90	2.8
+Vega-28B 120mm f/2.8	Arsenal	Pentacon Six	120	2.8
+Vivitar 135mm f/2.8	Vivitar		135	2.8
+Vivitar 28mm f/2.8	Vivitar		28	2.8
+Vivitar 70-210mm f/4.5	Vivitar		70-210	4.5
+Vivitar Series 1 105mm f/2.5 Macro	Vivitar		105	2.5
+Vivitar Series 1 135mm f/2.3	Vivitar		135	2.3
+Vivitar Series 1 28-90mm f/2.8-3.5	Vivitar		28-90	2.8
+Vivitar Series 1 70-210mm f/3.5	Vivitar		70-210	3.5
+Voigtländer APO-Lanthar 35mm f/2	Voigtländer	Leica M	35	2
+Voigtländer APO-Lanthar 50mm f/2	Voigtländer	Leica M	50	2
+Voigtländer APO-Lanthar 90mm f/3.5	Voigtländer	Leica M	90	3.5
+Voigtländer APO-Skopar 90mm f/2.8	Voigtländer	Leica M	90	2.8
+Voigtländer Color-Heliar 75mm f/2.5	Voigtländer	Leica M	75	2.5
+Voigtländer Color-Skopar 21mm f/3.5	Voigtländer	Leica M	21	3.5
+Voigtländer Color-Skopar 21mm f/4	Voigtländer	Leica M	21	4
+Voigtländer Color-Skopar 21mm f/4 LTM	Voigtländer	Leica L39/LTM	21	4
+Voigtländer Color-Skopar 25mm f/4	Voigtländer	Leica M	25	4
+Voigtländer Color-Skopar 28mm f/2.8	Voigtländer	Leica M	28	2.8
+Voigtländer Color-Skopar 28mm f/3.5	Voigtländer	Leica M	28	3.5
+Voigtländer Color-Skopar 35mm f/2.5 PII	Voigtländer	Leica M	35	2.5
+Voigtländer Color-Skopar 50mm f/2.5	Voigtländer	Leica M	50	2.5
+Voigtländer Color-Skopar 50mm f/2.5 LTM	Voigtländer	Leica L39/LTM	50	2.5
+Voigtländer Heliar 15mm f/4.5 ASPH	Voigtländer	Leica M	15	4.5
+Voigtländer Heliar 50mm f/3.5	Voigtländer	Leica M	50	3.5
+Voigtländer Heliar 75mm f/1.8	Voigtländer	Leica M	75	1.8
+Voigtländer Heliar Classic 50mm f/1.5	Voigtländer	Leica M	50	1.5
+Voigtländer Nokton 28mm f/1.5 ASPH	Voigtländer	Leica M	28	1.5
+Voigtländer Nokton 35mm f/1.2	Voigtländer	Leica M	35	1.2
+Voigtländer Nokton 35mm f/1.2 ASPH II	Voigtländer	Leica M	35	1.2
+Voigtländer Nokton 35mm f/1.4	Voigtländer	Leica M	35	1.4
+Voigtländer Nokton 40mm f/1.2 ASPH	Voigtländer	Leica M	40	1.2
+Voigtländer Nokton 40mm f/1.4 LTM	Voigtländer	Leica L39/LTM	40	1.4
+Voigtländer Nokton 50mm f/1	Voigtländer	Leica M	50	1
+Voigtländer Nokton 50mm f/1.2 ASPH	Voigtländer	Leica M	50	1.2
+Voigtländer Nokton 50mm f/1.5	Voigtländer	Leica M	50	1.5
+Voigtländer Nokton 75mm f/1.5	Voigtländer	Leica M	75	1.5
+Voigtländer Nokton 75mm f/1.5 ASPH	Voigtländer	Leica M	75	1.5
+Voigtländer Nokton Classic 35mm f/1.4	Voigtländer	Leica M	35	1.4
+Voigtländer Nokton Classic 40mm f/1.4	Voigtländer	Leica M	40	1.4
+Voigtländer Nokton Vintage Line 50mm f/1.5 ASPH	Voigtländer	Leica M	50	1.5
+Voigtländer Skopar 35mm f/2.5	Voigtländer	Leica M	35	2.5
+Voigtländer Snapshot-Skopar 25mm f/4 LTM	Voigtländer	Leica L39/LTM	25	4
+Voigtländer Super Wide-Heliar 15mm f/4.5	Voigtländer	Leica M	15	4.5
+Voigtländer Ultron 21mm f/1.8	Voigtländer	Leica M	21	1.8
+Voigtländer Ultron 21mm f/1.8 ASPH	Voigtländer	Leica M	21	1.8
+Voigtländer Ultron 28mm f/2	Voigtländer	Leica M	28	2
+Voigtländer Ultron 28mm f/2 Vintage Line	Voigtländer	Leica M	28	2
+Voigtländer Ultron 35mm f/1.7 ASPH	Voigtländer	Leica M	35	1.7
+Volna-3 80mm f/2.8	Arsenal	Pentacon Six	80	2.8
+Volna-3 80mm f/2.8 (Kiev 88)	Arsenal	Kiev 88	80	2.8
+Yashica ML 135mm f/2.8	Yashica	Contax/Yashica	135	2.8
+Yashica ML 28mm f/2.8	Yashica	Contax/Yashica	28	2.8
+Yashica ML 35-70mm f/3.5-4.8	Yashica	Contax/Yashica	35-70	3.5
+Yashica ML 35mm f/2.8	Yashica	Contax/Yashica	35	2.8
+Yashica ML 50mm f/1.4	Yashica	Contax/Yashica	50	1.4
+Yashica ML 50mm f/1.7	Yashica	Contax/Yashica	50	1.7
+Yashica ML 50mm f/1.9	Yashica	Contax/Yashica	50	1.9
+Yashica ML 55mm f/2.8 Macro	Yashica	Contax/Yashica	55	2.8
+Yashica ML 70-210mm f/4.5	Yashica	Contax/Yashica	70-210	4.5
+Yashinon DS-M 50mm f/1.4	Yashica	M42	50	1.4
+Yashinon DS-M 50mm f/1.7	Yashica	M42	50	1.7
+Zeiss Biogon 25mm f/2.8	Zeiss	Leica M	25	2.8
+Zeiss Biogon 28mm f/2.8	Zeiss	Leica M	28	2.8
+Zeiss Biogon T* 21mm f/2.8 ZM	Zeiss	Leica M	21	2.8
+Zeiss Biogon T* 25mm f/2.8 ZM	Zeiss	Leica M	25	2.8
+Zeiss Biogon T* 28mm f/2.8 ZM	Zeiss	Leica M	28	2.8
+Zeiss Biogon T* 35mm f/2 ZM	Zeiss	Leica M	35	2
+Zeiss C Biogon 21mm f/4.5	Zeiss	Leica M	21	4.5
+Zeiss C Biogon T* 35mm f/2.8 ZM	Zeiss	Leica M	35	2.8
+Zeiss C Sonnar 50mm f/1.5	Zeiss	Leica M	50	1.5
+Zeiss C Sonnar T* 50mm f/1.5 ZM	Zeiss	Leica M	50	1.5
+Zeiss Distagon 21mm f/2.8	Zeiss	Contax/Yashica	21	2.8
+Zeiss Distagon 28mm f/2	Zeiss	Contax/Yashica	28	2
+Zeiss Distagon 30mm f/3.5 CF Fisheye	Zeiss	Hasselblad V	30	3.5
+Zeiss Distagon 35mm f/1.4	Zeiss	Contax/Yashica	35	1.4
+Zeiss Distagon 35mm f/2	Zeiss	Contax/Yashica	35	2
+Zeiss Distagon 40mm f/4 CF	Zeiss	Hasselblad V	40	4
+Zeiss Distagon 40mm f/4 CFE IF	Zeiss	Hasselblad V	40	4
+Zeiss Distagon 50mm f/2.8 FE	Zeiss	Hasselblad V	50	2.8
+Zeiss Distagon 50mm f/4 C	Zeiss	Hasselblad V	50	4
+Zeiss Distagon 50mm f/4 CF	Zeiss	Hasselblad V	50	4
+Zeiss Distagon 50mm f/4 CFi FLE	Zeiss	Hasselblad V	50	4
+Zeiss Distagon 50mm f/4 HFT (SL66)	Zeiss	Rolleiflex SL66	50	4
+Zeiss Distagon 50mm f/4 HFT PQ	Zeiss	Rollei 6000	50	4
+Zeiss Distagon 60mm f/3.5 CF	Zeiss	Hasselblad V	60	3.5
+Zeiss Distagon 60mm f/4 C	Zeiss	Hasselblad V	60	4
+Zeiss Distagon T* 15mm f/2.8 ZM	Zeiss	Leica M	15	2.8
+Zeiss Distagon T* 15mm f/3.5	Zeiss	Contax/Yashica	15	3.5
+Zeiss Distagon T* 18mm f/4	Zeiss	Contax/Yashica	18	4
+Zeiss Distagon T* 25mm f/2.8	Zeiss	Contax/Yashica	25	2.8
+Zeiss Distagon T* 28mm f/2.8	Zeiss	Contax/Yashica	28	2.8
+Zeiss Distagon T* 35mm f/1.4 ZM	Zeiss	Leica M	35	1.4
+Zeiss Makro-Planar 120mm f/4 CF	Zeiss	Hasselblad V	120	4
+Zeiss Makro-Planar T* 100mm f/2.8	Zeiss	Contax/Yashica	100	2.8
+Zeiss Makro-Planar T* 60mm f/2.8	Zeiss	Contax/Yashica	60	2.8
+Zeiss Planar 100mm f/3.5	Zeiss	Hasselblad V	100	3.5
+Zeiss Planar 100mm f/3.5 CF	Zeiss	Hasselblad V	100	3.5
+Zeiss Planar 110mm f/2 FE	Zeiss	Hasselblad V	110	2
+Zeiss Planar 50mm f/1.4	Zeiss	Contax/Yashica	50	1.4
+Zeiss Planar 50mm f/2	Zeiss	Leica M	50	2
+Zeiss Planar 80mm f/2 F	Zeiss	Hasselblad V	80	2
+Zeiss Planar 80mm f/2.8 C	Zeiss	Hasselblad V	80	2.8
+Zeiss Planar 80mm f/2.8 CB	Zeiss	Hasselblad V	80	2.8
+Zeiss Planar 80mm f/2.8 CF	Zeiss	Hasselblad V	80	2.8
+Zeiss Planar 80mm f/2.8 CFE	Zeiss	Hasselblad V	80	2.8
+Zeiss Planar 80mm f/2.8 CFi	Zeiss	Hasselblad V	80	2.8
+Zeiss Planar 80mm f/2.8 HFT (SL66)	Zeiss	Rolleiflex SL66	80	2.8
+Zeiss Planar 80mm f/2.8 HFT PQ	Zeiss	Rollei 6000	80	2.8
+Zeiss Planar 85mm f/1.4	Zeiss	Contax/Yashica	85	1.4
+Zeiss Planar T* 100mm f/2	Zeiss	Contax/Yashica	100	2
+Zeiss Planar T* 50mm f/1.7	Zeiss	Contax/Yashica	50	1.7
+Zeiss Planar T* 50mm f/2 ZM	Zeiss	Leica M	50	2
+Zeiss Planar T* 55mm f/1.2	Zeiss	Contax/Yashica	55	1.2
+Zeiss Planar T* 85mm f/1.2	Zeiss	Contax/Yashica	85	1.2
+Zeiss S-Planar 135mm f/5.6 C	Zeiss	Hasselblad V	135	5.6
+Zeiss Sonnar 135mm f/2.8	Zeiss	Contax/Yashica	135	2.8
+Zeiss Sonnar 150mm f/2.8 FE	Zeiss	Hasselblad V	150	2.8
+Zeiss Sonnar 150mm f/4 C	Zeiss	Hasselblad V	150	4
+Zeiss Sonnar 150mm f/4 CF	Zeiss	Hasselblad V	150	4
+Zeiss Sonnar 150mm f/4 CFi	Zeiss	Hasselblad V	150	4
+Zeiss Sonnar 150mm f/4 HFT (SL66)	Zeiss	Rolleiflex SL66	150	4
+Zeiss Sonnar 150mm f/4 HFT PQ	Zeiss	Rollei 6000	150	4
+Zeiss Sonnar 160mm f/4.8 CB	Zeiss	Hasselblad V	160	4.8
+Zeiss Sonnar 180mm f/4 CF	Zeiss	Hasselblad V	180	4
+Zeiss Sonnar 180mm f/4 CFi	Zeiss	Hasselblad V	180	4
+Zeiss Sonnar 250mm f/5.6 C	Zeiss	Hasselblad V	250	5.6
+Zeiss Sonnar 250mm f/5.6 CF	Zeiss	Hasselblad V	250	5.6
+Zeiss Sonnar 85mm f/2	Zeiss	Leica M	85	2
+Zeiss Sonnar 85mm f/2.8	Zeiss	Contax/Yashica	85	2.8
+Zeiss Sonnar T* 100mm f/3.5	Zeiss	Contax/Yashica	100	3.5
+Zeiss Sonnar T* 180mm f/2.8	Zeiss	Contax/Yashica	180	2.8
+Zeiss Sonnar T* 85mm f/2 ZM	Zeiss	Leica M	85	2
+Zeiss Tele-Tessar 200mm f/3.5	Zeiss	Contax/Yashica	200	3.5
+Zeiss Tele-Tessar 350mm f/5.6	Zeiss	Hasselblad V	350	5.6
+Zeiss Tele-Tessar 500mm f/8 C	Zeiss	Hasselblad V	500	8
+Zeiss Tele-Tessar 85mm f/4	Zeiss	Leica M	85	4
+Zeiss Tele-Tessar T* 85mm f/4 ZM	Zeiss	Leica M	85	4
+Zeiss Tessar T* 45mm f/2.8	Zeiss	Contax/Yashica	45	2.8
+Zeiss Vario-Sonnar T* 28-70mm f/3.5-4.5	Zeiss	Contax/Yashica	28-70	3.5
+Zeiss Vario-Sonnar T* 28-85mm f/3.3-4	Zeiss	Contax/Yashica	28-85	3.3
+Zeiss Vario-Sonnar T* 35-70mm f/3.4	Zeiss	Contax/Yashica	35-70	3.4
+Zeiss Vario-Sonnar T* 80-200mm f/4	Zeiss	Contax/Yashica	80-200	4
+Zeiss Variogon 140-280mm f/5.6 CF	Zeiss	Hasselblad V	140-280	5.6
+Zenitar-16 16mm f/2.8 Fisheye	KMZ	M42	16	2.8
+Zenitar-K 50mm f/1.4	Zenit	Pentax K	50	1.4
+Zenitar-M 50mm f/1.7	KMZ	M42	50	1.7
+Zenitar-M2s 50mm f/2	KMZ	M42	50	2
+Zenzanon-E 75mm f/2.8	Bronica	Bronica ETR	75	2.8
+Zenzanon-MC 105mm f/3.5	Bronica	Bronica ETR	105	3.5
+Zenzanon-MC 150mm f/3.5	Bronica	Bronica ETR	150	3.5
+Zenzanon-MC 75mm f/2.8	Bronica	Bronica ETR	75	2.8
+Zenzanon-PE 100-220mm f/4.8	Bronica	Bronica ETR	100-220	4.8
+Zenzanon-PE 100mm f/4 Macro	Bronica	Bronica ETR	100	4
+Zenzanon-PE 135mm f/4	Bronica	Bronica ETR	135	4
+Zenzanon-PE 150mm f/4	Bronica	Bronica ETR	150	4
+Zenzanon-PE 200mm f/4.5	Bronica	Bronica ETR	200	4.5
+Zenzanon-PE 250mm f/5.6	Bronica	Bronica ETR	250	5.6
+Zenzanon-PE 30mm f/3.5 Fisheye	Bronica	Bronica ETR	30	3.5
+Zenzanon-PE 40mm f/4	Bronica	Bronica ETR	40	4
+Zenzanon-PE 45-90mm f/4-5.6	Bronica	Bronica ETR	45-90	4
+Zenzanon-PE 500mm f/8	Bronica	Bronica ETR	500	8
+Zenzanon-PE 50mm f/2.8	Bronica	Bronica ETR	50	2.8
+Zenzanon-PE 60mm f/2.8	Bronica	Bronica ETR	60	2.8
+Zenzanon-PE 75mm f/2.8	Bronica	Bronica ETR	75	2.8
+Zenzanon-PG 100-200mm f/4.5	Bronica	Bronica GS	100-200	4.5
+Zenzanon-PG 100mm f/3.5	Bronica	Bronica GS	100	3.5
+Zenzanon-PG 110mm f/4 Macro	Bronica	Bronica GS	110	4
+Zenzanon-PG 150mm f/4	Bronica	Bronica GS	150	4
+Zenzanon-PG 200mm f/4.5	Bronica	Bronica GS	200	4.5
+Zenzanon-PG 250mm f/5.6	Bronica	Bronica GS	250	5.6
+Zenzanon-PG 500mm f/8	Bronica	Bronica GS	500	8
+Zenzanon-PG 50mm f/4.5	Bronica	Bronica GS	50	4.5
+Zenzanon-PG 65mm f/4	Bronica	Bronica GS	65	4
+Zenzanon-PG 80mm f/3.5	Bronica	Bronica GS	80	3.5
+Zenzanon-PS 110mm f/4 Macro	Bronica	Bronica SQ	110	4
+Zenzanon-PS 135mm f/4	Bronica	Bronica SQ	135	4
+Zenzanon-PS 150mm f/4	Bronica	Bronica SQ	150	4
+Zenzanon-PS 180mm f/4.5	Bronica	Bronica SQ	180	4.5
+Zenzanon-PS 200mm f/4.5	Bronica	Bronica SQ	200	4.5
+Zenzanon-PS 250mm f/5.6	Bronica	Bronica SQ	250	5.6
+Zenzanon-PS 35mm f/3.5	Bronica	Bronica SQ	35	3.5
+Zenzanon-PS 40mm f/4	Bronica	Bronica SQ	40	4
+Zenzanon-PS 50-100mm f/4.5-5.6	Bronica	Bronica SQ	50-100	4.5
+Zenzanon-PS 500mm f/8	Bronica	Bronica SQ	500	8
+Zenzanon-PS 50mm f/3.5	Bronica	Bronica SQ	50	3.5
+Zenzanon-PS 65mm f/4	Bronica	Bronica SQ	65	4
+Zenzanon-PS 80mm f/2.8	Bronica	Bronica SQ	80	2.8
+Zenzanon-S 105mm f/3.5	Bronica	Bronica SQ	105	3.5
+Zenzanon-S 150mm f/3.5	Bronica	Bronica SQ	150	3.5
+Zenzanon-S 200mm f/4.5	Bronica	Bronica SQ	200	4.5
+Zenzanon-S 250mm f/5.6	Bronica	Bronica SQ	250	5.6
+Zenzanon-S 40mm f/4	Bronica	Bronica SQ	40	4
+Zenzanon-S 50mm f/3.5	Bronica	Bronica SQ	50	3.5
+Zenzanon-S 75-150mm f/4.5 Variogon	Bronica	Bronica SQ	75-150	4.5
+Zenzanon-S 80mm f/2.8	Bronica	Bronica SQ	80	2.8
+Zodiak-8B 30mm f/3.5 Fisheye	Arsenal	Pentacon Six	30	3.5
+Zodiak-8B 30mm f/3.5 Fisheye (Kiev 88)	Arsenal	Kiev 88	30	3.5

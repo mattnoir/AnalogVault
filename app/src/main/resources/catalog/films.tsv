@@ -1,0 +1,270 @@
+# Film stocks the Add Film form suggests. Columns: name<TAB>brand<TAB>ISO<TAB>type (a Constants.FILM_TYPES value).
+# ECN-2 cine stocks (Kodak Vision3, CineStill-free rem-jet stocks, Flic Film Cine…) are left out: the app has no ECN-2 film type yet.
+# Sources: the app's earlier built-in lists; en.wikipedia.org (List of photographic films, Nikon F-mount, Canon FD/EF, Minolta SR/A-mount, Pentax K-mount, Olympus OM system, Leica R bayonet, Contax G); camera-wiki.org brand and system pages; kosmofoto.com new-film news 2025-2026. Gathered December 2026.
+Adox CHS 100 II	Adox	100	Black & White
+Adox CMS 20 II	Adox	20	Black & White
+Adox Color Mission 200	Adox	200	Color Negative (C-41)
+Adox HR 50	Adox	50	Black & White
+Adox Scala 160	Adox	160	Black & White
+Adox Scala 50	Adox	50	Black & White
+Agfa APX 100	Agfa	100	Black & White
+Agfa APX 400	Agfa	400	Black & White
+Agfa Copex Rapid 50	Agfa	50	Black & White
+AgfaPhoto APX 200	AgfaPhoto	200	Black & White
+AgfaPhoto Color 400	AgfaPhoto	400	Color Negative (C-41)
+AgfaPhoto Vista 200	AgfaPhoto	200	Color Negative (C-41)
+AgfaPhoto Vista Plus 400	AgfaPhoto	400	Color Negative (C-41)
+Argenti ARF+ Reporter 400	Argenti	400	Black & White
+Argenti Nanotomic X 32	Argenti	32	Black & White
+Argenti Pan-X 100	Argenti	100	Black & White
+Argenti Scale-X 100	Argenti	100	Black & White
+Arista EDU Ultra 100	Arista	100	Black & White
+Arista EDU Ultra 200	Arista	200	Black & White
+Arista EDU Ultra 400	Arista	400	Black & White
+Bergger Pancro 400	Bergger	400	Black & White
+Bergger Prestige 400	Bergger	400	Black & White
+CatLABS X Film 100 Color	CatLABS	100	Color Negative (C-41)
+CatLABS X Film 320	CatLABS	320	Black & White
+CatLABS X Film 320 Pro	CatLABS	320	Black & White
+CatLABS X Film 80	CatLABS	80	Black & White
+CineStill 400D	CineStill	400	Color Negative (C-41)
+CineStill 50D	CineStill	50	Color Negative (C-41)
+CineStill 800T	CineStill	800	Color Negative (C-41)
+CineStill BwXX	CineStill	250	Black & White
+CineStill Red Rum 200	CineStill	200	Color Negative (C-41)
+Dubblefilm Apollo 200	Dubblefilm	200	Color Negative (C-41)
+Dubblefilm Bubblegum 200	Dubblefilm	200	Color Negative (C-41)
+Dubblefilm Daily Black & White 400	Dubblefilm	400	Black & White
+Dubblefilm Daily Color 400	Dubblefilm	400	Color Negative (C-41)
+Dubblefilm Jelly 200	Dubblefilm	200	Color Negative (C-41)
+Dubblefilm Pacific 200	Dubblefilm	200	Color Negative (C-41)
+Dubblefilm Solar 200	Dubblefilm	200	Color Negative (C-41)
+Dubblefilm Stereo 400	Dubblefilm	400	Color Negative (C-41)
+Ferrania P30 Alpha 80	Ferrania	80	Black & White
+Film Ferrania Orto 50	Ferrania	50	Black & White
+Film Ferrania P33 160	Ferrania	160	Black & White
+Film Ferrania Solaris 200	Ferrania	200	Color Negative (C-41)
+Film Ferrania Solaris 400	Ferrania	400	Color Negative (C-41)
+Film Washi F 100	Film Washi	100	Black & White
+Film Washi W 25	Film Washi	25	Black & White
+Film Washi X 100	Film Washi	100	Color Negative (C-41)
+Film Washi Z 400	Film Washi	400	Black & White
+Flic Film Aurora 400	Flic Film	400	Color Negative (C-41)
+Flic Film Chrome 100	Flic Film	100	Slide (E-6)
+Flic Film Elektra 100	Flic Film	100	Color Negative (C-41)
+Flic Film UltraPan 100	Flic Film	100	Black & White
+Flic Film UltraPan 200	Flic Film	200	Black & White
+Flic Film UltraPan 400	Flic Film	400	Black & White
+Foma Ortho 400	Foma	400	Black & White
+Foma Retropan 320 Soft	Foma	320	Black & White
+Fomapan 100	Foma	100	Black & White
+Fomapan 200	Foma	200	Black & White
+Fomapan 400	Foma	400	Black & White
+Fomapan R 100	Foma	100	Slide (E-6)
+FPP Derev Pan 100	FPP	100	Black & White
+FPP Derev Pan 200	FPP	200	Black & White
+FPP Derev Pan 400	FPP	400	Black & White
+FPP Dracula 64	FPP	64	Black & White
+FPP Frankenstein 200	FPP	200	Black & White
+FPP Let It Snow 100	FPP	100	Black & White
+FPP Retrochrome 400	FPP	400	Slide (E-6)
+FPP The Mummy 400	FPP	400	Black & White
+FPP WolfMan 100	FPP	100	Black & White
+Fujifilm 200	Fujifilm	200	Color Negative (C-41)
+Fujifilm 400	Fujifilm	400	Color Negative (C-41)
+Fujifilm Acros 100 II	Fujifilm	100	Black & White
+Fujifilm C200	Fujifilm	200	Color Negative (C-41)
+Fujifilm Fujicolor 100	Fujifilm	100	Color Negative (C-41)
+Fujifilm Fujicolor 200	Fujifilm	200	Color Negative (C-41)
+Fujifilm Instax Mini	Fujifilm	800	Instant
+Fujifilm Instax Square	Fujifilm	800	Instant
+Fujifilm Instax Wide	Fujifilm	800	Instant
+Fujifilm Neopan 1600	Fujifilm	1600	Black & White
+Fujifilm Neopan 400	Fujifilm	400	Black & White
+Fujifilm Provia 100F	Fujifilm	100	Slide (E-6)
+Fujifilm Superia 100	Fujifilm	100	Color Negative (C-41)
+Fujifilm Superia 200	Fujifilm	200	Color Negative (C-41)
+Fujifilm Superia 400	Fujifilm	400	Color Negative (C-41)
+Fujifilm Superia 800	Fujifilm	800	Color Negative (C-41)
+Fujifilm Superia X-TRA 400	Fujifilm	400	Color Negative (C-41)
+Fujifilm Velvia 100	Fujifilm	100	Slide (E-6)
+Fujifilm Velvia 50	Fujifilm	50	Slide (E-6)
+Harman Direct Positive 100	Harman	100	Black & White
+Harman Phoenix 125	Harman	125	Color Negative (C-41)
+Harman Phoenix 200	Harman	200	Color Negative (C-41)
+Harman Phoenix II 200	Harman	200	Color Negative (C-41)
+Harman Red 125	Harman	125	Color Negative (C-41)
+Harman Switch Azure 125	Harman	125	Color Negative (C-41)
+Holga 400	Holga	400	Black & White
+Ilford Delta 100	Ilford	100	Black & White
+Ilford Delta 3200	Ilford	3200	Black & White
+Ilford Delta 400	Ilford	400	Black & White
+Ilford FP4 Plus 125	Ilford	125	Black & White
+Ilford HP5 Plus 400	Ilford	400	Black & White
+Ilford Ilfochrome 100	Ilford	100	Slide (E-6)
+Ilford Ilfocolor 400 Plus	Ilford	400	Color Negative (C-41)
+Ilford Ilfocolor 400 Vintage Tone	Ilford	400	Color Negative (C-41)
+Ilford Ortho Plus 80	Ilford	80	Black & White
+Ilford PAN 100	Ilford	100	Black & White
+Ilford PAN 400	Ilford	400	Black & White
+Ilford Pan F Plus 50	Ilford	50	Black & White
+Ilford SFX 200	Ilford	200	Black & White
+Ilford XP2 Super 400	Ilford	400	Color Negative (C-41)
+Impossible PX 70	Impossible	100	Instant
+JCH StreetPan 400	JCH	400	Black & White
+Kentmere Pan 100	Ilford	100	Black & White
+Kentmere Pan 200	Ilford	200	Black & White
+Kentmere Pan 400	Ilford	400	Black & White
+Kodak ColorPlus 200	Kodak	200	Color Negative (C-41)
+Kodak Double-X 250	Kodak	250	Black & White
+Kodak Ektachrome E100	Kodak	100	Slide (E-6)
+Kodak Ektar 100	Kodak	100	Color Negative (C-41)
+Kodak Ektar 25	Kodak	25	Color Negative (C-41)
+Kodak Funsaver 800	Kodak	800	Color Negative (C-41)
+Kodak Gold 200	Kodak	200	Color Negative (C-41)
+Kodak Gold 400	Kodak	400	Color Negative (C-41)
+Kodak Kodacolor 100	Kodak	100	Color Negative (C-41)
+Kodak Kodacolor 200	Kodak	200	Color Negative (C-41)
+Kodak Panatomic-X 32	Kodak	32	Black & White
+Kodak Plus-X 125	Kodak	125	Black & White
+Kodak Portra 160	Kodak	160	Color Negative (C-41)
+Kodak Portra 400	Kodak	400	Color Negative (C-41)
+Kodak Portra 800	Kodak	800	Color Negative (C-41)
+Kodak ProImage 100	Kodak	100	Color Negative (C-41)
+Kodak T-Max 100	Kodak	100	Black & White
+Kodak T-Max 400	Kodak	400	Black & White
+Kodak T-Max P3200	Kodak	3200	Black & White
+Kodak Technical Pan	Kodak	25	Black & White
+Kodak Tri-X 320	Kodak	320	Black & White
+Kodak Tri-X 400	Kodak	400	Black & White
+Kodak UltraMax 400	Kodak	400	Color Negative (C-41)
+Kodak UltraMax 800	Kodak	800	Color Negative (C-41)
+Konica Centuria 200	Konica	200	Color Negative (C-41)
+Konica Centuria 400	Konica	400	Color Negative (C-41)
+Konica VX 400	Konica	400	Color Negative (C-41)
+Kono! Alien 200	Kono!	200	Color Negative (C-41)
+Kono! Color 200	Kono!	200	Color Negative (C-41)
+Kono! Donau 6	Kono!	6	Color Negative (C-41)
+Kono! Katz 200	Kono!	200	Color Negative (C-41)
+Kono! Kolorit 125 Tungsten	Kono!	125	Color Negative (C-41)
+Kono! Kolorit 400 Tungsten	Kono!	400	Color Negative (C-41)
+Kono! Liebe 200	Kono!	200	Color Negative (C-41)
+Kono! Luft 200	Kono!	200	Color Negative (C-41)
+Kono! Monolit 64	Kono!	64	Black & White
+Kono! Rekorder 100	Kono!	100	Black & White
+Kono! Rotwild 400	Kono!	400	Color Negative (C-41)
+Kono! UFO 200	Kono!	200	Color Negative (C-41)
+Kono! Wintermärchen 200	Kono!	200	Color Negative (C-41)
+Kosmo Foto Agent Shadow 400	Kosmo Foto	400	Black & White
+Kosmo Foto Mono 100	Kosmo Foto	100	Black & White
+Leica Monopan 50	Leica	50	Black & White
+Lomography Babylon Kino 13	Lomography	13	Black & White
+Lomography Berlin Kino 400	Lomography	400	Black & White
+Lomography Color Negative 100	Lomography	100	Color Negative (C-41)
+Lomography Color Negative 400	Lomography	400	Color Negative (C-41)
+Lomography Color Negative 800	Lomography	800	Color Negative (C-41)
+Lomography Color Tiger 200	Lomography	200	Color Negative (C-41)
+Lomography Earl Grey 100	Lomography	100	Black & White
+Lomography Fantôme Kino 8	Lomography	8	Black & White
+Lomography Lady Grey 400	Lomography	400	Black & White
+Lomography Lobster Redscale 200	Lomography	200	Color Negative (C-41)
+Lomography LomoChrome Classicolor 200	Lomography	200	Color Negative (C-41)
+Lomography LomoChrome Color '92 400	Lomography	400	Color Negative (C-41)
+Lomography LomoChrome Color '92 Sun-Kissed 400	Lomography	400	Color Negative (C-41)
+Lomography LomoChrome Metropolis	Lomography	100	Color Negative (C-41)
+Lomography LomoChrome Purple	Lomography	400	Color Negative (C-41)
+Lomography LomoChrome Turquoise	Lomography	100	Color Negative (C-41)
+Lomography Mirage Kino 12	Lomography	12	Black & White
+Lomography München Kino 400	Lomography	400	Black & White
+Lomography Orca 100	Lomography	100	Black & White
+Lomography Potsdam Kino 100	Lomography	100	Black & White
+Lomography Purple 400	Lomography	400	Color Negative (C-41)
+Lomography Redscale XR 50-200	Lomography	100	Color Negative (C-41)
+Lucky C200	Lucky	200	Color Negative (C-41)
+Lucky C400	Lucky	400	Color Negative (C-41)
+Lucky SHD 100	Lucky	100	Black & White
+Lucky SHD 400	Lucky	400	Black & White
+Lucky Yingzhe 100	Lucky	100	Black & White
+Lucky Yingzhe 400	Lucky	400	Black & White
+Optik Oldschool Motion DBL-X 250	Optik Oldschool	250	Black & White
+Optik Oldschool OptiColour 200	Optik Oldschool	200	Color Negative (C-41)
+Optik Oldschool OptiMono 100	Optik Oldschool	100	Black & White
+Optik Oldschool SantaColor 100	Optik Oldschool	100	Color Negative (C-41)
+Optik Oldschool SantaColor 800	Optik Oldschool	800	Color Negative (C-41)
+Oriental Seagull 100	Oriental	100	Black & White
+Oriental Seagull 400	Oriental	400	Black & White
+Orwo N74 Plus 400	Orwo	400	Black & White
+Orwo NC400	Orwo	400	Color Negative (C-41)
+Orwo NC500	Orwo	400	Color Negative (C-41)
+Orwo NP100	Orwo	100	Black & White
+Orwo UN54 100	Orwo	100	Black & White
+Polaroid 600	Polaroid	640	Instant
+Polaroid Go	Polaroid	640	Instant
+Polaroid i-Type	Polaroid	640	Instant
+Polaroid SX-70	Polaroid	160	Instant
+Rera Cool 100	Rera	100	Color Negative (C-41)
+Rera Pan 100S	Rera	100	Black & White
+Rera Pan 400	Rera	400	Black & White
+Revolog 460nm 200	Revolog	200	Color Negative (C-41)
+Revolog 600nm 200	Revolog	200	Color Negative (C-41)
+Revolog Echo 200	Revolog	200	Color Negative (C-41)
+Revolog Kolor 200	Revolog	200	Color Negative (C-41)
+Revolog Kosmos 200	Revolog	200	Color Negative (C-41)
+Revolog Laser 200	Revolog	200	Color Negative (C-41)
+Revolog Nebula 200	Revolog	200	Color Negative (C-41)
+Revolog Plexus 200	Revolog	200	Color Negative (C-41)
+Revolog Rasp 200	Revolog	200	Color Negative (C-41)
+Revolog Snovlox 200	Revolog	200	Black & White
+Revolog Streak 200	Revolog	200	Color Negative (C-41)
+Revolog Tesla I 200	Revolog	200	Color Negative (C-41)
+Revolog Tesla II 200	Revolog	200	Color Negative (C-41)
+Revolog Texture 200	Revolog	200	Color Negative (C-41)
+Revolog Volvox 200	Revolog	200	Color Negative (C-41)
+Rollei Blackbird 25	Rollei	25	Black & White
+Rollei CR200	Rollei	200	Slide (E-6)
+Rollei CrossBird 200	Rollei	200	Slide (E-6)
+Rollei Infrared 400	Rollei	400	Infrared
+Rollei Ortho 25 Plus	Rollei	25	Black & White
+Rollei Redbird 400	Rollei	400	Color Negative (C-41)
+Rollei Retro 400S	Rollei	400	Black & White
+Rollei Retro 80S	Rollei	80	Black & White
+Rollei RPX 100	Rollei	100	Black & White
+Rollei RPX 25	Rollei	25	Black & White
+Rollei RPX 400	Rollei	400	Black & White
+Rollei Superpan 200	Rollei	200	Black & White
+SFL A-Color 125	SFL	125	Color Negative (C-41)
+Shanghai GP3 100	Shanghai	100	Black & White
+Shanghai GP3 400	Shanghai	400	Black & White
+Shanghai Shenguang 400	Shanghai	400	Color Negative (C-41)
+Silberra Color 100	Silberra	100	Color Negative (C-41)
+Silberra Color 160	Silberra	160	Color Negative (C-41)
+Silberra Color 50	Silberra	50	Color Negative (C-41)
+Silberra Orta 50	Silberra	50	Black & White
+Silberra Pan 160	Silberra	160	Black & White
+Silberra Pan 200	Silberra	200	Black & White
+Silberra Pan 50	Silberra	50	Black & White
+Silberra U200	Silberra	200	Black & White
+Silberra U400	Silberra	400	Black & White
+Silberra Ultima 100	Silberra	100	Black & White
+SPUR DSX 32	SPUR	32	Black & White
+Svema Color 125	Svema	125	Color Negative (C-41)
+Svema Foto 100	Svema	100	Black & White
+Svema Foto 200	Svema	200	Black & White
+Svema Foto 400	Svema	400	Black & White
+Svema Foto 64	Svema	64	Black & White
+Tasma Foto 64	Tasma	64	Black & White
+UltraFine Finesse 100	UltraFine	100	Black & White
+UltraFine Finesse 400	UltraFine	400	Black & White
+UltraFine Xtreme 100	UltraFine	100	Black & White
+UltraFine Xtreme 400	UltraFine	400	Black & White
+Vibe Photo 400	Vibe	400	Color Negative (C-41)
+Vibe Photo 800	Vibe	800	Color Negative (C-41)
+Vibe Photo B&W 100	Vibe	100	Black & White
+Vibe Photo B&W 400	Vibe	400	Black & White
+Yodica Andromeda 400	Yodica	400	Color Negative (C-41)
+Yodica Antares 400	Yodica	400	Color Negative (C-41)
+Yodica Atlas 400	Yodica	400	Color Negative (C-41)
+Yodica Pegasus 400	Yodica	400	Color Negative (C-41)
+Yodica Polaris 400	Yodica	400	Color Negative (C-41)
+Yodica Sirio 400	Yodica	400	Color Negative (C-41)
+Yodica Vega 400	Yodica	400	Color Negative (C-41)

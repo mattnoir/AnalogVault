@@ -1,0 +1,1267 @@
+# Cameras the Add Camera form suggests. Columns: name<TAB>brand<TAB>format<TAB>lens system<TAB>mount<TAB>120 frame size.
+# format is a Constants.CAMERA_FORMATS value; mount a Constants.COMMON_MOUNTS key; blank cells mean not known.
+# Sources: the app's earlier built-in lists; en.wikipedia.org (List of photographic films, Nikon F-mount, Canon FD/EF, Minolta SR/A-mount, Pentax K-mount, Olympus OM system, Leica R bayonet, Contax G); camera-wiki.org brand and system pages; kosmofoto.com new-film news 2025-2026. Gathered December 2026.
+Agfa Isolette	Agfa	120 (MF)	fixed		6x6
+Agfa Isolette III	Agfa	120 (MF)	fixed		6x6
+Agfa Karat	Agfa	35mm	fixed		
+Agfa Optima 1535	Agfa	35mm	fixed		
+Agfa Optima Sensor	Agfa	35mm	fixed		
+Agfa Record	Agfa	120 (MF)	fixed		6x9
+Agfa Silette	Agfa	35mm	fixed		
+Agfa Super Isolette	Agfa	120 (MF)	fixed		6x6
+Alpa 12 TC	Alpa	120 (MF)	interchangeable		
+Arca-Swiss F-Line	Arca-Swiss	4x5			
+Bronica EC	Bronica	120 (MF)	interchangeable		6x6
+Bronica EC-TL	Bronica	120 (MF)	interchangeable		6x6
+Bronica ETR	Bronica	120 (MF)	interchangeable	Bronica ETR	6x4.5
+Bronica ETRC	Bronica	120 (MF)	interchangeable	Bronica ETR	6x4.5
+Bronica ETRS	Bronica	120 (MF)	interchangeable	Bronica ETR	6x4.5
+Bronica ETRSi	Bronica	120 (MF)	interchangeable	Bronica ETR	6x4.5
+Bronica GS-1	Bronica	120 (MF)	interchangeable	Bronica GS	6x7
+Bronica RF645	Bronica	120 (MF)	interchangeable		6x4.5
+Bronica S2A	Bronica	120 (MF)	interchangeable		6x6
+Bronica SQ	Bronica	120 (MF)	interchangeable	Bronica SQ	6x6
+Bronica SQ-A	Bronica	120 (MF)	interchangeable	Bronica SQ	6x6
+Bronica SQ-Am	Bronica	120 (MF)	interchangeable	Bronica SQ	6x6
+Bronica SQ-B	Bronica	120 (MF)	interchangeable	Bronica SQ	6x6
+Bronica SQAi	Bronica	120 (MF)	interchangeable	Bronica SQ	6x6
+Calumet CC-400	Calumet	4x5	interchangeable		
+Cambo SC	Cambo	4x5	interchangeable		
+Canon 7	Canon	35mm	interchangeable	Leica L39/LTM	
+Canon 7s	Canon	35mm	interchangeable	Leica L39/LTM	
+Canon 7sZ	Canon	35mm	interchangeable	Leica L39/LTM	
+Canon A-1	Canon	35mm	interchangeable	Canon FD	
+Canon AE-1	Canon	35mm	interchangeable	Canon FD	
+Canon AE-1 Program	Canon	35mm	interchangeable	Canon FD	
+Canon AF35M II	Canon	35mm	fixed		
+Canon AF35ML	Canon	35mm	fixed		
+Canon AL-1	Canon	35mm	interchangeable	Canon FD	
+Canon AT-1	Canon	35mm	interchangeable	Canon FD	
+Canon Autoboy	Canon	35mm	fixed		
+Canon Autoboy Luna XL	Canon	35mm	fixed		
+Canon AV-1	Canon	35mm	interchangeable	Canon FD	
+Canon Canonet 28	Canon	35mm	fixed		
+Canon Canonet QL17	Canon	35mm	fixed		
+Canon Canonet QL17 GIII	Canon	35mm	fixed		
+Canon Canonet QL19	Canon	35mm	fixed		
+Canon Canonet QL25	Canon	35mm	fixed		
+Canon Demi	Canon	35mm	fixed		
+Canon Demi C	Canon	35mm	fixed		
+Canon Demi EE17	Canon	35mm	fixed		
+Canon Demi EE28	Canon	35mm	fixed		
+Canon Demi S	Canon	35mm	fixed		
+Canon Dial 35	Canon	35mm	fixed		
+Canon EF	Canon	35mm	interchangeable	Canon FD	
+Canon ELPH	Canon	35mm			
+Canon EOS 10	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 100	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 1000	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 1000F	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 1000FN	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 1000N	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 30	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 300	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 3000	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 3000N	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 3000V	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 300V	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 300X	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 30V	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 33	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 5	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 50	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 500	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 5000	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 500N	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 50E	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 600	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 620	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 630	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 650	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 700	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 750	Canon	35mm	interchangeable	Canon EF	
+Canon EOS 850	Canon	35mm	interchangeable	Canon EF	
+Canon EOS A2	Canon	35mm	interchangeable	Canon EF	
+Canon EOS A2E	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Elan	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Elan 7	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Elan 7E	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Elan 7N	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Elan II	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Elan IIe	Canon	35mm	interchangeable	Canon EF	
+Canon EOS IX	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Kiss	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Rebel	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Rebel 2000	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Rebel G	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Rebel K2	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Rebel T2	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Rebel Ti	Canon	35mm	interchangeable	Canon EF	
+Canon EOS Rebel X	Canon	35mm	interchangeable	Canon EF	
+Canon EOS-1	Canon	35mm	interchangeable	Canon EF	
+Canon EOS-1N	Canon	35mm	interchangeable	Canon EF	
+Canon EOS-1N RS	Canon	35mm	interchangeable	Canon EF	
+Canon EOS-1V	Canon	35mm	interchangeable	Canon EF	
+Canon EOS-3	Canon	35mm	interchangeable	Canon EF	
+Canon F-1	Canon	35mm	interchangeable	Canon FD	
+Canon F-1n	Canon	35mm	interchangeable	Canon FD	
+Canon FP	Canon	35mm	interchangeable	Canon FD	
+Canon FT QL	Canon	35mm	interchangeable	Canon FD	
+Canon FTb	Canon	35mm	interchangeable	Canon FD	
+Canon FTbn	Canon	35mm	interchangeable	Canon FD	
+Canon FX	Canon	35mm	interchangeable	Canon FD	
+Canon IIIA	Canon	35mm	interchangeable	Leica L39/LTM	
+Canon IVSb	Canon	35mm	interchangeable	Leica L39/LTM	
+Canon New F-1	Canon	35mm	interchangeable	Canon FD	
+Canon New Sure Shot	Canon	35mm	fixed		
+Canon P	Canon	35mm	interchangeable	Leica L39/LTM	
+Canon Pellix	Canon	35mm	interchangeable	Canon FD	
+Canon Photura	Canon	35mm	fixed		
+Canon Prima BF-800	Canon	35mm	fixed		
+Canon Prima Mini	Canon	35mm	fixed		
+Canon Prima Super 28V	Canon	35mm	fixed		
+Canon Prima Zoom 65	Canon	35mm	fixed		
+Canon S-II	Canon	35mm	interchangeable	Leica L39/LTM	
+Canon Snappy	Canon	35mm	fixed		
+Canon Super Sure Shot	Canon	35mm	fixed		
+Canon Sure Shot	Canon	35mm	fixed		
+Canon Sure Shot 105 Zoom	Canon	35mm	fixed		
+Canon Sure Shot 105u	Canon	35mm	fixed		
+Canon Sure Shot 115u	Canon	35mm	fixed		
+Canon Sure Shot 130u	Canon	35mm	fixed		
+Canon Sure Shot 150u	Canon	35mm	fixed		
+Canon Sure Shot 60 Zoom	Canon	35mm	fixed		
+Canon Sure Shot 70 Zoom	Canon	35mm	fixed		
+Canon Sure Shot 76 Zoom	Canon	35mm	fixed		
+Canon Sure Shot 80 Tele	Canon	35mm	fixed		
+Canon Sure Shot 80u	Canon	35mm	fixed		
+Canon Sure Shot 85 Zoom	Canon	35mm	fixed		
+Canon Sure Shot 90u	Canon	35mm	fixed		
+Canon Sure Shot A-1	Canon	35mm	fixed		
+Canon Sure Shot Ace	Canon	35mm	fixed		
+Canon Sure Shot AF-10	Canon	35mm	fixed		
+Canon Sure Shot AF35M	Canon	35mm			
+Canon Sure Shot BF	Canon	35mm	fixed		
+Canon Sure Shot Classic 120	Canon	35mm	fixed		
+Canon Sure Shot Del Sol	Canon	35mm	fixed		
+Canon Sure Shot Joy	Canon	35mm	fixed		
+Canon Sure Shot M	Canon	35mm	fixed		
+Canon Sure Shot Max	Canon	35mm	fixed		
+Canon Sure Shot Mega Zoom 105	Canon	35mm	fixed		
+Canon Sure Shot Mega Zoom 76	Canon	35mm	fixed		
+Canon Sure Shot Multi Tele	Canon	35mm	fixed		
+Canon Sure Shot Owl	Canon	35mm	fixed		
+Canon Sure Shot Sleek	Canon	35mm	fixed		
+Canon Sure Shot Supreme	Canon	35mm	fixed		
+Canon Sure Shot Tele	Canon	35mm	fixed		
+Canon Sure Shot Telemax	Canon	35mm	fixed		
+Canon Sure Shot WT28	Canon	35mm	fixed		
+Canon Sure Shot Z115	Canon	35mm	fixed		
+Canon Sure Shot Z135	Canon	35mm	fixed		
+Canon Sure Shot Z155	Canon	35mm	fixed		
+Canon Sure Shot Z180u	Canon	35mm	fixed		
+Canon Sure Shot Z70W	Canon	35mm	fixed		
+Canon Sure Shot Z85	Canon	35mm	fixed		
+Canon Sure Shot Z90W	Canon	35mm	fixed		
+Canon Sure Shot Zoom	Canon	35mm	fixed		
+Canon Sure Shot Zoom Max	Canon	35mm	fixed		
+Canon Sure Shot Zoom XL	Canon	35mm	fixed		
+Canon Sure Shot Zoom-S	Canon	35mm	fixed		
+Canon T50	Canon	35mm	interchangeable	Canon FD	
+Canon T60	Canon	35mm	interchangeable	Canon FD	
+Canon T70	Canon	35mm	interchangeable	Canon FD	
+Canon T80	Canon	35mm	interchangeable	Canon FD	
+Canon T90	Canon	35mm	interchangeable	Canon FD	
+Canon TL QL	Canon	35mm	interchangeable	Canon FD	
+Canon TLb	Canon	35mm	interchangeable	Canon FD	
+Canon TX	Canon	35mm	interchangeable	Canon FD	
+Canon VT	Canon	35mm	interchangeable	Leica L39/LTM	
+Canon VT Deluxe	Canon	35mm	interchangeable	Leica L39/LTM	
+Chamonix 45F-2	Chamonix	4x5	interchangeable		
+Chamonix 45N-2	Chamonix	4x5	interchangeable		
+Chamonix 4x5	Chamonix	4x5			
+Chinon Auto 3001	Chinon	35mm	fixed		
+Chinon Bellami	Chinon	35mm	fixed		
+Chinon CE-4	Chinon	35mm	interchangeable	M42	
+Chinon CE-4s	Chinon	35mm	interchangeable	M42	
+Chinon CE-5	Chinon	35mm	interchangeable	M42	
+Chinon CM-4	Chinon	35mm	interchangeable	Pentax K	
+Chinon CM-5	Chinon	35mm	interchangeable	Pentax K	
+Chinon CM-7	Chinon	35mm	interchangeable	Pentax K	
+Chinon CP-5	Chinon	35mm	interchangeable	Pentax K	
+Chinon CP-6	Chinon	35mm	interchangeable	Pentax K	
+Chinon CP-7m	Chinon	35mm	interchangeable	Pentax K	
+Chinon CP-9 AF	Chinon	35mm	interchangeable	Pentax K	
+Chinon CP-X	Chinon	35mm	interchangeable	Pentax K	
+Chinon CS	Chinon	35mm	interchangeable	M42	
+Chinon CX	Chinon	35mm	interchangeable	M42	
+Contax 137 MA	Contax	35mm	interchangeable	Contax/Yashica	
+Contax 137 MD	Contax	35mm	interchangeable	Contax/Yashica	
+Contax 139 Quartz	Contax	35mm	interchangeable	Contax/Yashica	
+Contax 159 MM	Contax	35mm	interchangeable	Contax/Yashica	
+Contax 167 MT	Contax	35mm	interchangeable	Contax/Yashica	
+Contax 645	Contax	120 (MF)	interchangeable		6x4.5
+Contax Aria	Contax	35mm	interchangeable	Contax/Yashica	
+Contax AX	Contax	35mm	interchangeable	Contax/Yashica	
+Contax G1	Contax	35mm	interchangeable	Contax G	
+Contax G2	Contax	35mm	interchangeable	Contax G	
+Contax II	Contax	35mm	interchangeable	Contax RF	
+Contax IIa	Contax	35mm	interchangeable	Contax RF	
+Contax IIIa	Contax	35mm	interchangeable	Contax RF	
+Contax N1	Contax	35mm	interchangeable		
+Contax NX	Contax	35mm	interchangeable		
+Contax RTS	Contax	35mm	interchangeable	Contax/Yashica	
+Contax RTS II	Contax	35mm	interchangeable	Contax/Yashica	
+Contax RTS III	Contax	35mm	interchangeable	Contax/Yashica	
+Contax RX	Contax	35mm	interchangeable	Contax/Yashica	
+Contax RX II	Contax	35mm	interchangeable	Contax/Yashica	
+Contax S2	Contax	35mm	interchangeable	Contax/Yashica	
+Contax S2b	Contax	35mm	interchangeable	Contax/Yashica	
+Contax ST	Contax	35mm	interchangeable	Contax/Yashica	
+Contax T	Contax	35mm	fixed		
+Contax T2	Contax	35mm	fixed		
+Contax T3	Contax	35mm	fixed		
+Contax TVS	Contax	35mm	fixed		
+Contax TVS II	Contax	35mm	fixed		
+Contax TVS III	Contax	35mm	fixed		
+Cosina C1s	Cosina	35mm	interchangeable	Pentax K	
+Cosina CT-1	Cosina	35mm	interchangeable	Pentax K	
+Cosina CT-1 Super	Cosina	35mm	interchangeable	Pentax K	
+Cosina Hi-Lite	Cosina	35mm	interchangeable	M42	
+Deardorff 4x5 Special	Deardorff	4x5	interchangeable		
+Diana F+	Lomography	120 (MF)			
+Diana Mini	Lomography	35mm			
+Ebony 45SU	Ebony	4x5	interchangeable		
+Exa 1a	Ihagee	35mm	interchangeable	Exakta	
+Exa 1b	Ihagee	35mm	interchangeable	M42	
+Exa 500	Ihagee	35mm	interchangeable	Exakta	
+Exakta 66	Exakta	120 (MF)	interchangeable	Pentacon Six	6x6
+Exakta RTL1000	Exakta	35mm	interchangeable	Exakta	
+Exakta Varex IIa	Exakta	35mm	interchangeable	Exakta	
+Exakta Varex IIb	Exakta	35mm	interchangeable	Exakta	
+Exakta VX1000	Exakta	35mm	interchangeable	Exakta	
+FED 1	FED	35mm	interchangeable	Leica L39/LTM	
+FED 2	FED	35mm	interchangeable	Leica L39/LTM	
+FED 3	FED	35mm	interchangeable	Leica L39/LTM	
+FED 4	FED	35mm	interchangeable	Leica L39/LTM	
+FED 5	FED	35mm	interchangeable	Leica L39/LTM	
+FED 5B	FED	35mm	interchangeable	Leica L39/LTM	
+FED 5C	FED	35mm	interchangeable	Leica L39/LTM	
+Fujica 35 Auto M	Fujica	35mm	fixed		
+Fujica 35-EE	Fujica	35mm	fixed		
+Fujica AX-1	Fujica	35mm	interchangeable		
+Fujica AX-3	Fujica	35mm	interchangeable		
+Fujica AX-5	Fujica	35mm	interchangeable		
+Fujica AZ-1	Fujica	35mm	interchangeable	M42	
+Fujica Compact 35	Fujica	35mm	fixed		
+Fujica Compact S	Fujica	35mm	fixed		
+Fujica DL-20	Fujica	35mm	fixed		
+Fujica Drive	Fujica	35mm	fixed		
+Fujica Flash AF	Fujica	35mm	fixed		
+Fujica GER	Fujica	35mm	fixed		
+Fujica GS-35	Fujica	35mm	fixed		
+Fujica Half	Fujica	35mm	fixed		
+Fujica HD-1	Fujica	35mm	fixed		
+Fujica Mini	Fujica	35mm	fixed		
+Fujica Six	Fujica	120 (MF)	fixed		6x6
+Fujica ST601	Fujica	35mm	interchangeable	M42	
+Fujica ST605	Fujica	35mm	interchangeable	M42	
+Fujica ST605 II	Fujica	35mm	interchangeable	M42	
+Fujica ST605N	Fujica	35mm	interchangeable	M42	
+Fujica ST701	Fujica	35mm	interchangeable	M42	
+Fujica ST705	Fujica	35mm	interchangeable	M42	
+Fujica ST801	Fujica	35mm	interchangeable	M42	
+Fujica ST901	Fujica	35mm	interchangeable	M42	
+Fujica STX-1	Fujica	35mm	interchangeable		
+Fujica STX-2	Fujica	35mm	interchangeable		
+Fujifilm Cardia Mini Tiara	Fujifilm	35mm	fixed		
+Fujifilm Discovery 312 Zoom	Fujifilm	35mm	fixed		
+Fujifilm DL Super Mini	Fujifilm	35mm	fixed		
+Fujifilm DL-100	Fujifilm	35mm	fixed		
+Fujifilm G617	Fujifilm	120 (MF)	fixed		6x17
+Fujifilm G690	Fujifilm	120 (MF)	interchangeable		6x9
+Fujifilm GA645	Fujifilm	120 (MF)	fixed		6x4.5
+Fujifilm GA645i	Fujifilm	120 (MF)	fixed		6x4.5
+Fujifilm GA645W	Fujifilm	120 (MF)	fixed		6x4.5
+Fujifilm GA645Wi	Fujifilm	120 (MF)	fixed		6x4.5
+Fujifilm GA645Zi	Fujifilm	120 (MF)	fixed		6x4.5
+Fujifilm GF670	Fujifilm	120 (MF)	fixed		6x7
+Fujifilm GF670W	Fujifilm	120 (MF)	fixed		6x7
+Fujifilm GL690	Fujifilm	120 (MF)	interchangeable		6x9
+Fujifilm GM670	Fujifilm	120 (MF)	interchangeable		6x7
+Fujifilm GS645	Fujifilm	120 (MF)	fixed		6x4.5
+Fujifilm GS645S	Fujifilm	120 (MF)	fixed		6x4.5
+Fujifilm GS645W	Fujifilm	120 (MF)	fixed		6x4.5
+Fujifilm GSW680 III	Fujifilm	120 (MF)	fixed		
+Fujifilm GSW690	Fujifilm	120 (MF)	fixed		6x9
+Fujifilm GSW690 II	Fujifilm	120 (MF)	fixed		6x9
+Fujifilm GSW690 III	Fujifilm	120 (MF)	fixed		6x9
+Fujifilm GW670 II	Fujifilm	120 (MF)	fixed		6x7
+Fujifilm GW670 III	Fujifilm	120 (MF)	fixed		6x7
+Fujifilm GW680 III	Fujifilm	120 (MF)	fixed		
+Fujifilm GW690	Fujifilm	120 (MF)	fixed		6x9
+Fujifilm GW690 II	Fujifilm	120 (MF)	fixed		6x9
+Fujifilm GW690 III	Fujifilm	120 (MF)	fixed		6x9
+Fujifilm GX617	Fujifilm	120 (MF)	interchangeable		6x17
+Fujifilm GX645AF	Fujifilm	120 (MF)	interchangeable		6x4.5
+Fujifilm GX680	Fujifilm	120 (MF)	interchangeable	Fujifilm GX680	
+Fujifilm GX680 II	Fujifilm	120 (MF)	interchangeable	Fujifilm GX680	
+Fujifilm GX680 III	Fujifilm	120 (MF)	interchangeable	Fujifilm GX680	
+Fujifilm Instax Mini	Fujifilm	Instant	fixed		
+Fujifilm Instax Mini 11	Fujifilm	Instant	fixed		
+Fujifilm Instax Mini 12	Fujifilm	Instant	fixed		
+Fujifilm Instax Mini 40	Fujifilm	Instant	fixed		
+Fujifilm Instax Mini 41	Fujifilm	Instant	fixed		
+Fujifilm Instax Mini 70	Fujifilm	Instant	fixed		
+Fujifilm Instax Mini 8	Fujifilm	Instant	fixed		
+Fujifilm Instax Mini 9	Fujifilm	Instant	fixed		
+Fujifilm Instax Mini 90	Fujifilm	Instant	fixed		
+Fujifilm Instax Mini 99	Fujifilm	Instant	fixed		
+Fujifilm Instax Mini Evo	Fujifilm	Instant	fixed		
+Fujifilm Instax Mini LiPlay	Fujifilm	Instant	fixed		
+Fujifilm Instax Square	Fujifilm	Instant	fixed		
+Fujifilm Instax Square SQ1	Fujifilm	Instant	fixed		
+Fujifilm Instax Square SQ10	Fujifilm	Instant	fixed		
+Fujifilm Instax Square SQ20	Fujifilm	Instant	fixed		
+Fujifilm Instax Square SQ40	Fujifilm	Instant	fixed		
+Fujifilm Instax Square SQ6	Fujifilm	Instant	fixed		
+Fujifilm Instax Wide	Fujifilm	Instant	fixed		
+Fujifilm Instax Wide 210	Fujifilm	Instant	fixed		
+Fujifilm Instax Wide 300	Fujifilm	Instant	fixed		
+Fujifilm Instax Wide 400	Fujifilm	Instant	fixed		
+Fujifilm Instax Wide Evo	Fujifilm	Instant	fixed		
+Fujifilm Klasse	Fujifilm	35mm	fixed		
+Fujifilm Klasse S	Fujifilm	35mm	fixed		
+Fujifilm Klasse W	Fujifilm	35mm	fixed		
+Fujifilm Natura Black	Fujifilm	35mm	fixed		
+Fujifilm Natura Classica	Fujifilm	35mm	fixed		
+Fujifilm Natura S	Fujifilm	35mm	fixed		
+Fujifilm Pocket Fujica 350 Zoom	Fujifilm	110	fixed		
+Fujifilm QuickSnap	Fujifilm	35mm	fixed		
+Fujifilm QuickSnap Flash 400	Fujifilm	35mm	fixed		
+Fujifilm QuickSnap Marine	Fujifilm	35mm	fixed		
+Fujifilm Silvi F2.8	Fujifilm	35mm	fixed		
+Fujifilm Silvi Fi	Fujifilm	35mm	fixed		
+Fujifilm Tiara	Fujifilm	35mm	fixed		
+Fujifilm Tiara II	Fujifilm	35mm	fixed		
+Fujifilm Tiara Zoom	Fujifilm	35mm	fixed		
+Fujifilm TX-1	Fujifilm	35mm	interchangeable		
+Fujifilm TX-1 Panorama	Fujifilm	35mm	interchangeable		
+Fujifilm TX-2	Fujifilm	35mm	interchangeable		
+Fujifilm Zoom Date 125	Fujifilm	35mm	fixed		
+Fujifilm Zoom Date 90	Fujifilm	35mm	fixed		
+Graflex Crown Graphic	Graflex	4x5	interchangeable		
+Graflex Series D	Graflex	4x5	interchangeable		
+Graflex Speed Graphic	Graflex	4x5	interchangeable		
+Graflex Super Graphic	Graflex	4x5	interchangeable		
+Graflex Super Speed Graphic	Graflex	4x5	interchangeable		
+Graflex XL	Graflex	120 (MF)	interchangeable		
+Halina Tiltix	Halina	35mm	fixed		
+Hasselblad 1000F	Hasselblad	120 (MF)	interchangeable		6x6
+Hasselblad 1600F	Hasselblad	120 (MF)	interchangeable		6x6
+Hasselblad 2000FC	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 2000FC/M	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 2000FCW	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 2003FCW	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 201F	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 202FA	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 203FE	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 205FCC	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 205TCC	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 500 C	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 500 C/M	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 500EL	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 500EL/M	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 500ELX	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 501C	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 501CM	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 503CW	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 503CX	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 503CXi	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 553ELX	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 555ELD	Hasselblad	120 (MF)	interchangeable	Hasselblad V	6x6
+Hasselblad 903SWC	Hasselblad	120 (MF)	fixed		6x6
+Hasselblad 905SWC	Hasselblad	120 (MF)	fixed		6x6
+Hasselblad H1	Hasselblad	120 (MF)	interchangeable	Hasselblad H	6x4.5
+Hasselblad H2	Hasselblad	120 (MF)	interchangeable	Hasselblad H	6x4.5
+Hasselblad H2F	Hasselblad	120 (MF)	interchangeable	Hasselblad H	6x4.5
+Hasselblad Superwide C	Hasselblad	120 (MF)	fixed		6x6
+Hasselblad SWC	Hasselblad	120 (MF)	fixed		6x6
+Hasselblad SWC/M	Hasselblad	120 (MF)	fixed		6x6
+Hasselblad XPan	Hasselblad	35mm	interchangeable		
+Hasselblad XPan II	Hasselblad	35mm	interchangeable		
+Holga 120CFN	Holga	120 (MF)	fixed		6x6
+Holga 120FN	Holga	120 (MF)	fixed		6x6
+Holga 120GCFN	Holga	120 (MF)	fixed		6x6
+Holga 120GN	Holga	120 (MF)	fixed		6x6
+Holga 120N	Holga	120 (MF)	fixed		6x6
+Holga 120S	Holga	120 (MF)	fixed		6x4.5
+Holga 120SF	Holga	120 (MF)	fixed		6x4.5
+Holga 120TLR	Holga	120 (MF)	fixed		6x6
+Holga 120WPC	Holga	120 (MF)	fixed		
+Holga Micro-110	Holga	110	fixed		
+Horseman 45FA	Horseman	4x5	interchangeable		
+Horseman 45HD	Horseman	4x5	interchangeable		
+Horseman Woodman	Horseman	4x5	interchangeable		
+Ilford Kentmere 35mm Camera	Ilford	35mm	fixed		
+Ilford Sprite 35-II	Ilford	35mm	fixed		
+Intrepid 4x5 Mk5	Intrepid	4x5	interchangeable		
+Kiev 19	Kiev	35mm	interchangeable	Nikon F	
+Kiev 3	Kiev	35mm	interchangeable	Contax RF	
+Kiev 4	Kiev	35mm	interchangeable	Contax RF	
+Kiev 4A	Kiev	35mm	interchangeable	Contax RF	
+Kiev 4AM	Kiev	35mm	interchangeable	Contax RF	
+Kiev 60	Kiev	120 (MF)	interchangeable	Pentacon Six	6x6
+Kiev 6C	Kiev	120 (MF)	interchangeable	Pentacon Six	6x6
+Kiev 88	Kiev	120 (MF)	interchangeable	Kiev 88	6x6
+Kiev 88CM	Kiev	120 (MF)	interchangeable	Pentacon Six	6x6
+Kiev 90	Kiev	120 (MF)	interchangeable		
+Kiev Arax	Kiev	120 (MF)	interchangeable	Pentacon Six	6x6
+Kiev Salyut-S	Kiev	120 (MF)	interchangeable	Kiev 88	6x6
+Kodak Brownie Hawkeye	Kodak	120 (MF)	fixed		
+Kodak Ektar H35	Kodak	35mm	fixed		
+Kodak Ektar H35 Half Frame	Kodak	35mm	fixed		
+Kodak Ektar H35N	Kodak	35mm	fixed		
+Kodak FunSaver	Kodak	35mm	fixed		
+Kodak M35	Kodak	35mm	fixed		
+Kodak M38	Kodak	35mm	fixed		
+Kodak Medalist	Kodak	120 (MF)	fixed		6x9
+Kodak Retina Ia	Kodak	35mm	fixed		
+Kodak Retina IIa	Kodak	35mm	fixed		
+Kodak Retina IIIc	Kodak	35mm	fixed		
+Kodak Retina Reflex	Kodak	35mm	fixed		
+Kodak Retinette	Kodak	35mm	fixed		
+Kodak Snapic A1	Kodak	35mm	fixed		
+Konica Auto S2	Konica	35mm	fixed		
+Konica Auto S3	Konica	35mm	fixed		
+Konica Autoreflex A	Konica	35mm	interchangeable	Konica AR	
+Konica Autoreflex A1000	Konica	35mm	interchangeable	Konica AR	
+Konica Autoreflex A3	Konica	35mm	interchangeable	Konica AR	
+Konica Autoreflex T	Konica	35mm	interchangeable	Konica AR	
+Konica Autoreflex T2	Konica	35mm	interchangeable	Konica AR	
+Konica Autoreflex T3	Konica	35mm	interchangeable	Konica AR	
+Konica Autoreflex T3n	Konica	35mm	interchangeable	Konica AR	
+Konica Autoreflex T4	Konica	35mm	interchangeable	Konica AR	
+Konica Autoreflex TC	Konica	35mm	interchangeable	Konica AR	
+Konica Big Mini	Konica	35mm			
+Konica Big Mini BM-201	Konica	35mm	fixed		
+Konica Big Mini BM-300	Konica	35mm	fixed		
+Konica Big Mini BM-301	Konica	35mm	fixed		
+Konica Big Mini BM-302	Konica	35mm	fixed		
+Konica Big Mini F	Konica	35mm	fixed		
+Konica Big Mini Neo	Konica	35mm	fixed		
+Konica C35	Konica	35mm	fixed		
+Konica C35 AF	Konica	35mm	fixed		
+Konica C35 EF	Konica	35mm	fixed		
+Konica FC-1	Konica	35mm	interchangeable	Konica AR	
+Konica FP-1	Konica	35mm	interchangeable	Konica AR	
+Konica FS-1	Konica	35mm	interchangeable	Konica AR	
+Konica FT-1	Konica	35mm	interchangeable	Konica AR	
+Konica Hexar AF	Konica	35mm	fixed		
+Konica Hexar RF	Konica	35mm	interchangeable	Leica M	
+Konica Lexio 70	Konica	35mm	fixed		
+Konica Pop	Konica	35mm	fixed		
+Konica Recorder	Konica	35mm	fixed		
+Konica TC-X	Konica	35mm	interchangeable	Konica AR	
+Kowa Six	Kowa	120 (MF)	interchangeable	Kowa Six	6x6
+Kowa Super 66	Kowa	120 (MF)	interchangeable	Kowa Six	6x6
+Leica 250 Reporter	Leica	35mm	interchangeable	Leica L39/LTM	
+Leica AF-C1	Leica	35mm	fixed		
+Leica CL	Leica	35mm	interchangeable	Leica M	
+Leica CM	Leica	35mm	fixed		
+Leica CM Zoom	Leica	35mm	fixed		
+Leica Ic	Leica	35mm	interchangeable	Leica L39/LTM	
+Leica If	Leica	35mm	interchangeable	Leica L39/LTM	
+Leica IIa	Leica	35mm	interchangeable	Leica L39/LTM	
+Leica IIc	Leica	35mm	interchangeable	Leica L39/LTM	
+Leica IIf	Leica	35mm	interchangeable	Leica L39/LTM	
+Leica IIIa	Leica	35mm	interchangeable	Leica L39/LTM	
+Leica IIIb	Leica	35mm	interchangeable	Leica L39/LTM	
+Leica IIIc	Leica	35mm	interchangeable	Leica L39/LTM	
+Leica IIIf	Leica	35mm	interchangeable	Leica L39/LTM	
+Leica IIIg	Leica	35mm	interchangeable	Leica L39/LTM	
+Leica M-A	Leica	35mm	interchangeable	Leica M	
+Leica M2	Leica	35mm	interchangeable	Leica M	
+Leica M3	Leica	35mm	interchangeable	Leica M	
+Leica M4	Leica	35mm	interchangeable	Leica M	
+Leica M4-2	Leica	35mm	interchangeable	Leica M	
+Leica M4-P	Leica	35mm	interchangeable	Leica M	
+Leica M5	Leica	35mm	interchangeable	Leica M	
+Leica M6	Leica	35mm	interchangeable	Leica M	
+Leica M6 TTL	Leica	35mm	interchangeable	Leica M	
+Leica M6J	Leica	35mm	interchangeable	Leica M	
+Leica M7	Leica	35mm	interchangeable	Leica M	
+Leica MD	Leica	35mm	interchangeable	Leica M	
+Leica MD-2	Leica	35mm	interchangeable	Leica M	
+Leica Mini	Leica	35mm	fixed		
+Leica Mini 3	Leica	35mm	fixed		
+Leica Mini II	Leica	35mm	fixed		
+Leica Minilux	Leica	35mm	fixed		
+Leica Minilux Zoom	Leica	35mm	fixed		
+Leica MP	Leica	35mm	interchangeable	Leica M	
+Leica R3	Leica	35mm	interchangeable	Leica R	
+Leica R4	Leica	35mm	interchangeable	Leica R	
+Leica R4s	Leica	35mm	interchangeable	Leica R	
+Leica R5	Leica	35mm	interchangeable	Leica R	
+Leica R6	Leica	35mm	interchangeable	Leica R	
+Leica R6.2	Leica	35mm	interchangeable	Leica R	
+Leica R7	Leica	35mm	interchangeable	Leica R	
+Leica R8	Leica	35mm	interchangeable	Leica R	
+Leica R9	Leica	35mm	interchangeable	Leica R	
+Leica Z2X	Leica	35mm	fixed		
+Leicaflex	Leica	35mm	interchangeable	Leica R	
+Leicaflex SL	Leica	35mm	interchangeable	Leica R	
+Leicaflex SL2	Leica	35mm	interchangeable	Leica R	
+Linhof Kardan GT	Linhof	4x5	interchangeable		
+Linhof Master Technika	Linhof	4x5	interchangeable		
+Linhof Master Technika 2000	Linhof	4x5	interchangeable		
+Linhof Master Technika 3000	Linhof	4x5	interchangeable		
+Linhof Super Technika IV	Linhof	4x5	interchangeable		
+Linhof Super Technika V	Linhof	4x5	interchangeable		
+Linhof Technika 4x5	Linhof	4x5			
+Linhof Technika III	Linhof	4x5	interchangeable		
+Linhof Technika IV	Linhof	4x5	interchangeable		
+Linhof Technika V	Linhof	4x5	interchangeable		
+Linhof Technikardan 45	Linhof	4x5	interchangeable		
+Linhof Technikardan 45S	Linhof	4x5	interchangeable		
+Linhof Technorama 617	Linhof	120 (MF)	fixed		6x17
+Linhof Technorama 617s III	Linhof	120 (MF)	interchangeable		6x17
+Lomo LC-A	Lomography	35mm			
+Lomo LC-A+	Lomography	35mm			
+Lomo LC-Wide	Lomography	35mm			
+Lomography Belair X 6-12	Lomography	120 (MF)	interchangeable		
+Lomography Diana F+	Lomography	120 (MF)	fixed		6x6
+Lomography Diana Mini	Lomography	35mm	fixed		
+Lomography Fisheye Baby 110	Lomography	110	fixed		
+Lomography Fisheye One	Lomography	35mm	fixed		
+Lomography Konstruktor	Lomography	35mm	fixed		
+Lomography LC-A	Lomography	35mm	fixed		
+Lomography LC-A 120	Lomography	120 (MF)	fixed		6x6
+Lomography LC-A+	Lomography	35mm	fixed		
+Lomography LC-Wide	Lomography	35mm	fixed		
+Lomography Lomo Apparat	Lomography	35mm	fixed		
+Lomography Lomo'Instant	Lomography	Instant	fixed		
+Lomography Lomo'Instant Automat	Lomography	Instant	fixed		
+Lomography Lomo'Instant Wide	Lomography	Instant	fixed		
+Lomography Lomomatic 110	Lomography	110	fixed		
+Lomography Lubitel 166+	Lomography	120 (MF)	fixed		6x6
+Lomography Simple Use	Lomography	35mm	fixed		
+Lomography Sprocket Rocket	Lomography	35mm	fixed		
+Lubitel 166	Lomo	120 (MF)	fixed		6x6
+Lubitel 166B	Lomo	120 (MF)	fixed		6x6
+Lubitel 166U	Lomo	120 (MF)	fixed		6x6
+Lubitel 2	Lomo	120 (MF)	fixed		6x6
+Mamiya 1000 DTL	Mamiya	35mm	interchangeable	M42	
+Mamiya 2000 DTL	Mamiya	35mm	interchangeable	M42	
+Mamiya 500 DTL	Mamiya	35mm	interchangeable	M42	
+Mamiya 528TL	Mamiya	35mm	fixed		
+Mamiya 6	Mamiya	120 (MF)	interchangeable	Mamiya 6	6x6
+Mamiya 6 MF	Mamiya	120 (MF)	interchangeable	Mamiya 6	6x6
+Mamiya 645 AF	Mamiya	120 (MF)	interchangeable	Mamiya 645	6x4.5
+Mamiya 645 AFD	Mamiya	120 (MF)	interchangeable	Mamiya 645	6x4.5
+Mamiya 645 AFD II	Mamiya	120 (MF)	interchangeable	Mamiya 645	6x4.5
+Mamiya 645 AFD III	Mamiya	120 (MF)	interchangeable	Mamiya 645	6x4.5
+Mamiya 645 Pro	Mamiya	120 (MF)	interchangeable	Mamiya 645	6x4.5
+Mamiya 645 Pro TL	Mamiya	120 (MF)	interchangeable	Mamiya 645	6x4.5
+Mamiya 645 Super	Mamiya	120 (MF)	interchangeable	Mamiya 645	6x4.5
+Mamiya 645E	Mamiya	120 (MF)	interchangeable	Mamiya 645	6x4.5
+Mamiya 7	Mamiya	120 (MF)	interchangeable	Mamiya 7	6x7
+Mamiya 7 II	Mamiya	120 (MF)	interchangeable	Mamiya 7	6x7
+Mamiya C22	Mamiya	120 (MF)	interchangeable	Mamiya C	6x6
+Mamiya C220	Mamiya	120 (MF)	interchangeable	Mamiya C	6x6
+Mamiya C220f	Mamiya	120 (MF)	interchangeable	Mamiya C	6x6
+Mamiya C3	Mamiya	120 (MF)	interchangeable	Mamiya C	6x6
+Mamiya C33	Mamiya	120 (MF)	interchangeable	Mamiya C	6x6
+Mamiya C330	Mamiya	120 (MF)	interchangeable	Mamiya C	6x6
+Mamiya C330f	Mamiya	120 (MF)	interchangeable	Mamiya C	6x6
+Mamiya C330s	Mamiya	120 (MF)	interchangeable	Mamiya C	6x6
+Mamiya M645	Mamiya	120 (MF)	interchangeable	Mamiya 645	6x4.5
+Mamiya M645 1000S	Mamiya	120 (MF)	interchangeable	Mamiya 645	6x4.5
+Mamiya M645 J	Mamiya	120 (MF)	interchangeable	Mamiya 645	6x4.5
+Mamiya Mamiyaflex Automat A	Mamiya	120 (MF)	fixed		6x6
+Mamiya Mamiyaflex C2	Mamiya	120 (MF)	interchangeable	Mamiya C	6x6
+Mamiya NC1000	Mamiya	35mm	interchangeable		
+Mamiya Press	Mamiya	120 (MF)	interchangeable	Mamiya Press	6x9
+Mamiya Press Super 23	Mamiya	120 (MF)	interchangeable	Mamiya Press	6x9
+Mamiya RB67	Mamiya	120 (MF)	interchangeable	Mamiya RB/RZ	6x7
+Mamiya RB67 Pro	Mamiya	120 (MF)	interchangeable	Mamiya RB/RZ	6x7
+Mamiya RB67 Pro-S	Mamiya	120 (MF)	interchangeable	Mamiya RB/RZ	6x7
+Mamiya RB67 Pro-SD	Mamiya	120 (MF)	interchangeable	Mamiya RB/RZ	6x7
+Mamiya RZ67	Mamiya	120 (MF)	interchangeable	Mamiya RB/RZ	6x7
+Mamiya RZ67 Pro II	Mamiya	120 (MF)	interchangeable	Mamiya RB/RZ	6x7
+Mamiya RZ67 Pro IID	Mamiya	120 (MF)	interchangeable	Mamiya RB/RZ	6x7
+Mamiya U	Mamiya	35mm	fixed		
+Mamiya Universal Press	Mamiya	120 (MF)	interchangeable	Mamiya Press	6x9
+Mamiya ZE	Mamiya	35mm	interchangeable		
+Mamiya ZE-2	Mamiya	35mm	interchangeable		
+Mamiya ZE-X	Mamiya	35mm	interchangeable		
+Mamiya ZM	Mamiya	35mm	interchangeable		
+Minolta 110 Zoom SLR	Minolta	110	fixed		
+Minolta 16	Minolta	110	fixed		
+Minolta AF-C	Minolta	35mm	fixed		
+Minolta Autocord	Minolta	120 (MF)	fixed		6x6
+Minolta CL	Minolta	35mm	interchangeable	Leica M	
+Minolta CLE	Minolta	35mm	interchangeable	Leica M	
+Minolta Dynax 3	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 30	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 300si	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 3xi	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 4	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 40	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 404si	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 5	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 50	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 505si	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 505si Super	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 5xi	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 60	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 600si	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 7	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 70	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 700si	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 7xi	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 800si	Minolta	35mm	interchangeable	Minolta A	
+Minolta Dynax 9	Minolta	35mm	interchangeable	Minolta A	
+Minolta Freedom 3	Minolta	35mm	fixed		
+Minolta Freedom Zoom 90	Minolta	35mm	fixed		
+Minolta Hi-Matic 7	Minolta	35mm	fixed		
+Minolta Hi-Matic 7s	Minolta	35mm	fixed		
+Minolta Hi-Matic 7sII	Minolta	35mm	fixed		
+Minolta Hi-Matic 9	Minolta	35mm	fixed		
+Minolta Hi-Matic AF	Minolta	35mm	fixed		
+Minolta Hi-Matic AF2	Minolta	35mm	fixed		
+Minolta Hi-Matic E	Minolta	35mm	fixed		
+Minolta Hi-Matic F	Minolta	35mm	fixed		
+Minolta Hi-Matic G	Minolta	35mm	fixed		
+Minolta Maxxum 3	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 3000i	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 300si	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 3xi	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 4	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 400si	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 5	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 5000	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 5000i	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 500si	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 5xi	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 600si	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 7	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 7000	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 7000i	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 700si	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 7xi	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 8000i	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 800si	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 9	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 9000	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 9Ti	Minolta	35mm	interchangeable	Minolta A	
+Minolta Maxxum 9xi	Minolta	35mm	interchangeable	Minolta A	
+Minolta Prod 20's	Minolta	35mm	fixed		
+Minolta Riva Mini	Minolta	35mm	fixed		
+Minolta Riva Zoom 70	Minolta	35mm	fixed		
+Minolta SR-1	Minolta	35mm	interchangeable	Minolta MD	
+Minolta SR-7	Minolta	35mm	interchangeable	Minolta MD	
+Minolta SR-T 100	Minolta	35mm	interchangeable	Minolta MD	
+Minolta SR-T 200	Minolta	35mm	interchangeable	Minolta MD	
+Minolta SR-T 201	Minolta	35mm	interchangeable	Minolta MD	
+Minolta SR-T 303	Minolta	35mm	interchangeable	Minolta MD	
+Minolta SR-T Super	Minolta	35mm	interchangeable	Minolta MD	
+Minolta SRT 101	Minolta	35mm	interchangeable	Minolta MD	
+Minolta SRT 102	Minolta	35mm	interchangeable	Minolta MD	
+Minolta SRT 202	Minolta	35mm	interchangeable	Minolta MD	
+Minolta TC-1	Minolta	35mm	fixed		
+Minolta X-1	Minolta	35mm	interchangeable	Minolta MD	
+Minolta X-300	Minolta	35mm	interchangeable	Minolta MD	
+Minolta X-300s	Minolta	35mm	interchangeable	Minolta MD	
+Minolta X-370	Minolta	35mm	interchangeable	Minolta MD	
+Minolta X-370s	Minolta	35mm	interchangeable	Minolta MD	
+Minolta X-500	Minolta	35mm	interchangeable	Minolta MD	
+Minolta X-570	Minolta	35mm	interchangeable	Minolta MD	
+Minolta X-600	Minolta	35mm	interchangeable	Minolta MD	
+Minolta X-700	Minolta	35mm	interchangeable	Minolta MD	
+Minolta X-9	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XD	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XD-11	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XD-5	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XD-7	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XD-s	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XE	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XE-1	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XE-7	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XG-1	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XG-2	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XG-7	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XG-9	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XG-A	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XG-E	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XG-M	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XK	Minolta	35mm	interchangeable	Minolta MD	
+Minolta XM	Minolta	35mm	interchangeable	Minolta MD	
+Minox 35 EL	Minox	35mm	fixed		
+Minox 35 GL	Minox	35mm	fixed		
+Minox 35 GT	Minox	35mm	fixed		
+Minox 35 GT-E	Minox	35mm	fixed		
+Minox 35 ML	Minox	35mm	fixed		
+Minox GT-E	Minox	35mm	fixed		
+MiNT InstantKon RF70	MiNT	Instant	fixed		
+MiNT SLR670-S	MiNT	Instant	fixed		
+MiNT TL70	MiNT	Instant	fixed		
+Miranda Sensorex	Miranda	35mm	interchangeable		
+Nikon 28Ti	Nikon	35mm	fixed		
+Nikon 35Ti	Nikon	35mm	fixed		
+Nikon AF600	Nikon	35mm	fixed		
+Nikon AW35AF	Nikon	35mm	fixed		
+Nikon EL2	Nikon	35mm	interchangeable	Nikon F	
+Nikon EM	Nikon	35mm	interchangeable	Nikon F	
+Nikon F	Nikon	35mm	interchangeable	Nikon F	
+Nikon F Photomic	Nikon	35mm	interchangeable	Nikon F	
+Nikon F-301	Nikon	35mm	interchangeable	Nikon F	
+Nikon F-401	Nikon	35mm	interchangeable	Nikon F	
+Nikon F-401s	Nikon	35mm	interchangeable	Nikon F	
+Nikon F-401x	Nikon	35mm	interchangeable	Nikon F	
+Nikon F-501	Nikon	35mm	interchangeable	Nikon F	
+Nikon F-601	Nikon	35mm	interchangeable	Nikon F	
+Nikon F-601M	Nikon	35mm	interchangeable	Nikon F	
+Nikon F-801	Nikon	35mm	interchangeable	Nikon F	
+Nikon F-801s	Nikon	35mm	interchangeable	Nikon F	
+Nikon F100	Nikon	35mm	interchangeable	Nikon F	
+Nikon F2	Nikon	35mm	interchangeable	Nikon F	
+Nikon F2 Photomic	Nikon	35mm	interchangeable	Nikon F	
+Nikon F2AS	Nikon	35mm	interchangeable	Nikon F	
+Nikon F3	Nikon	35mm	interchangeable	Nikon F	
+Nikon F3/T	Nikon	35mm	interchangeable	Nikon F	
+Nikon F3AF	Nikon	35mm	interchangeable	Nikon F	
+Nikon F3HP	Nikon	35mm	interchangeable	Nikon F	
+Nikon F3P	Nikon	35mm	interchangeable	Nikon F	
+Nikon F4	Nikon	35mm	interchangeable	Nikon F	
+Nikon F4e	Nikon	35mm	interchangeable	Nikon F	
+Nikon F4s	Nikon	35mm	interchangeable	Nikon F	
+Nikon F5	Nikon	35mm	interchangeable	Nikon F	
+Nikon F50	Nikon	35mm	interchangeable	Nikon F	
+Nikon F55	Nikon	35mm	interchangeable	Nikon F	
+Nikon F6	Nikon	35mm	interchangeable	Nikon F	
+Nikon F60	Nikon	35mm	interchangeable	Nikon F	
+Nikon F65	Nikon	35mm	interchangeable	Nikon F	
+Nikon F70	Nikon	35mm	interchangeable	Nikon F	
+Nikon F75	Nikon	35mm	interchangeable	Nikon F	
+Nikon F80	Nikon	35mm	interchangeable	Nikon F	
+Nikon F90	Nikon	35mm	interchangeable	Nikon F	
+Nikon F90X	Nikon	35mm	interchangeable	Nikon F	
+Nikon FA	Nikon	35mm	interchangeable	Nikon F	
+Nikon FE	Nikon	35mm	interchangeable	Nikon F	
+Nikon FE10	Nikon	35mm	interchangeable	Nikon F	
+Nikon FE2	Nikon	35mm	interchangeable	Nikon F	
+Nikon FG	Nikon	35mm	interchangeable	Nikon F	
+Nikon FG-20	Nikon	35mm	interchangeable	Nikon F	
+Nikon FM	Nikon	35mm	interchangeable	Nikon F	
+Nikon FM10	Nikon	35mm	interchangeable	Nikon F	
+Nikon FM2	Nikon	35mm	interchangeable	Nikon F	
+Nikon FM2/T	Nikon	35mm	interchangeable	Nikon F	
+Nikon FM2n	Nikon	35mm	interchangeable	Nikon F	
+Nikon FM3A	Nikon	35mm	interchangeable	Nikon F	
+Nikon L35AF	Nikon	35mm	fixed		
+Nikon L35AF2	Nikon	35mm	fixed		
+Nikon L35AW	Nikon	35mm	fixed		
+Nikon Lite Touch	Nikon	35mm	fixed		
+Nikon Lite Touch Zoom	Nikon	35mm	fixed		
+Nikon N2000	Nikon	35mm	interchangeable	Nikon F	
+Nikon N2020	Nikon	35mm	interchangeable	Nikon F	
+Nikon N4004	Nikon	35mm	interchangeable	Nikon F	
+Nikon N50	Nikon	35mm	interchangeable	Nikon F	
+Nikon N5005	Nikon	35mm	interchangeable	Nikon F	
+Nikon N55	Nikon	35mm	interchangeable	Nikon F	
+Nikon N60	Nikon	35mm	interchangeable	Nikon F	
+Nikon N6006	Nikon	35mm	interchangeable	Nikon F	
+Nikon N65	Nikon	35mm	interchangeable	Nikon F	
+Nikon N70	Nikon	35mm	interchangeable	Nikon F	
+Nikon N75	Nikon	35mm	interchangeable	Nikon F	
+Nikon N80	Nikon	35mm	interchangeable	Nikon F	
+Nikon N8008	Nikon	35mm	interchangeable	Nikon F	
+Nikon N8008s	Nikon	35mm	interchangeable	Nikon F	
+Nikon N90	Nikon	35mm	interchangeable	Nikon F	
+Nikon N90s	Nikon	35mm	interchangeable	Nikon F	
+Nikon Nikkormat EL	Nikon	35mm	interchangeable	Nikon F	
+Nikon Nikkormat ELW	Nikon	35mm	interchangeable	Nikon F	
+Nikon Nikkormat FT	Nikon	35mm	interchangeable	Nikon F	
+Nikon Nikkormat FT2	Nikon	35mm	interchangeable	Nikon F	
+Nikon Nikkormat FT3	Nikon	35mm	interchangeable	Nikon F	
+Nikon Nikkormat FTn	Nikon	35mm	interchangeable	Nikon F	
+Nikon Nikomat FTN	Nikon	35mm	interchangeable	Nikon F	
+Nikon Nikonos III	Nikon	35mm	interchangeable		
+Nikon Nikonos IV-A	Nikon	35mm	interchangeable		
+Nikon Nikonos RS	Nikon	35mm	interchangeable		
+Nikon Nikonos V	Nikon	35mm	interchangeable		
+Nikon One Touch	Nikon	35mm	fixed		
+Nikon S2	Nikon	35mm	interchangeable		
+Nikon S3	Nikon	35mm	interchangeable		
+Nikon SP	Nikon	35mm	interchangeable		
+Nikon Zoom 300	Nikon	35mm	fixed		
+Nimslo 3D	Nimslo	35mm	fixed		
+Nishika N8000	Nishika	35mm	fixed		
+Olympus 35 DC	Olympus	35mm	fixed		
+Olympus 35 ECR	Olympus	35mm	fixed		
+Olympus 35 RC	Olympus	35mm	fixed		
+Olympus 35 RD	Olympus	35mm	fixed		
+Olympus 35 SP	Olympus	35mm	fixed		
+Olympus 35 SPn	Olympus	35mm	fixed		
+Olympus AF-1	Olympus	35mm	fixed		
+Olympus AF-10	Olympus	35mm	fixed		
+Olympus AF-10 Super	Olympus	35mm	fixed		
+Olympus FTL	Olympus	35mm	interchangeable	M42	
+Olympus Infinity Stylus	Olympus	35mm	fixed		
+Olympus LT-1	Olympus	35mm	fixed		
+Olympus mju	Olympus	35mm	fixed		
+Olympus mju Panorama	Olympus	35mm	fixed		
+Olympus mju Zoom 105	Olympus	35mm	fixed		
+Olympus mju Zoom 115	Olympus	35mm	fixed		
+Olympus mju Zoom 130	Olympus	35mm	fixed		
+Olympus mju Zoom 140	Olympus	35mm	fixed		
+Olympus mju Zoom 70	Olympus	35mm	fixed		
+Olympus mju Zoom Wide 80	Olympus	35mm	fixed		
+Olympus mju-II	Olympus	35mm	fixed		
+Olympus mju-II Limited	Olympus	35mm	fixed		
+Olympus mju-II Zoom 115	Olympus	35mm	fixed		
+Olympus mju-II Zoom 170	Olympus	35mm	fixed		
+Olympus mju-II Zoom 80	Olympus	35mm	fixed		
+Olympus mju-III 120	Olympus	35mm	fixed		
+Olympus mju-III 150	Olympus	35mm	fixed		
+Olympus mju-III 80	Olympus	35mm	fixed		
+Olympus mju-III Wide 100	Olympus	35mm	fixed		
+Olympus mju-V	Olympus	35mm	fixed		
+Olympus OM-1	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-10	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-10 Quartz	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-101	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-1MD	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-1n	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-2	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-20	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-2n	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-2SP	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-3	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-30	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-3Ti	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-4	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-40	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-4Ti	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-707	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-77AF	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-88	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-F	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-G	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM-PC	Olympus	35mm	interchangeable	Olympus OM	
+Olympus OM2000	Olympus	35mm	interchangeable	Olympus OM	
+Olympus Pen	Olympus	35mm	fixed		
+Olympus Pen D	Olympus	35mm	fixed		
+Olympus Pen EE	Olympus	35mm	fixed		
+Olympus Pen EE-2	Olympus	35mm	fixed		
+Olympus Pen EE-3	Olympus	35mm	fixed		
+Olympus Pen EES	Olympus	35mm	fixed		
+Olympus Pen EES-2	Olympus	35mm	fixed		
+Olympus Pen F	Olympus	35mm	interchangeable		
+Olympus Pen FT	Olympus	35mm	interchangeable		
+Olympus Pen FV	Olympus	35mm	interchangeable		
+Olympus Stylus Epic	Olympus	35mm	fixed		
+Olympus Stylus Epic Zoom 80	Olympus	35mm	fixed		
+Olympus Trip 35	Olympus	35mm	fixed		
+Olympus XA	Olympus	35mm	fixed		
+Olympus XA1	Olympus	35mm	fixed		
+Olympus XA2	Olympus	35mm	fixed		
+Olympus XA3	Olympus	35mm	fixed		
+Olympus XA4	Olympus	35mm	fixed		
+Pentacon Six	Pentacon	120 (MF)	interchangeable	Pentacon Six	6x6
+Pentacon Six TL	Pentacon	120 (MF)	interchangeable	Pentacon Six	6x6
+Pentax *ist	Pentax	35mm	interchangeable	Pentax K	
+Pentax 17	Pentax	35mm	fixed		
+Pentax 645	Pentax	120 (MF)	interchangeable	Pentax 645	6x4.5
+Pentax 645N	Pentax	120 (MF)	interchangeable	Pentax 645	6x4.5
+Pentax 645NII	Pentax	120 (MF)	interchangeable	Pentax 645	6x4.5
+Pentax 67	Pentax	120 (MF)	interchangeable	Pentax 67	6x7
+Pentax 67II	Pentax	120 (MF)	interchangeable	Pentax 67	6x7
+Pentax 6x7	Pentax	120 (MF)	interchangeable	Pentax 67	6x7
+Pentax A3	Pentax	35mm	interchangeable	Pentax K	
+Pentax A3000	Pentax	35mm	interchangeable	Pentax K	
+Pentax Auto 110	Pentax	110	interchangeable		
+Pentax Auto 110 Super	Pentax	110	interchangeable		
+Pentax ES	Pentax	35mm	interchangeable	M42	
+Pentax ES II	Pentax	35mm	interchangeable	M42	
+Pentax Espio 120Mi	Pentax	35mm			
+Pentax Espio 120SW	Pentax	35mm	fixed		
+Pentax Espio 140	Pentax	35mm	fixed		
+Pentax Espio 24EW	Pentax	35mm	fixed		
+Pentax Espio 928	Pentax	35mm	fixed		
+Pentax Espio Mini	Pentax	35mm	fixed		
+Pentax IQZoom 115	Pentax	35mm	fixed		
+Pentax IQZoom 140	Pentax	35mm	fixed		
+Pentax IQZoom 70XL	Pentax	35mm	fixed		
+Pentax IQZoom 90WR	Pentax	35mm			
+Pentax K1000	Pentax	35mm	interchangeable	Pentax K	
+Pentax K2	Pentax	35mm	interchangeable	Pentax K	
+Pentax K2 DMD	Pentax	35mm	interchangeable	Pentax K	
+Pentax KM	Pentax	35mm	interchangeable	Pentax K	
+Pentax KX	Pentax	35mm	interchangeable	Pentax K	
+Pentax LX	Pentax	35mm	interchangeable	Pentax K	
+Pentax ME	Pentax	35mm	interchangeable	Pentax K	
+Pentax ME Super	Pentax	35mm	interchangeable	Pentax K	
+Pentax ME-F	Pentax	35mm	interchangeable	Pentax K	
+Pentax MG	Pentax	35mm	interchangeable	Pentax K	
+Pentax MV	Pentax	35mm	interchangeable	Pentax K	
+Pentax MV-1	Pentax	35mm	interchangeable	Pentax K	
+Pentax MX	Pentax	35mm	interchangeable	Pentax K	
+Pentax MZ-10	Pentax	35mm	interchangeable	Pentax K	
+Pentax MZ-3	Pentax	35mm	interchangeable	Pentax K	
+Pentax MZ-30	Pentax	35mm	interchangeable	Pentax K	
+Pentax MZ-5	Pentax	35mm	interchangeable	Pentax K	
+Pentax MZ-50	Pentax	35mm	interchangeable	Pentax K	
+Pentax MZ-5N	Pentax	35mm	interchangeable	Pentax K	
+Pentax MZ-6	Pentax	35mm	interchangeable	Pentax K	
+Pentax MZ-60	Pentax	35mm	interchangeable	Pentax K	
+Pentax MZ-7	Pentax	35mm	interchangeable	Pentax K	
+Pentax MZ-M	Pentax	35mm	interchangeable	Pentax K	
+Pentax MZ-S	Pentax	35mm	interchangeable	Pentax K	
+Pentax P30	Pentax	35mm	interchangeable	Pentax K	
+Pentax P30n	Pentax	35mm	interchangeable	Pentax K	
+Pentax P30t	Pentax	35mm	interchangeable	Pentax K	
+Pentax P50	Pentax	35mm	interchangeable	Pentax K	
+Pentax PC35AF	Pentax	35mm	fixed		
+Pentax Program A	Pentax	35mm	interchangeable	Pentax K	
+Pentax Program Plus	Pentax	35mm	interchangeable	Pentax K	
+Pentax PZ-1	Pentax	35mm	interchangeable	Pentax K	
+Pentax PZ-20	Pentax	35mm	interchangeable	Pentax K	
+Pentax S1a	Pentax	35mm	interchangeable	M42	
+Pentax S3	Pentax	35mm	interchangeable	M42	
+Pentax SF7	Pentax	35mm	interchangeable	Pentax K	
+Pentax SFX	Pentax	35mm	interchangeable	Pentax K	
+Pentax SFXn	Pentax	35mm	interchangeable	Pentax K	
+Pentax SL	Pentax	35mm	interchangeable	M42	
+Pentax Spotmatic	Pentax	35mm	interchangeable	M42	
+Pentax Spotmatic 1000	Pentax	35mm	interchangeable	M42	
+Pentax Spotmatic 500	Pentax	35mm	interchangeable	M42	
+Pentax Spotmatic F	Pentax	35mm	interchangeable	M42	
+Pentax Spotmatic II	Pentax	35mm	interchangeable	M42	
+Pentax Super A	Pentax	35mm	interchangeable	Pentax K	
+Pentax Super Program	Pentax	35mm	interchangeable	Pentax K	
+Pentax SV	Pentax	35mm	interchangeable	M42	
+Pentax Z-1	Pentax	35mm	interchangeable	Pentax K	
+Pentax Z-10	Pentax	35mm	interchangeable	Pentax K	
+Pentax Z-1p	Pentax	35mm	interchangeable	Pentax K	
+Pentax Z-20	Pentax	35mm	interchangeable	Pentax K	
+Pentax Z-50p	Pentax	35mm	interchangeable	Pentax K	
+Pentax Z-70	Pentax	35mm	interchangeable	Pentax K	
+Pentax Zoom 70	Pentax	35mm	fixed		
+Pentax ZX-5n	Pentax	35mm	interchangeable	Pentax K	
+Pentax ZX-7	Pentax	35mm	interchangeable	Pentax K	
+Pentax ZX-M	Pentax	35mm	interchangeable	Pentax K	
+Petri 7s	Petri	35mm	fixed		
+Petri FT	Petri	35mm	interchangeable		
+Plaubel Makina 67	Plaubel	120 (MF)	fixed		6x7
+Plaubel Makina 670	Plaubel	120 (MF)	fixed		6x7
+Plaubel Makina W67	Plaubel	120 (MF)	fixed		6x7
+Polaroid 600	Polaroid	Instant	fixed		
+Polaroid 635CL	Polaroid	Instant	fixed		
+Polaroid 636 Closeup	Polaroid	Instant	fixed		
+Polaroid EE100	Polaroid	Instant	fixed		
+Polaroid Flip	Polaroid	Instant	fixed		
+Polaroid Go	Polaroid	Instant	fixed		
+Polaroid Go Generation 2	Polaroid	Instant	fixed		
+Polaroid I-2	Polaroid	Instant	fixed		
+Polaroid i-Type	Polaroid	Instant	fixed		
+Polaroid Impulse	Polaroid	Instant	fixed		
+Polaroid Land 100	Polaroid	Instant	fixed		
+Polaroid Land 195	Polaroid	Instant	fixed		
+Polaroid Land 250	Polaroid	Instant	fixed		
+Polaroid Land 340	Polaroid	Instant	fixed		
+Polaroid Land 360	Polaroid	Instant	fixed		
+Polaroid Now	Polaroid	Instant	fixed		
+Polaroid Now Generation 2	Polaroid	Instant	fixed		
+Polaroid Now Generation 3	Polaroid	Instant	fixed		
+Polaroid Now+	Polaroid	Instant	fixed		
+Polaroid Now+ Generation 2	Polaroid	Instant	fixed		
+Polaroid OneStep	Polaroid	Instant	fixed		
+Polaroid OneStep 2	Polaroid	Instant	fixed		
+Polaroid OneStep 600	Polaroid	Instant	fixed		
+Polaroid OneStep+	Polaroid	Instant	fixed		
+Polaroid SLR 680	Polaroid	Instant	fixed		
+Polaroid SLR 690	Polaroid	Instant	fixed		
+Polaroid Spectra	Polaroid	Instant	fixed		
+Polaroid Sun 600	Polaroid	Instant	fixed		
+Polaroid Sun 660	Polaroid	Instant	fixed		
+Polaroid SX-70	Polaroid	Instant	fixed		
+Polaroid SX-70 Model 2	Polaroid	Instant	fixed		
+Polaroid SX-70 Sonar	Polaroid	Instant	fixed		
+Praktica B 100	Praktica	35mm	interchangeable	Praktica B	
+Praktica B 200	Praktica	35mm	interchangeable	Praktica B	
+Praktica BC 1	Praktica	35mm	interchangeable	Praktica B	
+Praktica BC 3	Praktica	35mm	interchangeable	Praktica B	
+Praktica BCA	Praktica	35mm	interchangeable	Praktica B	
+Praktica BCC	Praktica	35mm	interchangeable	Praktica B	
+Praktica BCS	Praktica	35mm	interchangeable	Praktica B	
+Praktica BCX	Praktica	35mm	interchangeable	Praktica B	
+Praktica BMS	Praktica	35mm	interchangeable	Praktica B	
+Praktica BX20	Praktica	35mm	interchangeable	Praktica B	
+Praktica BX20s	Praktica	35mm	interchangeable	Praktica B	
+Praktica EE 2	Praktica	35mm	interchangeable	M42	
+Praktica EE 3	Praktica	35mm	interchangeable	M42	
+Praktica FX	Praktica	35mm	interchangeable	M42	
+Praktica IV	Praktica	35mm	interchangeable	M42	
+Praktica L	Praktica	35mm	interchangeable	M42	
+Praktica L2	Praktica	35mm	interchangeable	M42	
+Praktica LLC	Praktica	35mm	interchangeable	M42	
+Praktica LTL	Praktica	35mm	interchangeable	M42	
+Praktica LTL 3	Praktica	35mm	interchangeable	M42	
+Praktica MTL 3	Praktica	35mm	interchangeable	M42	
+Praktica MTL 5	Praktica	35mm	interchangeable	M42	
+Praktica MTL 50	Praktica	35mm	interchangeable	M42	
+Praktica MTL 5B	Praktica	35mm	interchangeable	M42	
+Praktica Nova	Praktica	35mm	interchangeable	M42	
+Praktica Nova B	Praktica	35mm	interchangeable	M42	
+Praktica PLC 2	Praktica	35mm	interchangeable	M42	
+Praktica PLC 3	Praktica	35mm	interchangeable	M42	
+Praktica Super TL	Praktica	35mm	interchangeable	M42	
+Praktica Super TL 1000	Praktica	35mm	interchangeable	M42	
+Praktica Super TL 3	Praktica	35mm	interchangeable	M42	
+Praktisix	Pentacon	120 (MF)	interchangeable	Pentacon Six	6x6
+Reto 3D	Reto	35mm	fixed		
+Reto Ultra Wide & Slim	Reto	35mm	fixed		
+Ricoh 500 G	Ricoh	35mm	fixed		
+Ricoh 500 GX	Ricoh	35mm	fixed		
+Ricoh FF-3 AF	Ricoh	35mm	fixed		
+Ricoh FF-9	Ricoh	35mm	fixed		
+Ricoh GR1	Ricoh	35mm	fixed		
+Ricoh GR10	Ricoh	35mm	fixed		
+Ricoh GR1s	Ricoh	35mm	fixed		
+Ricoh GR1v	Ricoh	35mm	fixed		
+Ricoh GR21	Ricoh	35mm	fixed		
+Ricoh KR-10	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh KR-10 Super	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh KR-10M	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh KR-10x	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh KR-30SP	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh KR-5	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh KR-5 Super	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh KR-5 Super II	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh R1	Ricoh	35mm	fixed		
+Ricoh R10	Ricoh	35mm	fixed		
+Ricoh R1s	Ricoh	35mm	fixed		
+Ricoh Ricohflex	Ricoh	120 (MF)	fixed		6x6
+Ricoh Singlex II	Ricoh	35mm	interchangeable	M42	
+Ricoh Singlex TLS	Ricoh	35mm	interchangeable	M42	
+Ricoh XR-2	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh XR-2s	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh XR-7	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh XR-7M II	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh XR-P	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh XR-S	Ricoh	35mm	interchangeable	Pentax K	
+Ricoh XR-X	Ricoh	35mm	interchangeable	Pentax K	
+Rollei 35	Rollei	35mm	fixed		
+Rollei 35 AF	Rollei	35mm	fixed		
+Rollei 35 B	Rollei	35mm	fixed		
+Rollei 35 Classic	Rollei	35mm	fixed		
+Rollei 35 LED	Rollei	35mm	fixed		
+Rollei 35 Metric	Rollei	35mm	fixed		
+Rollei 35 RF	Rollei	35mm	interchangeable	Leica M	
+Rollei 35 S	Rollei	35mm	fixed		
+Rollei 35 SE	Rollei	35mm	fixed		
+Rollei 35 T	Rollei	35mm	fixed		
+Rollei 35 TE	Rollei	35mm	fixed		
+Rollei Prego 90	Rollei	35mm	fixed		
+Rollei Prego Micron	Rollei	35mm	fixed		
+Rollei SL35	Rollei	35mm	interchangeable		
+Rollei SL35E	Rollei	35mm	interchangeable		
+Rolleicord	Rollei	120 (MF)	fixed		6x6
+Rolleicord III	Rollei	120 (MF)	fixed		6x6
+Rolleicord IV	Rollei	120 (MF)	fixed		6x6
+Rolleicord V	Rollei	120 (MF)	fixed		6x6
+Rolleicord Va	Rollei	120 (MF)	fixed		6x6
+Rolleicord Vb	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 2.8A	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 2.8B	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 2.8C	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 2.8D	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 2.8E	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 2.8E2	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 2.8E3	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 2.8F	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 2.8FX	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 2.8FX-N	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 2.8GX	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 3.5A	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 3.5B	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 3.5C	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 3.5E	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 3.5E2	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 3.5E3	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 3.5F	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 4.0 FW	Rollei	120 (MF)	fixed		6x6
+Rolleiflex 6002	Rollei	120 (MF)	interchangeable	Rollei 6000	6x6
+Rolleiflex 6006	Rollei	120 (MF)	interchangeable	Rollei 6000	6x6
+Rolleiflex 6008	Rollei	120 (MF)	interchangeable	Rollei 6000	6x6
+Rolleiflex 6008 Integral	Rollei	120 (MF)	interchangeable	Rollei 6000	6x6
+Rolleiflex Automat	Rollei	120 (MF)	fixed		6x6
+Rolleiflex SL66	Rollei	120 (MF)	interchangeable	Rolleiflex SL66	6x6
+Rolleiflex SL66E	Rollei	120 (MF)	interchangeable	Rolleiflex SL66	6x6
+Rolleiflex SL66SE	Rollei	120 (MF)	interchangeable	Rolleiflex SL66	6x6
+Rolleiflex SLX	Rollei	120 (MF)	interchangeable	Rollei 6000	6x6
+Rolleiflex Standard	Rollei	120 (MF)	fixed		6x6
+Rolleiflex T	Rollei	120 (MF)	fixed		6x6
+Seagull 203	Seagull	120 (MF)	fixed		
+Seagull 4	Seagull	120 (MF)	fixed		6x6
+Seagull 4A	Seagull	120 (MF)	fixed		6x6
+Seagull 4A-103	Seagull	120 (MF)	fixed		6x6
+Seagull 4A-105	Seagull	120 (MF)	fixed		6x6
+Seagull 4B	Seagull	120 (MF)	fixed		6x6
+Seagull 4B-1	Seagull	120 (MF)	fixed		6x6
+Seagull 4C	Seagull	120 (MF)	fixed		6x6
+Shen-Hao 4x5	Shen-Hao	4x5			
+Shen-Hao HZX45-IIA	Shen-Hao	4x5	interchangeable		
+Shen-Hao TFC45-IIA	Shen-Hao	4x5	interchangeable		
+Sinar F	Sinar	4x5	interchangeable		
+Sinar F2	Sinar	4x5	interchangeable		
+Sinar Norma	Sinar	4x5	interchangeable		
+Sinar P	Sinar	4x5	interchangeable		
+Sinar P2	Sinar	4x5	interchangeable		
+Superheadz Golden Half	Superheadz	35mm	fixed		
+Tachihara 4x5	Tachihara	4x5	interchangeable		
+Tele Rolleiflex	Rollei	120 (MF)	fixed		6x6
+Topcon RE Super	Topcon	35mm	interchangeable		
+Topcon Super DM	Topcon	35mm	interchangeable		
+Toyo 45A	Toyo	4x5	interchangeable		
+Toyo 45AII	Toyo	4x5	interchangeable		
+Toyo 45CF	Toyo	4x5	interchangeable		
+Toyo 45G	Toyo	4x5	interchangeable		
+Toyo 45GII	Toyo	4x5	interchangeable		
+Toyo 810G	Toyo	4x5			
+Vivitar Ultra Wide & Slim	Vivitar	35mm	fixed		
+Vivitar V3800N	Vivitar	35mm	interchangeable	Pentax K	
+Vivitar V4000	Vivitar	35mm	interchangeable	Pentax K	
+Voigtländer Bessa 66	Voigtländer	120 (MF)	fixed		6x6
+Voigtländer Bessa I	Voigtländer	120 (MF)	fixed		6x9
+Voigtländer Bessa II	Voigtländer	120 (MF)	fixed		6x9
+Voigtländer Bessa III	Voigtländer	120 (MF)	fixed		6x7
+Voigtländer Bessa L	Voigtländer	35mm	interchangeable	Leica L39/LTM	
+Voigtländer Bessa R	Voigtländer	35mm	interchangeable	Leica L39/LTM	
+Voigtländer Bessa R2	Voigtländer	35mm	interchangeable	Leica M	
+Voigtländer Bessa R2A	Voigtländer	35mm	interchangeable	Leica M	
+Voigtländer Bessa R2C	Voigtländer	35mm	interchangeable	Contax RF	
+Voigtländer Bessa R2M	Voigtländer	35mm	interchangeable	Leica M	
+Voigtländer Bessa R2S	Voigtländer	35mm	interchangeable		
+Voigtländer Bessa R3A	Voigtländer	35mm	interchangeable	Leica M	
+Voigtländer Bessa R3M	Voigtländer	35mm	interchangeable	Leica M	
+Voigtländer Bessa R4A	Voigtländer	35mm	interchangeable	Leica M	
+Voigtländer Bessa R4M	Voigtländer	35mm	interchangeable	Leica M	
+Voigtländer Bessa T	Voigtländer	35mm	interchangeable	Leica M	
+Voigtländer Bessamatic	Voigtländer	35mm	interchangeable		
+Voigtländer Brillant	Voigtländer	120 (MF)	fixed		6x6
+Voigtländer Perkeo	Voigtländer	120 (MF)	fixed		6x6
+Voigtländer Perkeo II	Voigtländer	120 (MF)	fixed		6x6
+Voigtländer Prominent	Voigtländer	35mm	interchangeable		
+Voigtländer Superb	Voigtländer	120 (MF)	fixed		6x6
+Voigtländer Vitessa L	Voigtländer	35mm	fixed		
+Voigtländer Vito B	Voigtländer	35mm	fixed		
+Voigtländer Vito BL	Voigtländer	35mm	fixed		
+Voigtländer Vito C	Voigtländer	35mm	fixed		
+Voigtländer Vito CLR	Voigtländer	35mm	fixed		
+Voigtländer Vitomatic IIa	Voigtländer	35mm	fixed		
+Voigtländer VSL 1	Voigtländer	35mm	interchangeable	M42	
+Wide Rolleiflex	Rollei	120 (MF)	fixed		6x6
+Wista 45	Wista	4x5	interchangeable		
+Wista 45 RF	Wista	4x5	interchangeable		
+Wista 45 SP	Wista	4x5	interchangeable		
+Yashica 107 Multi Program	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica 108 Multi Program	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica 124	Yashica	120 (MF)	fixed		6x6
+Yashica 44	Yashica	120 (MF)	fixed		
+Yashica 635	Yashica	120 (MF)	fixed		6x6
+Yashica A	Yashica	120 (MF)	fixed		6x6
+Yashica C	Yashica	120 (MF)	fixed		6x6
+Yashica D	Yashica	120 (MF)	fixed		6x6
+Yashica Electro 110	Yashica	110	fixed		
+Yashica Electro 35	Yashica	35mm	fixed		
+Yashica Electro 35 CC	Yashica	35mm	fixed		
+Yashica Electro 35 G	Yashica	35mm	fixed		
+Yashica Electro 35 GS	Yashica	35mm	fixed		
+Yashica Electro 35 GSN	Yashica	35mm	fixed		
+Yashica Electro 35 GT	Yashica	35mm	fixed		
+Yashica Electro 35 GTN	Yashica	35mm	fixed		
+Yashica Electro 35 MC	Yashica	35mm	fixed		
+Yashica FR	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica FR I	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica FR II	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica FX-1	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica FX-103 Program	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica FX-2	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica FX-3	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica FX-3 Super	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica FX-3 Super 2000	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica FX-7	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica FX-70	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica FX-D Quartz	Yashica	35mm	interchangeable	Contax/Yashica	
+Yashica Half 17	Yashica	35mm	fixed		
+Yashica J-3	Yashica	35mm	interchangeable	M42	
+Yashica J-5	Yashica	35mm	interchangeable	M42	
+Yashica J-7	Yashica	35mm	interchangeable	M42	
+Yashica Lynx 14	Yashica	35mm	fixed		
+Yashica Lynx 14E	Yashica	35mm	fixed		
+Yashica Lynx 5000	Yashica	35mm	fixed		
+Yashica Mat	Yashica	120 (MF)	fixed		6x6
+Yashica Mat EM	Yashica	120 (MF)	fixed		6x6
+Yashica Mat LM	Yashica	120 (MF)	fixed		6x6
+Yashica Mat-124	Yashica	120 (MF)	fixed		6x6
+Yashica Mat-124G	Yashica	120 (MF)	fixed		6x6
+Yashica MF-1	Yashica	35mm	fixed		
+Yashica MF-2	Yashica	35mm	fixed		
+Yashica Minister III	Yashica	35mm	fixed		
+Yashica Penta J	Yashica	35mm	interchangeable	M42	
+Yashica Samurai Z	Yashica	35mm	fixed		
+Yashica T	Yashica	35mm	fixed		
+Yashica T2	Yashica	35mm	fixed		
+Yashica T3	Yashica	35mm	fixed		
+Yashica T4	Yashica	35mm	fixed		
+Yashica T4 Super	Yashica	35mm	fixed		
+Yashica T5	Yashica	35mm	fixed		
+Yashica TL Electro	Yashica	35mm	interchangeable	M42	
+Yashica TL Electro-X	Yashica	35mm	interchangeable	M42	
+Yashica TL Super	Yashica	35mm	interchangeable	M42	
+Zeiss Ikon Contaflex	Zeiss Ikon	35mm	fixed		
+Zeiss Ikon Contessa	Zeiss Ikon	35mm	fixed		
+Zeiss Ikon Ikoflex	Zeiss Ikon	120 (MF)	fixed		6x6
+Zeiss Ikon Ikoflex Favorit	Zeiss Ikon	120 (MF)	fixed		6x6
+Zeiss Ikon Ikonta	Zeiss Ikon	120 (MF)	fixed		
+Zeiss Ikon Ikonta B	Zeiss Ikon	120 (MF)	fixed		6x6
+Zeiss Ikon Nettar	Zeiss Ikon	120 (MF)	fixed		
+Zeiss Ikon Nettar II	Zeiss Ikon	120 (MF)	fixed		
+Zeiss Ikon Super Ikonta	Zeiss Ikon	120 (MF)	fixed		
+Zeiss Ikon Super Ikonta III	Zeiss Ikon	120 (MF)	fixed		6x6
+Zeiss Ikon Super Ikonta IV	Zeiss Ikon	120 (MF)	fixed		6x6
+Zeiss Ikon ZM	Zeiss	35mm	interchangeable	Leica M	
+Zenit 11	Zenit	35mm	interchangeable	M42	
+Zenit 12	Zenit	35mm	interchangeable	M42	
+Zenit 122	Zenit	35mm	interchangeable	M42	
+Zenit 122K	Zenit	35mm	interchangeable	Pentax K	
+Zenit 12XP	Zenit	35mm	interchangeable	M42	
+Zenit 16	Zenit	35mm	interchangeable	M42	
+Zenit 18	Zenit	35mm	interchangeable	M42	
+Zenit 19	Zenit	35mm	interchangeable	M42	
+Zenit 212K	Zenit	35mm	interchangeable	Pentax K	
+Zenit 312M	Zenit	35mm	interchangeable	M42	
+Zenit 3M	Zenit	35mm	interchangeable		
+Zenit 412LS	Zenit	35mm	interchangeable	M42	
+Zenit APK	Zenit	35mm	interchangeable	Pentax K	
+Zenit Automat	Zenit	35mm	interchangeable	Pentax K	
+Zenit B	Zenit	35mm	interchangeable	M42	
+Zenit C	Zenit	35mm	interchangeable		
+Zenit E	Zenit	35mm	interchangeable	M42	
+Zenit EM	Zenit	35mm	interchangeable	M42	
+Zenit ET	Zenit	35mm	interchangeable	M42	
+Zenit KM	Zenit	35mm	interchangeable	Pentax K	
+Zenit Photosniper	Zenit	35mm	interchangeable	M42	
+Zenit TTL	Zenit	35mm	interchangeable	M42	
+Zorki 1	Zorki	35mm	interchangeable	Leica L39/LTM	
+Zorki 1C	Zorki	35mm	interchangeable	Leica L39/LTM	
+Zorki 2C	Zorki	35mm	interchangeable	Leica L39/LTM	
+Zorki 3	Zorki	35mm	interchangeable	Leica L39/LTM	
+Zorki 3M	Zorki	35mm	interchangeable	Leica L39/LTM	
+Zorki 4	Zorki	35mm	interchangeable	Leica L39/LTM	
+Zorki 4K	Zorki	35mm	interchangeable	Leica L39/LTM	
+Zorki 5	Zorki	35mm	interchangeable	Leica L39/LTM	
+Zorki 6	Zorki	35mm	interchangeable	Leica L39/LTM	

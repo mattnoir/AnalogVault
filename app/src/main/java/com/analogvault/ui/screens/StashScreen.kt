@@ -35,6 +35,7 @@ import com.analogvault.ui.theme.*
 import com.analogvault.ui.theme.FilmTheme
 import com.analogvault.ui.uid
 import com.analogvault.util.ApertureScale
+import com.analogvault.util.Catalog
 import com.analogvault.util.Constants
 import com.analogvault.util.toDecimalOrNull
 import kotlin.math.abs
@@ -1636,12 +1637,19 @@ fun CameraSheet(ed: Camera?, onDismiss: () -> Unit, onSave: (Camera) -> Unit) {
     var apertureStep by remember { mutableStateOf(ApertureScale.Step.of(ed?.apertureStep)) }
     var customStops by remember { mutableStateOf(customStopsText(ed?.customApertures)) }
 
+    var autoBrand  by remember { mutableStateOf("") }
+
     fun onCameraSelected(modelName: String) {
         name = modelName
-        Constants.CAMERA_METADATA[modelName]?.let { (b, f) ->
-            if (brand.isBlank()) brand = b
-            format = f
-            if (f != "120 (MF)") mfFormat = ""
+        Catalog.camera(modelName)?.let { c ->
+            // A brand the user typed stays; one an earlier pick filled in follows the new pick.
+            if (brand.isBlank() || brand == autoBrand) { brand = c.brand; autoBrand = c.brand }
+            if (c.format.isNotBlank()) format = c.format
+            if (format != "120 (MF)") mfFormat = ""
+            else if (c.mfFormat.isNotBlank()) mfFormat = c.mfFormat
+            if (c.lensSystem.isNotBlank()) lensSystem = c.lensSystem
+            // Only a mount the dropdown offers; an unknown one leaves the field as it was.
+            if (c.mount in Constants.COMMON_MOUNTS) mount = c.mount
         }
     }
 
@@ -1798,9 +1806,21 @@ fun LensSheet(ed: Lens?, onDismiss: () -> Unit, onSave: (Lens) -> Unit) {
     var customStops by remember { mutableStateOf(customStopsText(ed?.customApertures)) }
     var mount       by remember { mutableStateOf(ed?.mount ?: "") }
     var condition   by remember { mutableStateOf(ed?.condition ?: "Good") }
+    // The brand the last catalog pick filled in, so the next pick may replace it.
+    var autoBrand   by remember { mutableStateOf("") }
 
     VaultSheet(if (ed != null) "Edit Lens" else "Add Lens", onDismiss) {
-        AutoCompleteField(name, { name = it }, "Lens Name", Constants.LENS_DB, placeholder = "e.g. Nikkor 50mm f/1.8")
+        AutoCompleteField(name, { picked ->
+            name = picked
+            // A lens from the catalog brings what it knows; the rest stays as typed.
+            Catalog.lens(picked)?.let { l ->
+                if (brand.isBlank() || brand == autoBrand) { brand = l.brand; autoBrand = l.brand }
+                // The form keeps one number (DOF and sorting read it), so a zoom gives its wide end.
+                l.focalLength.substringBefore('-').takeIf { it.isNotBlank() }?.let { focalLength = it }
+                if (l.maxAperture.isNotBlank()) maxAperture = l.maxAperture
+                if (l.mount in Constants.COMMON_MOUNTS) mount = l.mount
+            }
+        }, "Lens Name", Constants.LENS_DB, placeholder = "e.g. Nikkor 50mm f/1.8")
         Spacer(Modifier.height(10.dp))
         VaultTextField(brand, { brand = it }, "Brand")
         Spacer(Modifier.height(10.dp))
