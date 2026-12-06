@@ -119,6 +119,21 @@ object Constants {
     val MF_FORMATS = listOf("6x4.5","6x6","6x7","6x9","6x17")
     // frames per roll by MF format
     val MF_FRAME_COUNTS = mapOf("6x4.5" to 16, "6x6" to 12, "6x7" to 10, "6x9" to 8, "6x17" to 4)
+    /**
+     * Frames a 6x4.5 body fits on a 120 roll. Bodies differ: a Mamiya 645,
+     * Pentax 645 or Bronica ETR gives 15, a Fuji GA645 or a 16-frame insert 16.
+     * The first is what a 6x4.5 body without a choice gets.
+     */
+    val MF_645_FRAME_CHOICES = listOf(16, 15)
+    /** Frame count presets for a 120 stock: both 6x4.5 counts, then one per frame size. */
+    val MF_STOCK_PRESETS: List<Pair<String, Int>> =
+        MF_FORMATS.flatMap { fmt ->
+            if (fmt == "6x4.5") MF_645_FRAME_CHOICES.map { fmt to it }
+            else listOf(fmt to (MF_FRAME_COUNTS[fmt] ?: 0))
+        }
+    /** The frame size a 120 roll of [perRoll] frames is shot in, or null if no size gives that count. */
+    fun mfFormatForFrames(perRoll: Int): String? =
+        MF_STOCK_PRESETS.firstOrNull { it.second == perRoll }?.first
     // frame count options for 135 (quick-pick)
     val FRAMES_135 = listOf(12, 24, 36)
         val CAMERA_FORMATS = listOf("35mm","120 (MF)","4x5","110","Instant")

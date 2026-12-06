@@ -1453,24 +1453,10 @@ fun FilmSheet(ed: FilmStock?, onDismiss: () -> Unit, onSave: (FilmStock) -> Unit
                 }
             } else {
                 // 120 — show MF format presets with frame count labels
-                val mfOptions = Constants.MF_FRAME_COUNTS.entries.toList()
+                // (6x4.5 twice: 16 and 15 frames)
                 TagRow() {
-                    mfOptions.forEach { (fmt, n) ->
-                        val sel = frameCount == n.toString()
-                        Box(
-                            modifier = Modifier
-                                
-                                .background(if (sel) FilmTheme.colors.violet else FilmTheme.colors.filmRaised)
-                                .border(1.dp, if (sel) FilmTheme.colors.cyan else FilmTheme.colors.edge)
-                                .clickable { frameCount = n.toString() }
-                                .padding(horizontal = 10.dp, vertical = 8.dp),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                Text(fmt, color = if (sel) FilmTheme.colors.yellow else FilmTheme.colors.dim, fontSize = 12.sp)
-                                Text("$n fr", color = if (sel) FilmTheme.colors.cyan else FilmTheme.colors.dim, fontSize = 10.sp)
-                            }
-                        }
+                    Constants.MF_STOCK_PRESETS.forEach { (fmt, n) ->
+                        MfChoice(fmt, "$n fr", frameCount == n.toString()) { frameCount = n.toString() }
                     }
                 }
             }
@@ -1608,6 +1594,24 @@ fun MonthYearPickerDialog(year: Int, month: Int, onConfirm: (Int, Int) -> Unit, 
     )
 }
 
+/** A medium-format choice box: the frame size (or count) over an optional frame count. */
+@Composable
+private fun MfChoice(label: String, sub: String?, selected: Boolean, onClick: () -> Unit) {
+    Box(
+        modifier = Modifier
+            .background(if (selected) FilmTheme.colors.violet else FilmTheme.colors.filmRaised)
+            .border(1.dp, if (selected) FilmTheme.colors.cyan else FilmTheme.colors.edge)
+            .clickable(onClick = onClick)
+            .padding(horizontal = 10.dp, vertical = 8.dp),
+        contentAlignment = Alignment.Center
+    ) {
+        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            Text(label, color = if (selected) FilmTheme.colors.yellow else FilmTheme.colors.dim, fontSize = 12.sp)
+            if (sub != null) Text(sub, color = if (selected) FilmTheme.colors.cyan else FilmTheme.colors.dim, fontSize = 10.sp)
+        }
+    }
+}
+
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun CameraSheet(ed: Camera?, onDismiss: () -> Unit, onSave: (Camera) -> Unit) {
@@ -1615,6 +1619,9 @@ fun CameraSheet(ed: Camera?, onDismiss: () -> Unit, onSave: (Camera) -> Unit) {
     var brand      by remember { mutableStateOf(ed?.brand ?: "") }
     var format     by remember { mutableStateOf(ed?.format ?: "35mm") }
     var mfFormat   by remember { mutableStateOf(ed?.mfFormat ?: "") }
+    // Kept only while the shooting format is 6x4.5; saved as 0 otherwise.
+    var frames645  by remember { mutableStateOf(ed?.mfFrames?.takeIf { it in Constants.MF_645_FRAME_CHOICES }
+        ?: Constants.MF_645_FRAME_CHOICES.first()) }
     var lensSystem by remember { mutableStateOf(ed?.lensSystem ?: "fixed") }
     var condition  by remember { mutableStateOf(ed?.condition ?: "Good") }
     var mount      by remember { mutableStateOf(ed?.mount ?: "") }
@@ -1653,29 +1660,29 @@ fun CameraSheet(ed: Camera?, onDismiss: () -> Unit, onSave: (Camera) -> Unit) {
             Spacer(Modifier.height(10.dp))
             Text("Shooting format", color = FilmTheme.colors.dim, fontSize = 11.sp)
             Spacer(Modifier.height(6.dp))
+            fun framesOf(fmt: String) = if (fmt == "6x4.5") frames645 else Constants.MF_FRAME_COUNTS[fmt] ?: 0
             TagRow() {
                 Constants.MF_FORMATS.forEach { fmt ->
-                    val frames = Constants.MF_FRAME_COUNTS[fmt] ?: 0
-                    val sel = mfFormat == fmt
-                    Box(
-                        modifier = Modifier
-                            
-                            .background(if (sel) FilmTheme.colors.violet else FilmTheme.colors.filmRaised)
-                            .border(1.dp, if (sel) FilmTheme.colors.cyan else FilmTheme.colors.edge)
-                            .clickable { mfFormat = fmt }
-                            .padding(horizontal = 10.dp, vertical = 8.dp),
-                        contentAlignment = Alignment.Center
-                    ) {
-                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Text(fmt, color = if (sel) FilmTheme.colors.yellow else FilmTheme.colors.dim, fontSize = 12.sp)
-                            Text("$frames fr", color = if (sel) FilmTheme.colors.cyan else FilmTheme.colors.dim, fontSize = 10.sp)
-                        }
+                    MfChoice(fmt, "${framesOf(fmt)} fr", mfFormat == fmt) { mfFormat = fmt }
+                }
+            }
+            // 645 bodies differ in how many frames they fit on a roll.
+            if (mfFormat == "6x4.5") {
+                Spacer(Modifier.height(10.dp))
+                Text("Frames per 120 roll", color = FilmTheme.colors.dim, fontSize = 11.sp)
+                Spacer(Modifier.height(6.dp))
+                TagRow() {
+                    Constants.MF_645_FRAME_CHOICES.forEach { n ->
+                        MfChoice("$n", null, frames645 == n) { frames645 = n }
                     }
                 }
+                Spacer(Modifier.height(4.dp))
+                Text("Mamiya 645, Pentax 645 and Bronica ETR give 15; Fuji GA645 and 16-frame inserts give 16",
+                    color = FilmTheme.colors.dim, fontSize = 10.sp)
             }
             if (mfFormat.isNotBlank()) {
                 Spacer(Modifier.height(4.dp))
-                Text("Loading a 120 roll will default to ${Constants.MF_FRAME_COUNTS[mfFormat]} frames",
+                Text("Loading a 120 roll will default to ${framesOf(mfFormat)} frames",
                     color = FilmTheme.colors.dim, fontSize = 10.sp)
             }
         }
@@ -1767,7 +1774,8 @@ fun CameraSheet(ed: Camera?, onDismiss: () -> Unit, onSave: (Camera) -> Unit) {
         Spacer(Modifier.height(16.dp))
         VaultButton("Save Camera", modifier = Modifier.fillMaxWidth(), onClick = {
             onSave(Camera(id = ed?.id ?: uid(), name = name, brand = brand, format = format,
-                mfFormat = mfFormat, lensSystem = lensSystem, condition = condition,
+                mfFormat = mfFormat, mfFrames = if (mfFormat == "6x4.5") frames645 else 0,
+                lensSystem = lensSystem, condition = condition,
                 mount = mount, adapterMounts = adapters, notes = notes,
                 fastestShutter = fastest, slowestShutter = slowest, hasBulb = hasBulb,
                 // Kept only while fixed: an interchangeable body's aperture lives on its lens.

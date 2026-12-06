@@ -92,6 +92,13 @@ data class Camera(
     val brand: String = "",
     val format: String = "35mm",
     val mfFormat: String = "",          // MF shooting format: "6x4.5"|"6x6"|"6x7"|"6x9"|"6x17"
+    /**
+     * Frames this body fits on a 120 roll when its [mfFormat] allows a choice:
+     * 15 or 16 for 6x4.5 (see [Constants.MF_645_FRAME_CHOICES]). 0 means the
+     * format's usual count, which is what cameras saved before the choice existed
+     * (and backups without the field) get.
+     */
+    val mfFrames: Int = 0,
     val lensSystem: String = "fixed",   // "fixed" | "interchangeable"
     val condition: String = "Good",
     val mount: String = "",
@@ -143,13 +150,22 @@ fun Camera.fixedLens(): Lens? =
  */
 fun Camera?.framesFor(film: FilmStock?): Int {
     val stock = film?.frameCount?.takeIf { it > 0 } ?: 36
-    val perRoll = this?.let { Constants.MF_FRAME_COUNTS[it.mfFormat] } ?: return stock
+    val perRoll = this?.framesPer120() ?: return stock
     return when (film?.filmFormat) {
         "120" -> perRoll
         "220" -> perRoll * 2
         else  -> stock
     }
 }
+
+/**
+ * Frames this body fits on a roll of 120 in its shooting format: the 6x4.5
+ * count picked for it (15 or 16), else the format's usual count. Null when the
+ * body has no shooting format.
+ */
+fun Camera.framesPer120(): Int? =
+    if (mfFormat == "6x4.5" && mfFrames in Constants.MF_645_FRAME_CHOICES) mfFrames
+    else Constants.MF_FRAME_COUNTS[mfFormat]
 
 /** [Constants.METER_FRAMES] shape of each medium-format frame size. */
 private val MF_METER_FRAMES = mapOf(
@@ -176,15 +192,15 @@ fun Camera?.meterFrame(): String? = when (this?.format) {
 
 /**
  * The shape a roll of this stock exposes, for when its camera doesn't say.
- * 120 and 220 don't name a frame size, but the stock's frame count does: 16
- * frames of 120 is 6x4.5, 12 is 6x6, and so on, twice as many on 220. A count
+ * 120 and 220 don't name a frame size, but the stock's frame count does: 15 or
+ * 16 frames of 120 is 6x4.5, 12 is 6x6, and so on, twice as many on 220. A count
  * that matches no frame size, and instant film, give null.
  */
 fun FilmStock?.meterFrame(): String? = when (this?.filmFormat) {
     "135 (35mm)" -> "3:2"
     "120", "220" -> {
         val perRoll = if (filmFormat == "220") frameCount / 2 else frameCount
-        Constants.MF_FRAME_COUNTS.entries.find { it.value == perRoll }?.key?.let { MF_METER_FRAMES[it] }
+        Constants.mfFormatForFrames(perRoll)?.let { MF_METER_FRAMES[it] }
     }
     "4x5", "8x10" -> "5:4"
     "110", "Super 8" -> "4:3"

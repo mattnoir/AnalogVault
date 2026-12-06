@@ -214,13 +214,26 @@ val MIGRATION_13_14 = object : Migration(13, 14) {
     }
 }
 
+/**
+ * Let a 6x4.5 body say how many frames it fits on a 120 roll (v14 → v15):
+ * 15 on a Mamiya 645 or Bronica ETR, 16 on a Fuji GA645.
+ *
+ * Existing cameras get 0, which means the format's usual count, so a 6x4.5
+ * body keeps loading 16-frame rolls until its owner picks 15.
+ */
+val MIGRATION_14_15 = object : Migration(14, 15) {
+    override fun migrate(db: SupportSQLiteDatabase) {
+        db.execSQL("ALTER TABLE cameras ADD COLUMN mfFrames INTEGER NOT NULL DEFAULT 0")
+    }
+}
+
 @Database(
     entities = [
         FilmStock::class, Camera::class, Lens::class,
         Accessory::class, Roll::class, Chemical::class,
         ZoomLevel::class, Setting::class, BulkRoll::class
     ],
-    version = 14,
+    version = 15,
     // Schemas are exported to app/schemas (see build.gradle.kts) so future
     // migrations can be written/tested against exact historical definitions
     exportSchema = true
