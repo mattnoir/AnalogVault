@@ -1694,16 +1694,25 @@ fun CameraSheet(ed: Camera?, onDismiss: () -> Unit, onSave: (Camera) -> Unit) {
                     Text("${if (showAdapters) "Hide" else "Add"} Adapter Mounts${if (adapters.isNotEmpty()) " (${adapters.size})" else ""}", color = FilmTheme.colors.cyan, fontSize = 12.sp)
                 }
                 if (showAdapters) {
-                    val options = Constants.MOUNT_GROUPS[mount]?.adapters ?: Constants.COMMON_MOUNTS.filter { it != mount }
-                    TagRow() {
-                        options.forEach { m ->
-                            val on = adapters.contains(m)
-                            FilterChip(selected = on, onClick = { adapters = if (on) adapters - m else adapters + m },
-                                label = { Text(m, fontSize = 10.sp) },
-                                colors = FilterChipDefaults.filterChipColors(
-                                    selectedContainerColor = FilmTheme.colors.violet, selectedLabelColor = FilmTheme.colors.halide,
-                                    containerColor = FilmTheme.colors.filmRaised, labelColor = FilmTheme.colors.dim))
-                        }
+                    // Common pairings for this mount first, then every other mount:
+                    // the owner knows which adapters they have.
+                    val (known, others) = Constants.adapterOptions(mount, adapters)
+                    val chip: @Composable (String) -> Unit = { m ->
+                        val on = adapters.contains(m)
+                        FilterChip(selected = on, onClick = { adapters = if (on) adapters - m else adapters + m },
+                            label = { Text(m, fontSize = 10.sp) },
+                            colors = FilterChipDefaults.filterChipColors(
+                                selectedContainerColor = FilmTheme.colors.violet, selectedLabelColor = FilmTheme.colors.halide,
+                                containerColor = FilmTheme.colors.filmRaised, labelColor = FilmTheme.colors.dim))
+                    }
+                    if (known.isNotEmpty()) {
+                        Text("Common for $mount", color = FilmTheme.colors.dim, fontSize = 10.sp)
+                        TagRow { known.forEach { chip(it) } }
+                        Spacer(Modifier.height(6.dp))
+                    }
+                    if (others.isNotEmpty()) {
+                        Text("Other mounts", color = FilmTheme.colors.dim, fontSize = 10.sp)
+                        TagRow { others.forEach { chip(it) } }
                     }
                 }
             }
