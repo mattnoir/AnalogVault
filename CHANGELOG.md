@@ -7,6 +7,8 @@ are added and releases are cut.
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-06
+
 ### Added
 - A medium-format camera that shoots 6x4.5 can be set to 15 or 16 frames per roll of 120: Mamiya 645, Pentax 645 and Bronica ETR bodies fit 15, a Fuji GA645 16. Rolls loaded into it get that count (twice as many on 220), and a roll already loaded is re-counted if you change it. A 120 stock can also be set to 15 frames. Existing 6x4.5 cameras keep 16 until you change them.
 - A frame logged from the light meter while it previews in black and white is shown in black and white, at the meter's contrast, in the shot log, contact sheet, map and PDF contact sheet. Opening a frame's photo now has a switch between black and white and colour, for frames logged either way.
