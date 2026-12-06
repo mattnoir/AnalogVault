@@ -39,6 +39,7 @@ import com.analogvault.util.AchSnapshot
 import com.analogvault.util.Achievement
 import com.analogvault.util.AchievementRecords
 import com.analogvault.util.Achievements
+import com.analogvault.util.Catalog
 import com.analogvault.util.Constants
 import com.analogvault.util.EdgePrint
 import com.analogvault.util.FrameNumberStyle
@@ -230,6 +231,9 @@ class MainViewModel @Inject constructor(
 
     init {
         viewModelScope.launch(Dispatchers.IO) { migratePhotosFromCache() }
+        // Parse the gear catalog now, off the main thread, so the first
+        // keystroke in an Add Film/Camera/Lens form doesn't pay for it.
+        viewModelScope.launch(Dispatchers.IO) { Catalog.warm() }
         // Rolls loaded before the frame count followed the camera still say 12.
         viewModelScope.launch { repo.refitRollFrames() }
         viewModelScope.launch {

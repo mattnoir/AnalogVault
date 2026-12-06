@@ -7,6 +7,10 @@ are added and releases are cut.
 
 ## [Unreleased]
 
+### Added
+- Many more suggestions when you add gear: about 270 film stocks (including 2025–2026 releases such as Harman Red, Phoenix II, Kentmere Pan 200 and Kodacolor), about 1,260 cameras and about 1,370 lenses, up from about 110, 210 and 155. Picking a camera from the list now also fills in its lens system, mount and frame size; picking a lens fills in its brand, focal length (a zoom's wide end), widest aperture and mount.
+- New mounts to choose from: Minolta A (Maxxum/Dynax), Konica AR, Praktica B, Exakta, Contax G, Contax/Kiev rangefinder, Pentax 67, Pentax 645, Mamiya 7, Mamiya 6, Mamiya C (TLR), Mamiya Press, Hasselblad H, Rollei 6000 and Fujifilm GX680.
+
 ## [0.10.0] - 2026-12-06
 
 ### Added
